@@ -1,0 +1,16 @@
+# docker-compose.override.example.yml
+#
+# Drop this in as `docker-compose.override.yml` if you need to attach the
+# plugin-host to an external reverse-proxy network (Traefik / nginx / Caddy /
+# an API gateway). Compose merges override files automatically.
+
+services:
+  plugin-host:
+    networks:
+      - default
+      - reverse-proxy
+
+networks:
+  reverse-proxy:
+    external: true
+    name: my-reverse-proxy-net   # <-- replace with your shared network name

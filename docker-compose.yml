@@ -1,0 +1,446 @@
+# Memory Hub — local / single-host stack.
+#
+#   docker compose up -d                          # Postgres + pgvector, Tika, worker, API
+#   docker compose --profile mcp up -d            # + MCP server (needs MEMORY_HUB_MCP_TOKEN)
+#   docker compose --profile qdrant up -d         # + Qdrant as optional fast recall index
+#   docker compose --profile observability up -d  # + Prometheus, Grafana, postgres-exporter
+#
+#   docker compose --profile fake-embed up -d     # + deterministic fake embeddings (dev/CI only)
+#
+# Run ./scripts/install.sh for a first install (generates secrets, applies
+# migrations, mints the MCP token). The schema is managed exclusively by
+# ./scripts/migrate.sh; nothing is mounted into docker-entrypoint-initdb.d.
+name: memory-hub
+
+services:
+  postgres:
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+      - /var/run/postgresql:size=64m,mode=0777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+    security_opt:
+      - no-new-privileges:true
+    image: pgvector/pgvector:pg18@sha256:38681dc6eaf55308e2a4c6de392d131652dcfac70e1263e35cd9b5ea3fe39782
+    mem_limit: 1g
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"
+    environment:
+      POSTGRES_USER: memhub
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: memhub
+      PGDATA: /var/lib/postgresql/data/pgdata
+    command:
+      - "postgres"
+      - "-c"
+      - "shared_preload_libraries=pg_stat_statements"
+      - "-c"
+      - "pg_stat_statements.track=all"
+      - "-c"
+      - "max_connections=200"
+      - "-c"
+      - "shared_buffers=256MB"
+      - "-c"
+      - "work_mem=32MB"
+    volumes:
+      - ./data/postgres:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5433:5432"
+    healthcheck:
+      # TCP probe: the image's temporary init server listens on the socket only.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -p 5432 -U memhub -d memhub"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  qdrant:
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+    security_opt:
+      - no-new-privileges:true
+    profiles: ["qdrant"]
+    image: qdrant/qdrant:v1.12.5@sha256:05fecce7dce45d1254e0468bc037e8210e187fd56fa847688b012293d5f08aae
+    mem_limit: 768m
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+    volumes:
+      - ./data/qdrant:/qdrant/storage
+      - ./data/qdrant-snapshots:/qdrant/snapshots
+    ports:
+      - "127.0.0.1:6333:6333"
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "awk '$2 ~ /:18BD$/ && $4 == \"0A\" {found=1} END {exit(found?0:1)}' /proc/net/tcp /proc/net/tcp6",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  tika:
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    image: apache/tika:4.1.0-1-full@sha256:ab9cc988828c594d32d6409e1850d1c8d83152ea793ef5fe0e7862ac0f9e5891
+    mem_limit: 768m
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"
+    expose:
+      - "9998"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O- http://localhost:9998/version || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  worker:
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    build:
+      context: ./worker
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"
+    environment:
+      DATABASE_URL: postgres://memhub:${POSTGRES_PASSWORD}@postgres:5432/memhub
+      TIKA_URL: http://tika:9998
+      CONVERSATION_EXTRACTION_FROM: ${CONVERSATION_EXTRACTION_FROM:-}
+      GENERATE_OPENAI_BASE_URL: ${GENERATE_OPENAI_BASE_URL:-}
+      GENERATE_API_KEY_SOURCE: ${GENERATE_API_KEY_SOURCE:-primary}
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      OPENAI_FALLBACK_API_KEY: ${OPENAI_FALLBACK_API_KEY:-}
+      GENERATE_OPENAI_API_KEY: ${GENERATE_OPENAI_API_KEY:-}
+      EMBED_OPENAI_BASE_URL: ${EMBED_OPENAI_BASE_URL:-http://host.docker.internal:11434/v1}
+      EMBED_OPENAI_API_KEY: ${EMBED_OPENAI_API_KEY:-${OPENAI_FALLBACK_API_KEY:-${OPENAI_API_KEY}}}
+      EMBED_MODEL: ${EMBED_MODEL:-qwen3-embedding:8b}
+      EMBED_DIM: ${EMBED_DIM:-4096}
+      EMBED_BACKEND: ${EMBED_BACKEND:-openai}
+      EMBED_BATCH_SIZE: ${EMBED_BATCH_SIZE:-64}
+      VECTOR_BACKEND: ${VECTOR_BACKEND:-postgres}
+      VECTOR_FALLBACK: ${VECTOR_FALLBACK:-postgres}
+      QDRANT_SYNC_ENABLED: ${QDRANT_SYNC_ENABLED:-false}
+      QDRANT_URL: ${QDRANT_URL:-http://qdrant:6333}
+      QDRANT_API_KEY: ${QDRANT_API_KEY:-}
+      QDRANT_COLLECTION_MEMORIES: ${QDRANT_COLLECTION_MEMORIES:-memhub_memories}
+      QDRANT_COLLECTION_CHUNKS: ${QDRANT_COLLECTION_CHUNKS:-memhub_chunks}
+      RERANK_MODEL: ${RERANK_MODEL}
+      CLASSIFIER_MODEL: ${MEMORY_CLASSIFIER_MODEL:-${CLASSIFIER_MODEL}}
+      EXTRACTOR_MODEL: ${MEMORY_EXTRACTOR_MODEL:-${EXTRACTOR_MODEL}}
+      LLM_MODEL: ${MEMORY_AUXILIARY_MODEL:-${MEMORY_EXTRACTOR_MODEL:-${EXTRACTOR_MODEL}}}
+      EXTRACTION_MAX_MEMORIES: ${EXTRACTION_MAX_MEMORIES:-12}
+      EXTRACTION_MIN_IMPORTANCE: ${EXTRACTION_MIN_IMPORTANCE:-0.55}
+      EXTRACTION_MIN_CONFIDENCE: ${EXTRACTION_MIN_CONFIDENCE:-0.65}
+      GENERATE_BACKEND: ${GENERATE_BACKEND:-openai}
+      OPENAI_CHAT_MODEL: ${OPENAI_CHAT_MODEL:-gpt-4o-mini}
+      WORKER_ID: worker-1
+      WORKER_POLL_INTERVAL_MS: 1000
+      WORKER_CONCURRENCY: ${WORKER_CONCURRENCY:-2}
+      REEMBED_BATCH: ${REEMBED_BATCH:-10}
+      SKIP_FACT_EXTRACTION_PREFIXES: ${SKIP_FACT_EXTRACTION_PREFIXES:-}
+      WORKER_METRICS_PORT: 7781
+      BLOBS_DIR: /data/blobs
+      OTEL_ENABLED: ${OTEL_ENABLED:-false}
+      OTEL_SERVICE_NAME: memory-hub-worker
+      OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: ${OTEL_EXPORTER_OTLP_TRACES_ENDPOINT:-http://tempo:4318/v1/traces}
+      DEPLOY_ENV: ${DEPLOY_ENV:-development}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./data/blobs:/data/blobs
+    expose:
+      - "7781"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  plugin-host:
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+    security_opt:
+      - no-new-privileges:true
+    build:
+      context: ./plugin
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"
+    environment:
+      # Dedicated LOGIN role without SUPERUSER/BYPASSRLS (created by sql/028).
+      DATABASE_URL: postgres://memory_hub_api:${MEMHUB_API_DB_PASSWORD:?Set MEMHUB_API_DB_PASSWORD in .env}@postgres:5432/memhub
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      OPENAI_FALLBACK_API_KEY: ${OPENAI_FALLBACK_API_KEY:-}
+      EMBED_OPENAI_BASE_URL: ${EMBED_OPENAI_BASE_URL:-http://host.docker.internal:11434/v1}
+      EMBED_OPENAI_API_KEY: ${EMBED_OPENAI_API_KEY:-${OPENAI_FALLBACK_API_KEY:-${OPENAI_API_KEY}}}
+      EMBED_MODEL: ${EMBED_MODEL:-qwen3-embedding:8b}
+      EMBED_DIM: ${EMBED_DIM:-4096}
+      EMBED_BACKEND: ${EMBED_BACKEND:-openai}
+      EMBED_BATCH_SIZE: ${EMBED_BATCH_SIZE:-32}
+      VECTOR_BACKEND: ${VECTOR_BACKEND:-postgres}
+      VECTOR_FALLBACK: ${VECTOR_FALLBACK:-postgres}
+      QDRANT_URL: ${QDRANT_URL:-http://qdrant:6333}
+      QDRANT_API_KEY: ${QDRANT_API_KEY:-}
+      QDRANT_COLLECTION_MEMORIES: ${QDRANT_COLLECTION_MEMORIES:-memhub_memories}
+      QDRANT_COLLECTION_CHUNKS: ${QDRANT_COLLECTION_CHUNKS:-memhub_chunks}
+      RERANK_MODEL: ${RERANK_MODEL}
+      RERANK_MODE: ${RERANK_MODE:-batch}
+      RERANK_BACKEND: ${RERANK_BACKEND:-openai}
+      RERANK_TOP_N: ${RERANK_TOP_N:-30}
+      BOOTSTRAP_ADMIN_TOKEN: ${BOOTSTRAP_ADMIN_TOKEN:?Set BOOTSTRAP_ADMIN_TOKEN in .env}
+      METRICS_TOKEN: ${METRICS_TOKEN:?Set METRICS_TOKEN in .env (scripts/install.sh generates it)}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+      PORT: 7780
+      BLOBS_DIR: /data/blobs
+      OTEL_ENABLED: ${OTEL_ENABLED:-false}
+      OTEL_SERVICE_NAME: memory-hub-plugin
+      OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: ${OTEL_EXPORTER_OTLP_TRACES_ENDPOINT:-http://tempo:4318/v1/traces}
+      DEPLOY_ENV: ${DEPLOY_ENV:-development}
+    volumes:
+      - ./data/blobs:/data/blobs
+    ports:
+      - "127.0.0.1:7780:7780"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # --- Observability stack (opt-in: docker compose --profile observability up -d) ---
+  postgres-exporter:
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+      - NET_BIND_SERVICE
+      - KILL
+      - MKNOD
+    security_opt:
+      - no-new-privileges:true
+    image: prometheuscommunity/postgres-exporter:v0.15.0@sha256:386b12d19eab2a37d7cd8ca8b4c7491cc7a830d9581f49af6c98a393da9605e6
+    mem_limit: 768m
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"
+    profiles: ["observability"]
+    environment:
+      DATA_SOURCE_NAME: "postgres://memhub:${POSTGRES_PASSWORD}@postgres:5432/memhub?sslmode=disable"
+      PG_EXPORTER_EXTEND_QUERY_PATH: /etc/pg_exporter/queries.yaml
+    volumes:
+      - ./observability/postgres-exporter/queries.yaml:/etc/pg_exporter/queries.yaml:ro
+    expose:
+      - "9187"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  prometheus:
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+      - NET_BIND_SERVICE
+      - KILL
+      - MKNOD
+    security_opt:
+      - no-new-privileges:true
+    image: prom/prometheus:v2.54.1@sha256:f6639335d34a77d9d9db382b92eeb7fc00934be8eae81dbc03b31cfe90411a94
+    mem_limit: 512m
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"
+    profiles: ["observability"]
+    environment:
+      METRICS_TOKEN: ${METRICS_TOKEN:?Set METRICS_TOKEN in .env (scripts/install.sh generates it)}
+    # Writes METRICS_TOKEN to a tmpfs file for the plugin-host scrape job
+    # (credentials_file in prometheus.yml), then runs Prometheus.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - umask 077 && printf '%s' "$$METRICS_TOKEN" > /tmp/metrics_token && exec /bin/prometheus "$$@"
+      - prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.retention.time=30d"
+      - "--storage.tsdb.path=/prometheus"
+    volumes:
+      - ./observability/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./observability/prometheus/rules:/etc/prometheus/rules:ro
+      - ./data/prometheus:/prometheus
+    ports:
+      - "127.0.0.1:9092:9090"
+
+  grafana:
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+      - NET_BIND_SERVICE
+      - KILL
+      - MKNOD
+    security_opt:
+      - no-new-privileges:true
+    image: grafana/grafana:11.2.2@sha256:d5133220d770aba5cb655147b619fa8770b90f41d8489a821d33b1cd34d16f89
+    mem_limit: 512m
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"
+    profiles: ["observability"]
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Set GRAFANA_ADMIN_PASSWORD in .env}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+    volumes:
+      - ./observability/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./observability/grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - ./data/grafana:/var/lib/grafana
+    ports:
+      - "127.0.0.1:3300:3000"
+    depends_on:
+      - prometheus
+
+  mcp-server:
+    profiles: ["mcp"]
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    build:
+      context: ./mcp
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"
+    environment:
+      MCP_TRANSPORT: streamable-http
+      MCP_SERVER_PORT: 7782
+      # Inside the container the server must listen on all interfaces; the port
+      # is published on the host loopback only (see ports below).
+      MCP_BIND_HOST: 0.0.0.0
+      # Required: the HTTP transport refuses to start without a token when it
+      # listens on 0.0.0.0. scripts/install.sh generates it.
+      MCP_HTTP_TOKEN: ${MCP_HTTP_TOKEN:?Set MCP_HTTP_TOKEN in .env (scripts/install.sh generates it)}
+      MCP_ALLOWED_ORIGINS: ${MCP_ALLOWED_ORIGINS:-}
+      MEMORY_HUB_URL: http://plugin-host:7780
+      # A token minted with POST /admin/tokens (install.sh mints one bound to agent "mcp").
+      MEMORY_HUB_TOKEN: ${MEMORY_HUB_MCP_TOKEN:-}
+      MEMORY_HUB_WS: ${MEMORY_HUB_MCP_WS:-default-ws}
+      DEPLOY_ENV: ${DEPLOY_ENV:-development}
+    ports:
+      - "127.0.0.1:7782:7782"
+    depends_on:
+      plugin-host:
+        condition: service_started
+
+  # --- Dev/CI only: deterministic hashed bag-of-words embeddings -------------
+  # Lets the full pipeline run without a model (lexical quality only). Point
+  # EMBED_OPENAI_BASE_URL at http://fake-embed:11435/v1 to use it.
+  fake-embed:
+    profiles: ["fake-embed"]
+    image: oven/bun:1.3-alpine@sha256:5acc90a93e91ff07bf72aa90a7c9f0fa189765aec90b47bdbf2152d2196383c0
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 128m
+    restart: unless-stopped
+    command: ["bun", "run", "/app/fake-embed-server.ts"]
+    environment:
+      FAKE_EMBED_DIM: ${EMBED_DIM:-4096}
+    volumes:
+      - ./scripts/fake-embed-server.ts:/app/fake-embed-server.ts:ro
+    expose:
+      - "11435"

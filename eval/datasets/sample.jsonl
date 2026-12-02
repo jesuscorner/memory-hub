@@ -1,0 +1,10 @@
+{"query":"What is the user's preferred coding language?","expected_substrings":["TypeScript"],"min_recall_k":5}
+{"query":"Project deadline information","expected_substrings":["deadline","due date","by Friday"],"min_recall_k":5}
+{"query":"User communication preferences","expected_substrings":["Spanish","English","email","slack"],"min_recall_k":5}
+{"query":"What database does the project use?","expected_substrings":["Postgres","postgres","pgvector"],"min_recall_k":5}
+{"query":"User's API key rotation policy","expected_substrings":["rotate","90 days"],"min_recall_k":5}
+{"query":"Which vector index is used for fast recall?","expected_substrings":["Qdrant"],"min_recall_k":5}
+{"query":"How are deployments rolled back?","expected_substrings":["roll back","previous image tag"],"min_recall_k":5}
+{"query":"Who reviews pull requests on the billing service?","expected_substrings":["platform team"],"min_recall_k":5}
+{"query":"What time zone does the user work in?","expected_substrings":["CET","Central European"],"min_recall_k":5}
+{"query":"Preferred answer length","expected_substrings":["concise","short answers"],"min_recall_k":5}

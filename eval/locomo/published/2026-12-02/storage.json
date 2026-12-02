@@ -1,0 +1,6 @@
+{
+  "note": "Rows counted in each system's store after ingesting the 10 conversations (5,882 turns), before the study stacks were removed. Memory Hub figure is the memories-only mode.",
+  "turns": 5882,
+  "mem0_memories": 9526,
+  "memoryhub_memories": 1410
+}

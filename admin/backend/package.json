@@ -1,0 +1,1 @@
+{ "name": "memory-hub-admin-backend", "version": "1.0.0", "private": true, "type": "module", "scripts": { "start": "node src/server.mjs", "healthcheck": "node scripts/healthcheck.mjs" }, "engines": { "node": ">=22" } }

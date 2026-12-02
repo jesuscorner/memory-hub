@@ -1,0 +1,3 @@
+collections: memories, memories_entities
+memories: one unfiltered scroll returned 10258 points from 11 users
+memories_entities: one unfiltered scroll returned 5466 points from 11 users

@@ -1,0 +1,265 @@
+{
+ "systems": {
+  "memoryhub": {
+   "top_20": {
+    "passes": 2,
+    "questions": 1540,
+    "j_mean": 0.8038961038961039,
+    "j_ci95_passes": 0.024751948051947702,
+    "j_bootstrap_ci95": [
+     0.7847402597402597,
+     0.8227272727272728
+    ],
+    "f1": 0.2789828467253174,
+    "pass_means": [
+     0.8058441558441558,
+     0.801948051948052
+    ],
+    "by_category": {
+     "multi-hop": 0.874113475177305,
+     "temporal": 0.6915887850467289,
+     "open-domain": 0.7447916666666666,
+     "single-hop": 0.8299643281807372
+    }
+   },
+   "top_100": {
+    "passes": 2,
+    "questions": 1540,
+    "j_mean": 0.8253246753246752,
+    "j_ci95_passes": 0.016501298701298708,
+    "j_bootstrap_ci95": [
+     0.8071428571428572,
+     0.8428571428571429
+    ],
+    "f1": 0.2668904716276481,
+    "pass_means": [
+     0.824025974025974,
+     0.8266233766233766
+    ],
+    "by_category": {
+     "multi-hop": 0.8882978723404256,
+     "temporal": 0.7227414330218068,
+     "open-domain": 0.7864583333333334,
+     "single-hop": 0.8478002378121284
+    }
+   },
+   "retrieval_rerun": {
+    "search_ms_p50": 419.7,
+    "search_ms_p95": 561.9
+   },
+   "retrieval": {
+    "search_ms_p50": 10527.5,
+    "search_ms_p95": 11835.8,
+    "items_median": 100.0,
+    "context_tokens_approx_top20": 451.0857142857143,
+    "context_tokens_approx_top100": 2239.460551948052
+   }
+  },
+  "memoryhub-tx": {
+   "top_20": {
+    "passes": 1,
+    "questions": 1540,
+    "j_mean": 0.925974025974026,
+    "j_ci95_passes": NaN,
+    "j_bootstrap_ci95": [
+     0.9123376623376623,
+     0.938961038961039
+    ],
+    "f1": 0.30640158158469444,
+    "pass_means": [
+     0.925974025974026
+    ],
+    "by_category": {
+     "multi-hop": 0.9361702127659575,
+     "temporal": 0.8348909657320872,
+     "open-domain": 0.8958333333333334,
+     "single-hop": 0.9607609988109393
+    }
+   },
+   "top_100": {
+    "passes": 1,
+    "questions": 1540,
+    "j_mean": 0.9168831168831169,
+    "j_ci95_passes": NaN,
+    "j_bootstrap_ci95": [
+     0.9025974025974026,
+     0.9305194805194805
+    ],
+    "f1": 0.29244862986674175,
+    "pass_means": [
+     0.9168831168831169
+    ],
+    "by_category": {
+     "multi-hop": 0.9432624113475178,
+     "temporal": 0.8037383177570093,
+     "open-domain": 0.8854166666666666,
+     "single-hop": 0.9548156956004756
+    }
+   },
+   "retrieval_rerun": {
+    "search_ms_p50": 937.0,
+    "search_ms_p95": 1264.3
+   },
+   "retrieval": {
+    "search_ms_p50": 26348.8,
+    "search_ms_p95": 38616.3,
+    "items_median": 100.0,
+    "context_tokens_approx_top20": 9970.940097402598,
+    "context_tokens_approx_top100": 29306.404707792208
+   }
+  },
+  "mem0": {
+   "top_20": {
+    "passes": 2,
+    "questions": 1540,
+    "j_mean": 0.8652597402597403,
+    "j_ci95_passes": 0.012375974025973851,
+    "j_bootstrap_ci95": [
+     0.849025974025974,
+     0.8818181818181818
+    ],
+    "f1": 0.2927920730286426,
+    "pass_means": [
+     0.8642857142857143,
+     0.8662337662337662
+    ],
+    "by_category": {
+     "multi-hop": 0.8918439716312057,
+     "temporal": 0.7305295950155763,
+     "open-domain": 0.8489583333333334,
+     "single-hop": 0.9096313912009513
+    }
+   },
+   "top_100": {
+    "passes": 2,
+    "questions": 1540,
+    "j_mean": 0.9048701298701298,
+    "j_ci95_passes": 0.012375974025974557,
+    "j_bootstrap_ci95": [
+     0.8899350649350649,
+     0.9185064935064935
+    ],
+    "f1": 0.2853407763391861,
+    "pass_means": [
+     0.9038961038961039,
+     0.9058441558441559
+    ],
+    "by_category": {
+     "multi-hop": 0.9308510638297872,
+     "temporal": 0.7461059190031153,
+     "open-domain": 0.8802083333333334,
+     "single-hop": 0.9595719381688466
+    }
+   },
+   "retrieval": {
+    "search_ms_p50": 591.7,
+    "search_ms_p95": 793.9,
+    "items_median": 100.0,
+    "context_tokens_approx_top20": 693.4043831168831,
+    "context_tokens_approx_top100": 3429.6185064935066
+   }
+  },
+  "rag": {
+   "top_20": {
+    "passes": 2,
+    "questions": 1540,
+    "j_mean": 0.9233766233766234,
+    "j_ci95_passes": 0.05775454545454583,
+    "j_bootstrap_ci95": [
+     0.9110389610389611,
+     0.9357142857142857
+    ],
+    "f1": 0.3178993053036483,
+    "pass_means": [
+     0.9279220779220779,
+     0.9188311688311688
+    ],
+    "by_category": {
+     "multi-hop": 0.925531914893617,
+     "temporal": 0.8862928348909658,
+     "open-domain": 0.8802083333333334,
+     "single-hop": 0.9417360285374554
+    }
+   },
+   "top_100": {
+    "passes": 2,
+    "questions": 1540,
+    "j_mean": 0.9357142857142857,
+    "j_ci95_passes": 0.033002597402597415,
+    "j_bootstrap_ci95": [
+     0.9243506493506494,
+     0.9464285714285714
+    ],
+    "f1": 0.3149739925223181,
+    "pass_means": [
+     0.9383116883116883,
+     0.9331168831168831
+    ],
+    "by_category": {
+     "multi-hop": 0.9485815602836879,
+     "temporal": 0.897196261682243,
+     "open-domain": 0.859375,
+     "single-hop": 0.9548156956004756
+    }
+   },
+   "retrieval": {
+    "search_ms_p50": 930.9,
+    "search_ms_p95": 1109.0,
+    "items_median": 100.0,
+    "context_tokens_approx_top20": 1071.0324675324675,
+    "context_tokens_approx_top100": 5027.452759740259
+   }
+  },
+  "full": {
+   "top_100000": {
+    "passes": 1,
+    "questions": 1540,
+    "j_mean": 0.9149350649350649,
+    "j_ci95_passes": NaN,
+    "j_bootstrap_ci95": [
+     0.9006493506493507,
+     0.9285714285714286
+    ],
+    "f1": 0.3155502353124426,
+    "pass_means": [
+     0.9149350649350649
+    ],
+    "by_category": {
+     "multi-hop": 0.9468085106382979,
+     "temporal": 0.8255451713395638,
+     "open-domain": 0.875,
+     "single-hop": 0.9429250891795482
+    }
+   },
+   "retrieval": {
+    "search_ms_p50": 1.4,
+    "search_ms_p95": 1.6,
+    "items_median": 663.0,
+    "context_tokens_approx_top20": 638.5698051948052,
+    "context_tokens_approx_top100": 23272.70535714286
+   }
+  }
+ },
+ "prices_usd_per_mtok": {
+  "gpt-4o-mini": [
+   0.15,
+   0.6
+  ],
+  "text-embedding-3-large": [
+   0.13,
+   0.0
+  ]
+ },
+ "cost_usd_by_label": {
+  "judge-full": 7.30737015,
+  "judge-mem0": 6.4500597,
+  "judge-memoryhub": 8.11430415,
+  "judge-memoryhub-tx": 18.0543966,
+  "judge-rag": 7.532489699999999,
+  "mem0": 8.50294483,
+  "memoryhub": 0.9063971599999998,
+  "rag": 0.0405951,
+  "smoke": 2.4500000000000003e-05,
+  "test": 0.0
+ }
+}

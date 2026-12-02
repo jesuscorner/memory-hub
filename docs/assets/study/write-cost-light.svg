@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 246" width="800" height="246" role="img" aria-label="Bar charts comparing mem0 and Memory Hub on input tokens, memories stored and write cost." font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif'>
+<title>What it costs to write memory</title><desc>Bar charts comparing mem0 and Memory Hub on input tokens, memories stored and write cost.</desc>
+<rect x="0.5" y="0.5" width="799" height="245" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+<text x="28.0" y="36.0" font-size="16" font-weight="600" fill="#191919" text-anchor="start">What it costs to write memory</text>
+<text x="28.0" y="57.0" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">Same 10 conversations, same models. Tokens and cost of Memory Hub cover two ingestions (both modes); mem0, one.</text>
+<text x="28.0" y="98.0" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Model input to write memory</text>
+<text x="28.0" y="115.0" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">million tokens</text>
+<line x1="112.0" y1="130.0" x2="112.0" y2="222.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="102.0" y="158.0" font-size="12" font-weight="400" fill="#191919" text-anchor="end">mem0</text>
+<path d="M112.0,142.0 h78.0 a4.0,4.0 0 0 1 4.0,4.0 v16.0 a4.0,4.0 0 0 1 -4.0,4.0 h-78.0 z" fill="#8f8f8f"/>
+<text x="202.0" y="158.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">54.1 M</text>
+<text x="102.0" y="198.0" font-size="12" font-weight="600" fill="#191919" text-anchor="end">Memory Hub</text>
+<path d="M112.0,182.0 h2.7 a2.662982921476951,2.662982921476951 0 0 1 2.662982921476951,2.662982921476951 v18.7 a2.662982921476951,2.662982921476951 0 0 1 -2.662982921476951,2.662982921476951 h-2.7 z" fill="#257de0"/>
+<text x="125.3" y="198.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">3.5 M</text>
+<text x="286.0" y="98.0" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Memories stored</text>
+<text x="286.0" y="115.0" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">10 conversations, 5,882 turns</text>
+<line x1="370.0" y1="130.0" x2="370.0" y2="222.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="360.0" y="158.0" font-size="12" font-weight="400" fill="#191919" text-anchor="end">mem0</text>
+<path d="M370.0,142.0 h78.0 a4.0,4.0 0 0 1 4.0,4.0 v16.0 a4.0,4.0 0 0 1 -4.0,4.0 h-78.0 z" fill="#8f8f8f"/>
+<text x="460.0" y="158.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">9,526</text>
+<text x="360.0" y="198.0" font-size="12" font-weight="600" fill="#191919" text-anchor="end">Memory Hub</text>
+<path d="M370.0,182.0 h8.1 a4.0,4.0 0 0 1 4.0,4.0 v16.0 a4.0,4.0 0 0 1 -4.0,4.0 h-8.1 z" fill="#257de0"/>
+<text x="390.1" y="198.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">1,410</text>
+<text x="544.0" y="98.0" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Metered cost of writing</text>
+<text x="544.0" y="115.0" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">US dollars</text>
+<line x1="628.0" y1="130.0" x2="628.0" y2="222.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="618.0" y="158.0" font-size="12" font-weight="400" fill="#191919" text-anchor="end">mem0</text>
+<path d="M628.0,142.0 h78.0 a4.0,4.0 0 0 1 4.0,4.0 v16.0 a4.0,4.0 0 0 1 -4.0,4.0 h-78.0 z" fill="#8f8f8f"/>
+<text x="718.0" y="158.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">$8.50</text>
+<text x="618.0" y="198.0" font-size="12" font-weight="600" fill="#191919" text-anchor="end">Memory Hub</text>
+<path d="M628.0,182.0 h4.7 a4.0,4.0 0 0 1 4.0,4.0 v16.0 a4.0,4.0 0 0 1 -4.0,4.0 h-4.7 z" fill="#257de0"/>
+<text x="644.7" y="198.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">$0.91</text>
+</svg>

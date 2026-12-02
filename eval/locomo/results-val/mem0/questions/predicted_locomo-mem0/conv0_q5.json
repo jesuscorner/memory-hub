@@ -1,0 +1,720 @@
+{
+  "question_id": "conv0_q5",
+  "conversation_idx": 0,
+  "category": 2,
+  "category_name": "temporal",
+  "question": "When did Melanie run a charity race?",
+  "ground_truth_answer": "The sunday before 25 May 2023",
+  "evidence": [
+    "D2:1"
+  ],
+  "user_id": "locomo_0_b58f8ec2",
+  "reference_date": "9:55 am on 22 October, 2023",
+  "retrieval": {
+    "search_query": "When did Melanie run a charity race?",
+    "search_results": [
+      {
+        "memory": "Melanie ran a charity race for mental health on November 25, 2026, which she found to be really rewarding and made her think about the importance of taking care of our minds.",
+        "score": 0.8389168119521914,
+        "id": "7e49535e-3fc2-4c72-b0fb-a896267e8ed3",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:40:51.668745+00:00"
+      },
+      {
+        "memory": "Caroline expressed pride in Melanie for participating in a charity race for mental health, acknowledging the importance of making a difference and raising awareness for mental health issues.",
+        "score": 0.7428257452855246,
+        "id": "cad4e3ab-17f2-4e90-9259-870d3f7b0703",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:40:53.740421+00:00"
+      },
+      {
+        "memory": "Melanie found the charity race for mental health to be thought-provoking and is starting to realize the importance of self-care, which she sees as a journey that helps her better care for her family.",
+        "score": 0.7353343186188579,
+        "id": "480cd836-722f-491a-9ee1-1c450c2ec94d",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:40:56.331318+00:00"
+      },
+      {
+        "memory": "Melanie spent a day with her family volunteering at a homeless shelter around November 30, 2026, finding it hard to see how neglected some people are but feeling great about making a difference.",
+        "score": 0.4227325889338731,
+        "id": "19344f27-b579-4ed5-9936-4a209c262fa8",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:49.876012+00:00"
+      },
+      {
+        "memory": "Caroline expressed curiosity about what motivated Melanie to start running.",
+        "score": 0.41768820893387315,
+        "id": "a633764d-1de7-4e19-a192-63a3f55b563a",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:48.365369+00:00"
+      },
+      {
+        "memory": "Melanie has been running longer since her last chat with Caroline, finding it to be a great way to destress and clear her mind.",
+        "score": 0.3746500822672065,
+        "id": "d2526bf6-94aa-4b09-a0bf-fd9bbe15328a",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:46.046791+00:00"
+      },
+      {
+        "memory": "Melanie has found running to be great for her mental health and plans to continue it as a positive practice.",
+        "score": 0.3701885222672065,
+        "id": "d55cf6cc-2d9f-4642-9c99-95da9b6b4f86",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:52.283006+00:00"
+      },
+      {
+        "memory": "Melanie recently got new shoes, as shown in a shared image of purple running shoes.",
+        "score": 0.3573040556005398,
+        "id": "76f89540-c714-4edf-98b5-c17878e23821",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:39.929130+00:00"
+      },
+      {
+        "memory": "Melanie shared her experience volunteering at a homeless shelter the day before, reflecting on the challenges faced by neglected individuals and the importance of making a difference.",
+        "score": 0.3549096156005398,
+        "id": "3c5d2955-4044-4d10-8fde-72843becca9b",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:59.714742+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, finding it fun and therapeutic.",
+        "score": 0.34418178893387313,
+        "id": "aef4c9f3-a0a7-49da-a3c3-f9769964b17b",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:16.468498+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, finding it fun and therapeutic.",
+        "score": 0.34415178893387316,
+        "id": "2f67854e-f988-423b-bc3c-7c975be08e56",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:31.993176+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they made their own pots, finding it fun and therapeutic.",
+        "score": 0.3417251889338731,
+        "id": "ffe9c1be-1f12-47a0-a7b8-f45e39386049",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:25.251887+00:00"
+      },
+      {
+        "memory": "Melanie has been married for 5 years as of December 1, 2026, and shared a photo from her wedding day where she is wearing a wedding dress and holding a bouquet.",
+        "score": 0.3413501889338731,
+        "id": "8e6194f8-6d9c-47ec-b7fb-7098ba27e31c",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:11.304623+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, describing the experience as fun and therapeutic.",
+        "score": 0.34093878893387314,
+        "id": "0d7b95e0-aa77-4f03-ba7f-1f3dc914e6d6",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:00.229149+00:00"
+      },
+      {
+        "memory": "Melanie went on a road trip the weekend before December 1, 2026, during which her son was involved in a car accident but fortunately was okay. The experience was scary for the family.",
+        "score": 0.3394090556005398,
+        "id": "49486bd1-7552-4ead-af17-f0e7ba53f618",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:57:39.288433+00:00"
+      },
+      {
+        "memory": "Melanie shared that her family's love and support have helped her through tough times and that they recently went on a camping trip in the forest, which she considers one of her favorite memories.",
+        "score": 0.33771698893387314,
+        "id": "5ad6c600-7fbf-4485-8049-275810997ea4",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:46.279739+00:00"
+      },
+      {
+        "memory": "Melanie's new purple shoes are for running, as she shared in a photo of pink sneakers in a box.",
+        "score": 0.3368149556005398,
+        "id": "0759f178-47ff-4fd9-a9a9-02543fd7516e",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:46.049439+00:00"
+      },
+      {
+        "memory": "Melanie went camping with her kids a few weeks prior to September 13, 2023, where they explored the forest, hiked, roasted marshmallows, and shared stories around the campfire.",
+        "score": 0.33572900226720653,
+        "id": "92123409-9a80-499a-85e1-b69913243438",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:47.419486+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo from the concert on August 13, 2023, showing a group of people enjoying the event and emphasizing the importance of cultivating a loving and accepting environment for children.",
+        "score": 0.3354784422672065,
+        "id": "c40781ff-edfa-49b2-822b-03cbe8adf3da",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:03.793941+00:00"
+      },
+      {
+        "memory": "Melanie is going swimming with the kids on December 1, 2026, and emphasizes the importance of taking care of oneself.",
+        "score": 0.3343690022672065,
+        "id": "f83f5d44-0054-4f76-8d57-fa77605c2922",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:49.279793+00:00"
+      },
+      {
+        "memory": "Melanie went on another camping trip in the forest with her family around late November 2026, where they roasted marshmallows around a campfire.",
+        "score": 0.33341265560053984,
+        "id": "2ffdb0d5-7f98-469c-86bd-0ead7fb2f7d4",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:37.290601+00:00"
+      },
+      {
+        "memory": "Melanie celebrated her daughter's birthday on the night of August 13, 2023, with a concert that brought joy and warmth, and she felt thankful for the special moments shared with her kids.",
+        "score": 0.33309340226720646,
+        "id": "92327d57-03f4-455a-ad95-086d0cb7bf42",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:49:47.930008+00:00"
+      },
+      {
+        "memory": "Melanie volunteered at a homeless shelter recently, reflecting on the experience and the neglect faced by some individuals.",
+        "score": 0.3326252689338732,
+        "id": "8cc7c2e3-8bd5-4083-83c0-86a786cf148b",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:13.752160+00:00"
+      },
+      {
+        "memory": "Melanie and her kids went hiking in the mountains on October 19, 2026, and the kids loved it, describing it as a nice way to relax after a road trip.",
+        "score": 0.33071666893387314,
+        "id": "1b3d8909-1f58-479e-bf25-4d2db87f8b06",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:15.095494+00:00"
+      },
+      {
+        "memory": "Melanie expressed agreement with Caroline's belief that everyone deserves love and acceptance, praising her passion for helping children in need.",
+        "score": 0.3299464556005398,
+        "id": "42cf7a36-a0e0-40a9-b1d2-d3347e2b4ce7",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:44.331953+00:00"
+      },
+      {
+        "memory": "Melanie went camping with her kids a few weeks before September 13, 2023, where they explored the forest and hiked, enjoying nature together.",
+        "score": 0.3288819356005398,
+        "id": "ec9c610b-51df-4b6c-8233-58b2509c43ad",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:40.228686+00:00"
+      },
+      {
+        "memory": "Melanie signed up for a pottery class on July 2, 2023, describing it as therapeutic and a way to express herself creatively.",
+        "score": 0.3282031422672065,
+        "id": "e383ac5f-4b9a-4070-b911-d9b977cf5077",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:29.512015+00:00"
+      },
+      {
+        "memory": "Melanie finished another pottery project around December 1, 2026, and shared an image of a bowl with a colorful design, expressing pride in her work.",
+        "score": 0.3271796889338731,
+        "id": "a08a9867-5149-4563-a84c-e460a1b6fecc",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:50:38.335984+00:00"
+      },
+      {
+        "memory": "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert featuring Matt Patterson, whose talent and voice she found amazing.",
+        "score": 0.3268131422672065,
+        "id": "7accae76-2114-4a82-8069-71b9f8d06d94",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:49:53.270367+00:00"
+      },
+      {
+        "memory": "Melanie believes that volunteering is a great way to meet people and emphasizes the importance of creating community and supporting each other, especially for kids.",
+        "score": 0.3242796556005398,
+        "id": "89a0a1d3-9934-432f-b748-58cdc21567ca",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:11.767935+00:00"
+      },
+      {
+        "memory": "Caroline praised Melanie for her volunteering efforts at a homeless shelter, calling her an inspiration for making a difference and expressing how heartwarming it is.",
+        "score": 0.3231156822672065,
+        "id": "3c14b9cb-4b7e-482d-9436-8409c75a19b7",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:53.066606+00:00"
+      },
+      {
+        "memory": "Melanie and her family went camping with the kids a few weeks before September 13, 2023, enjoying exploring the forest and hiking.",
+        "score": 0.3212903356005398,
+        "id": "1e7c1c5e-27b3-443c-93d9-b7be59e3e024",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:30.260115+00:00"
+      },
+      {
+        "memory": "Melanie took her family camping in the mountains around June 20-26, 2023, and described it as a really nice time together.",
+        "score": 0.3212659356005398,
+        "id": "36628f86-29db-40b2-95d4-a6d01ad1c3fb",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:39.573081+00:00"
+      },
+      {
+        "memory": "Caroline expressed interest in what inspires Melanie with her volunteering efforts.",
+        "score": 0.3208554956005398,
+        "id": "6ac8842d-55b7-46a2-8867-1ee7d18ae826",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:40.233584+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a park on August 27, 2023, where they had fun exploring and playing, enjoying their time outdoors.",
+        "score": 0.3190331022672065,
+        "id": "d5cc778d-326a-4139-87cf-4b7e56a23dd5",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:06.541027+00:00"
+      },
+      {
+        "memory": "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music, joy, and warm summer breeze while feeling thankful for special moments with her kids.",
+        "score": 0.3189034022672065,
+        "id": "776696a0-3ab2-4776-af93-289d504960d0",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:49:56.855432+00:00"
+      },
+      {
+        "memory": "Melanie attended a lively event called 'Summer Sounds' on August 28, 2023, where an awesome pop song was played that got everyone dancing and singing, creating a fun atmosphere.",
+        "score": 0.3187314822672065,
+        "id": "3b060b14-53cb-46c3-b5ef-20997f09d786",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:43.790550+00:00"
+      },
+      {
+        "memory": "Melanie praised Caroline for her efforts in inspiring others and emphasized the importance of talking about inclusivity and acceptance, recognizing Caroline's bravery in speaking up for the trans community.",
+        "score": 0.3182457089338731,
+        "id": "89f3f76a-4173-4737-8f47-cb97b693e03d",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:42.431210+00:00"
+      },
+      {
+        "memory": "Caroline praised Melanie for her volunteering efforts, calling her an inspiration for making a difference in the community.",
+        "score": 0.31778208226720644,
+        "id": "c05873b2-fc08-48d9-a656-cdf788803e1e",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:59.716254+00:00"
+      },
+      {
+        "memory": "Melanie has been reading a book recommended by Caroline and painting to keep busy as of December 1, 2026.",
+        "score": 0.3176310022672065,
+        "id": "cd5ae335-0601-4816-8ece-4a11ae603f21",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:21.351825+00:00"
+      },
+      {
+        "memory": "Melanie praised Caroline for her strength and inspiring journey towards self-acceptance and helping others with her experiences.",
+        "score": 0.31707318893387315,
+        "id": "83b3d5ae-7333-4949-a8a3-f7a3b2c3a6ba",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:49.882011+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to the museum on July 5, 2023, and enjoyed spending time with them while seeing their excitement, particularly at the dinosaur exhibit.",
+        "score": 0.31701461560053984,
+        "id": "895cc1c8-3084-4dd2-b513-3fe20a6aeb32",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:06.083235+00:00"
+      },
+      {
+        "memory": "Melanie praised Caroline for her passion and hard work in helping others, acknowledging the big impact she is making.",
+        "score": 0.31696140893387315,
+        "id": "92235deb-73ba-4441-94fe-252b100fb0c6",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:06.051549+00:00"
+      },
+      {
+        "memory": "Melanie congratulated Caroline on passing her adoption agency interviews on October 22, 2023, expressing happiness for her progress towards having a family.",
+        "score": 0.3159304822672065,
+        "id": "ad75042f-8822-481b-9b8d-bdcc21072692",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:34.364412+00:00"
+      },
+      {
+        "memory": "Melanie considers her family to be her biggest motivation and support, especially after the recent accident involving her son.",
+        "score": 0.31569078893387315,
+        "id": "6f1e0ef9-f003-4cd6-89a8-86478f3d6e29",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:01.914471+00:00"
+      },
+      {
+        "memory": "Melanie described marrying her partner and promising to be together forever as the best part of her wedding day, which took place on December 1, 2026.",
+        "score": 0.31528678893387313,
+        "id": "01627b3e-d89a-43b7-a90a-09b3ae6a6732",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:49.027014+00:00"
+      },
+      {
+        "memory": "Melanie finished another pottery project around December 1, 2026, and offered to share a picture of it with Caroline.",
+        "score": 0.31484905560053983,
+        "id": "309218d4-d1a5-42fe-ad5f-38006a92253f",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:50:32.399392+00:00"
+      },
+      {
+        "memory": "Melanie had an awesome time camping with her family around June 20-26, 2023, where they explored nature, roasted marshmallows around the campfire, and went on a hike with amazing views.",
+        "score": 0.31366383560053984,
+        "id": "83771f99-ec19-4415-8935-8504e6b6dbe7",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:44.905015+00:00"
+      },
+      {
+        "memory": "Melanie and her kids recently went to the beach, where the kids had a blast playing on the sandy shore.",
+        "score": 0.31302340893387315,
+        "id": "1afa456b-97cd-4729-a44e-46912d90e622",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:02.863392+00:00"
+      },
+      {
+        "memory": "Melanie expressed that her family motivates her and gives her love, and she wants to be courageous for them.",
+        "score": 0.31173932226720646,
+        "id": "529ce1ff-515a-4100-bc0e-965d88429bd3",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:56.433397+00:00"
+      },
+      {
+        "memory": "Melanie will start thinking about plans for a special outing with Caroline during the summer of 2023.",
+        "score": 0.3112945756005398,
+        "id": "da6ed4a1-b8f9-476c-a7f0-7339dc440250",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:18.002744+00:00"
+      },
+      {
+        "memory": "Melanie felt scared during the road trip on the weekend of October 20, 2023, when her son was involved in a car accident, but she is grateful that he is okay. This experience reminded her of the preciousness of life and the importance of cherishing family.",
+        "score": 0.3112524956005398,
+        "id": "9d3b160d-aba3-4d42-97de-9515102ca573",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:57:43.812821+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's mentorship program for LGBTQ youth, highlighting the resilience of young people and asking Caroline to share some stories about her experiences.",
+        "score": 0.31110403560053984,
+        "id": "34ac3258-d4b1-4615-88b2-952250d11abd",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:02.812798+00:00"
+      },
+      {
+        "memory": "Melanie expressed interest in Caroline's mentorship program for LGBTQ youth, asking how it's going and if she has any cool experiences to share.",
+        "score": 0.31032284226720647,
+        "id": "c39b6ddb-8c65-44c1-89b2-572fd7115cc1",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:47:58.124003+00:00"
+      },
+      {
+        "memory": "Melanie agreed with Caroline to plan something special for the summer of 2023.",
+        "score": 0.3100062556005398,
+        "id": "599664eb-ef31-48e5-bed2-dd3e03ebc8c6",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:14.097652+00:00"
+      },
+      {
+        "memory": "Melanie expressed gratitude to Caroline for allowing her to be part of her journey and emphasized their shared commitment to motivating and helping each other as they navigate through life together.",
+        "score": 0.3096026156005398,
+        "id": "6c769222-e882-4db3-a89f-2ba9bbd2424c",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:51.944709+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her family hiking in the mountains, indicating a fun outing with her family.",
+        "score": 0.30907930893387314,
+        "id": "4596817c-3491-4fc5-85cb-5c87e9f14a9c",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:12.801658+00:00"
+      },
+      {
+        "memory": "Melanie expressed excitement about Caroline's new LGBTQ activist group and encouraged her to share more about her experiences and the impact she is making.",
+        "score": 0.30831495560053984,
+        "id": "5c2460cc-b132-493f-9421-9cb4f112236e",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:48:48.129284+00:00"
+      },
+      {
+        "memory": "Melanie inquired about any upcoming LGBTQ advocacy events or activities that Caroline might be involved in.",
+        "score": 0.3082492956005398,
+        "id": "621daf55-9941-455d-83eb-acede2e1d89d",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:20.903322+00:00"
+      },
+      {
+        "memory": "Melanie congratulated Caroline on her journey towards adoption and expressed excitement about her progress.",
+        "score": 0.3066656756005398,
+        "id": "47b78de8-7391-4852-a3d4-8a04d891c953",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:56:31.754315+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's new LGBTQ activist group, highlighting the importance of supporting each other and making positive changes.",
+        "score": 0.30664492226720647,
+        "id": "d97634b9-acaa-42f9-994d-f40f03bf56b2",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:48:54.716991+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her and her partner holding hands during their wedding vows on the beach.",
+        "score": 0.30642266893387315,
+        "id": "352acab1-82a1-4407-b558-44e2c2a44cfd",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:49.029609+00:00"
+      },
+      {
+        "memory": "Melanie expressed excitement about the upcoming talent show organized by Caroline, appreciating the opportunity for kids to showcase their skills.",
+        "score": 0.30637618893387314,
+        "id": "f2e2a9f0-4890-44f4-b2d9-d77ec39d03a4",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:34.672256+00:00"
+      },
+      {
+        "memory": "Melanie experienced a setback last month when she got hurt and had to take a break from pottery, which she uses for self-expression and peace.",
+        "score": 0.3058458356005398,
+        "id": "3668e726-284b-4cab-bc12-4ea662d91045",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:56:49.152695+00:00"
+      },
+      {
+        "memory": "Caroline and Melanie had a great time at the Pride festival last year, appreciating the support from friends during the event.",
+        "score": 0.3058013489338732,
+        "id": "d1a818d6-9c1c-43bf-87b9-de4af5bdf0b2",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:07.633506+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's colorful stained glass window artwork, noting the incredible colors and the inspiring story it tells, shared around December 1, 2026.",
+        "score": 0.3057015356005398,
+        "id": "6e48aecb-6de8-4361-9eeb-1dc264363024",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:24.257284+00:00"
+      },
+      {
+        "memory": "Melanie is focusing on creativity and family to find peace in her life as of December 1, 2026.",
+        "score": 0.3056445089338731,
+        "id": "c1dc0521-d457-49cf-912e-23fc285b593e",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:27.562851+00:00"
+      },
+      {
+        "memory": "Melanie's family has been awesome, providing love and support during her move.",
+        "score": 0.3055512889338731,
+        "id": "7ccfca24-aef8-4ccc-8f8d-ea35541d6870",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:32.501405+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her three children playing on the beach with a kite.",
+        "score": 0.3050100022672065,
+        "id": "9e262d20-664c-4279-b616-e1dc763fdce9",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:02.864827+00:00"
+      },
+      {
+        "memory": "Melanie's family has been a great source of love and support during tough times, which she appreciates.",
+        "score": 0.3046111222672065,
+        "id": "889fcad8-e416-46fd-9a2b-1cdc08225a1b",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:37.288522+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her family having a picnic in the park, where a man and woman are sitting on a blanket eating food.",
+        "score": 0.3038878556005398,
+        "id": "deb0e466-3a8a-4b6c-bb02-7ee55d1da06c",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:15.923666+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of her family hiking in the mountains, showing a woman and a child walking on a trail.",
+        "score": 0.3034233622672065,
+        "id": "94871148-f24f-4169-91c9-650c0b7c66df",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:10.487520+00:00"
+      },
+      {
+        "memory": "Melanie asked Caroline how she felt about her time volunteering at the LGBTQ+ youth center and if there was anything that stood out to her.",
+        "score": 0.3025697022672065,
+        "id": "3bf41da2-fd53-47c7-99b6-bb263dd8ce8c",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:11.769870+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a beach with footprints in the sand and a blue sky, symbolizing cherished moments spent with her family.",
+        "score": 0.30189744226720644,
+        "id": "76a09540-b5bb-4a0e-b888-3989b67ff3dc",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:33.944161+00:00"
+      },
+      {
+        "memory": "Melanie congratulated Caroline on her pursuit of counseling and praised her dedication to helping others.",
+        "score": 0.3011500556005398,
+        "id": "cd2a19ac-a15f-49d7-8318-15ac19dd3426",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:12.530097+00:00"
+      },
+      {
+        "memory": "Melanie emphasized the importance of mental health to her and noted that it has significantly improved for her recently.",
+        "score": 0.3007923356005398,
+        "id": "5cdc4179-3cde-4f29-93bd-af3dc92d0273",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:55.635240+00:00"
+      },
+      {
+        "memory": "Melanie praised Caroline for her efforts in creating a family for children in need, expressing confidence that she will be an awesome mom.",
+        "score": 0.3005379222672065,
+        "id": "9a7eec67-7cad-4199-a572-f4e8d8330ef2",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:41:24.859462+00:00"
+      },
+      {
+        "memory": "Melanie made a pottery plate in her class on August 24, 2023, and finds pottery relaxing and creative, encouraging Caroline to try it.",
+        "score": 0.3004552089338732,
+        "id": "9c3d6b57-f7f3-413e-adf8-aeb7cbc5a3af",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:30.181831+00:00"
+      },
+      {
+        "memory": "Melanie expressed that giving a home to needy kids is a loving way to build a family, emphasizing that those children will be supported and happy in their new home.",
+        "score": 0.30002272226720644,
+        "id": "3612c45a-f88e-42df-888e-119b2e1dbe4f",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:39.233201+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to the museum on July 5, 2023, where they were particularly excited about the dinosaur exhibit.",
+        "score": 0.29992138893387316,
+        "id": "97b995f3-2c41-49d2-8211-b02e05aa3ba0",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:16.004294+00:00"
+      },
+      {
+        "memory": "Melanie recently had a setback due to an injury that forced her to take a break from pottery, which she uses for self-expression and peace.",
+        "score": 0.2994147356005398,
+        "id": "00e20d4a-418f-4715-a660-e1696b969ee1",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:56:53.383542+00:00"
+      },
+      {
+        "memory": "Melanie recently had a setback due to an injury that forced her to take a break from pottery, which she uses for self-expression and peace.",
+        "score": 0.2994147356005398,
+        "id": "0054f4b3-f4bb-42a3-ad5e-c8f0609b7c4c",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:06.792405+00:00"
+      },
+      {
+        "memory": "Melanie praised Caroline for her commitment to being real and helping others, wishing her the best on her adoption journey.",
+        "score": 0.29931364226720647,
+        "id": "1c3d3028-9c43-4b46-bd58-cc08955a1749",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:10.630971+00:00"
+      },
+      {
+        "memory": "Melanie emphasized the importance of family, especially after her son's accident, expressing gratitude for their presence in her life and how much they mean to her.",
+        "score": 0.29927974893387316,
+        "id": "b426ef92-da61-4a9b-adb0-b5da49f861ef",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:57:49.381736+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a family frisbee game, indicating her enjoyment of family activities.",
+        "score": 0.29887900893387315,
+        "id": "39c6a6d1-51ab-4ed1-8c3b-dc6f9163e146",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:29.514469+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her family standing on the beach at sunset, capturing a joyful moment of children playing and laughing.",
+        "score": 0.2984820222672065,
+        "id": "1213ba61-5491-424a-ba7a-9eb93af9b03a",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:42.027627+00:00"
+      },
+      {
+        "memory": "Melanie asked Caroline what motivates her, showing interest in her journey and experiences.",
+        "score": 0.2967635356005398,
+        "id": "3e93a24f-e976-430a-aaad-d467d3789365",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:56.435607+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her wedding ceremony, which took place in a greenhouse with people taking pictures.",
+        "score": 0.2966578356005398,
+        "id": "471807bb-5e4e-4d7b-851a-7a89f43edc9c",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:43.846787+00:00"
+      },
+      {
+        "memory": "Melanie finished another pottery project, a ceramic bowl with a colorful design, which she shared with Caroline.",
+        "score": 0.29632222226720645,
+        "id": "4b083ce1-9c0d-4987-8bc6-e4158231618c",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:50:54.465586+00:00"
+      },
+      {
+        "memory": "Caroline expressed admiration for Melanie's volunteering efforts, calling her an inspiration for making a difference.",
+        "score": 0.29586928893387315,
+        "id": "fa0c517f-1efa-4d58-a53c-0105e9e4f6a7",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:13.753715+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for the song 'Brave' by Sara Bareilles, noting its fit with Caroline's journey and determination to make a difference.",
+        "score": 0.2957929556005398,
+        "id": "4d830627-4baa-4089-9fc3-676c48382881",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:55:05.982825+00:00"
+      },
+      {
+        "memory": "Melanie congratulated Caroline on her decision to apply to adoption agencies and expressed pride in her taking this step.",
+        "score": 0.29545338893387313,
+        "id": "8d562db9-c87f-4d1f-a42a-2f2cb2f36bb6",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:26.680366+00:00"
+      },
+      {
+        "memory": "Melanie will never forget the day her youngest child took her first steps, feeling that moment highlighted the fleeting nature of life and how lucky she is to share such experiences.",
+        "score": 0.29522734893387315,
+        "id": "67614554-6d29-4f6c-aa36-593c911a098e",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:36.681192+00:00"
+      },
+      {
+        "memory": "Melanie feels lucky to have her husband and kids who keep her motivated.",
+        "score": 0.29404878893387315,
+        "id": "01ec8cc7-38fd-4575-8983-3a3039dcf98d",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:06.645948+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of her kids laughing while playing in a water play area at the museum.",
+        "score": 0.29260972226720644,
+        "id": "30952997-d169-4f13-b829-3c8017ba5ad7",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:06.085481+00:00"
+      },
+      {
+        "memory": "Melanie expressed confidence in Caroline's caring heart, believing that the children she adopts will receive all the love and stability they need as she embarks on this new chapter.",
+        "score": 0.2921051756005398,
+        "id": "25be1aa2-6ea2-4432-926c-ee82ca3562a9",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:41:29.602384+00:00"
+      },
+      {
+        "memory": "Melanie had a blast during a recent family outing and expressed a desire to plan another family outing this summer.",
+        "score": 0.29203708893387315,
+        "id": "f8932503-7e15-42bb-b8e6-cfc026170dcc",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:09.705233+00:00"
+      },
+      {
+        "memory": "Melanie had a fun family day where they played games, ate good food, and spent quality time together, emphasizing that family moments make life awesome.",
+        "score": 0.2909772956005398,
+        "id": "fe5f6321-e513-41cf-91cd-9ea9fbdcf99f",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:19.171938+00:00"
+      },
+      {
+        "memory": "Melanie expressed enthusiasm about an adoption agency Caroline is considering and asked what made her choose it.",
+        "score": 0.29019800893387315,
+        "id": "08e7aacc-1aac-453b-a362-bb3792b7d042",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:41:14.864023+00:00"
+      },
+      {
+        "memory": "Melanie expressed pride in Caroline's progress as a trans woman and inquired about the effect of her journey on her relationships.",
+        "score": 0.2898393889338731,
+        "id": "2be5a3de-60be-4fe1-a424-da77a6356732",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:10.161706+00:00"
+      }
+    ],
+    "search_latency_ms": 527.9,
+    "total_results": 100
+  }
+}

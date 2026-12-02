@@ -1,0 +1,113 @@
+{
+ "judge-full": {
+  "chat/completions:gpt-4o-mini": {
+   "completion_tokens": 649125,
+   "errors": 0,
+   "ms_total": 9906773.248541001,
+   "prompt_tokens": 46119301,
+   "requests": 3080
+  }
+ },
+ "judge-mem0": {
+  "chat/completions:gpt-4o-mini": {
+   "completion_tokens": 3415982,
+   "errors": 0,
+   "ms_total": 46998615.1964159,
+   "prompt_tokens": 29336470,
+   "requests": 12320
+  }
+ },
+ "judge-memoryhub": {
+  "chat/completions:gpt-4o-mini": {
+   "completion_tokens": 4600875,
+   "errors": 0,
+   "ms_total": 69554568.608509,
+   "prompt_tokens": 35691861,
+   "requests": 17060
+  }
+ },
+ "judge-memoryhub-tx": {
+  "chat/completions:gpt-4o-mini": {
+   "completion_tokens": 2281336,
+   "errors": 0,
+   "ms_total": 50757603.42795529,
+   "prompt_tokens": 111237300,
+   "requests": 9291
+  }
+ },
+ "judge-rag": {
+  "chat/completions:gpt-4o-mini": {
+   "completion_tokens": 2855723,
+   "errors": 0,
+   "ms_total": 44419532.21447213,
+   "prompt_tokens": 38793706,
+   "requests": 12320
+  }
+ },
+ "mem0": {
+  "chat/completions:gpt-4o-mini": {
+   "completion_tokens": 507298,
+   "errors": 0,
+   "ms_total": 10898582.271229101,
+   "prompt_tokens": 54060471,
+   "requests": 6301
+  },
+  "embeddings:text-embedding-3-large": {
+   "completion_tokens": 0,
+   "errors": 0,
+   "ms_total": 5728420.417459361,
+   "prompt_tokens": 688426,
+   "requests": 20891
+  }
+ },
+ "memoryhub": {
+  "chat/completions:gpt-4o-mini": {
+   "completion_tokens": 512064,
+   "errors": 0,
+   "ms_total": 11595903.402285831,
+   "prompt_tokens": 3511271,
+   "requests": 7790
+  },
+  "embeddings:text-embedding-3-large": {
+   "completion_tokens": 0,
+   "errors": 0,
+   "ms_total": 4159723.9406644856,
+   "prompt_tokens": 557447,
+   "requests": 16210
+  }
+ },
+ "rag": {
+  "embeddings:text-embedding-3-large": {
+   "completion_tokens": 0,
+   "errors": 0,
+   "ms_total": 629594.7225708514,
+   "prompt_tokens": 312270,
+   "requests": 1592
+  }
+ },
+ "smoke": {
+  "chat/completions:gpt-4o-mini": {
+   "completion_tokens": 1,
+   "errors": 0,
+   "ms_total": 1497.4220460135257,
+   "prompt_tokens": 12,
+   "requests": 1
+  },
+  "embeddings:text-embedding-3-large": {
+   "completion_tokens": 0,
+   "errors": 0,
+   "ms_total": 6037.754072989628,
+   "prompt_tokens": 170,
+   "requests": 19
+  }
+ },
+ "test": {
+  "models-not-real:gpt-4o-mini": {
+   "completion_tokens": 0,
+   "errors": 1,
+   "ms_total": 219.3589009984862,
+   "prompt_tokens": 0,
+   "requests": 1
+  }
+ }
+}

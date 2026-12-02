@@ -1,0 +1,720 @@
+{
+  "question_id": "conv0_q9",
+  "conversation_idx": 0,
+  "category": 2,
+  "category_name": "temporal",
+  "question": "When did Caroline meet up with her friends, family, and mentors?",
+  "ground_truth_answer": "The week before 9 June 2023",
+  "evidence": [
+    "D3:11"
+  ],
+  "user_id": "locomo_0_b58f8ec2",
+  "reference_date": "9:55 am on 22 October, 2023",
+  "retrieval": {
+    "search_query": "When did Caroline meet up with her friends, family, and mentors?",
+    "search_results": [
+      {
+        "memory": "Caroline mentors a transgender teen who is similar to her, focusing on building confidence and finding positive strategies, which has been effective. They had a great time at the LGBT pride event in June 2023.",
+        "score": 0.6380985566666667,
+        "id": "ecd9702f-3e29-4f33-8b89-f71302f58872",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:05.298872+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around her and is committed to promoting LGBTQ rights and living authentically.",
+        "score": 0.5777044391076115,
+        "id": "2b85a1ce-2769-4d54-92c2-ae4228ae1b52",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:14.546603+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around and promoting LGBTQ rights, expressing a desire to live authentically and help others do the same.",
+        "score": 0.5752156257742782,
+        "id": "2551c8f5-9afb-4b3c-947f-9f5d9f096f14",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:30.180098+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around her and is committed to promoting LGBTQ rights and living authentically while helping others do the same.",
+        "score": 0.5731009524409449,
+        "id": "958dec02-2ac8-48e1-bdad-d834d41aff49",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:22.235531+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around and is committed to promoting LGBTQ rights and living authentically while helping others do the same.",
+        "score": 0.5712770391076115,
+        "id": "7cecd85b-7fec-4e43-96cb-e79939e9ac9c",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:26.301513+00:00"
+      },
+      {
+        "memory": "Caroline values family time and expresses that it matters to her, indicating a strong appreciation for moments spent with loved ones.",
+        "score": 0.5472847433333333,
+        "id": "da2e90a7-fe3b-4480-964b-6e2989fed21d",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:47.772849+00:00"
+      },
+      {
+        "memory": "Caroline had a picnic with her friends and family last week, appreciating their support during her transition.",
+        "score": 0.44722624552009366,
+        "id": "a979da43-b2d9-4e8e-9ea6-c828eea30ae5",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:31.968082+00:00"
+      },
+      {
+        "memory": "Caroline had a picnic with her friends and family last week, appreciating their support during her transition.",
+        "score": 0.4470198455200936,
+        "id": "14eac621-e0f9-4081-931a-9f8a7b238ea8",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:45.971355+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference around December 10, 2026, where she met and connected with people who have gone through similar journeys, feeling accepted in a welcoming environment.",
+        "score": 0.437144378853427,
+        "id": "02b53e71-ab71-4389-a040-0d5f2f6d2279",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:45.967886+00:00"
+      },
+      {
+        "memory": "Caroline's friends, family, and mentors are her sources of motivation and strength, helping her to push on in her journey.",
+        "score": 0.43169497885342695,
+        "id": "8e8f010d-c48f-430a-9712-095469579387",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:59.140018+00:00"
+      },
+      {
+        "memory": "Caroline had a picnic with friends around the week of November 24, 2026.",
+        "score": 0.42892817885342693,
+        "id": "36c525a2-f805-4213-b6d1-375a3adaf630",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:24.361675+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on July 10, 2023, where she connected with people who have gone through similar journeys and felt welcomed and accepted.",
+        "score": 0.42772533885342695,
+        "id": "1d22d1ea-a7fa-4276-8efa-a472baf97157",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:11.531390+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on July 10, 2023, where she connected with people who have gone through similar journeys and felt welcomed and accepted.",
+        "score": 0.42770761885342695,
+        "id": "4ca75807-a65b-46ae-a723-884b73934b69",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:51.767495+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on July 10, 2023, where she connected with people who have gone through similar journeys and felt welcomed.",
+        "score": 0.42689834552009365,
+        "id": "62c27299-9f6e-4a3d-b468-e1c1e5b130c7",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:05.709326+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on December 12, 2026, where she met and connected with people who have gone through similar journeys, feeling accepted in a welcoming environment.",
+        "score": 0.4247448721867603,
+        "id": "3f7a458d-a77c-430a-99d0-80baf8858e75",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:42.256398+00:00"
+      },
+      {
+        "memory": "Caroline had a day out with friends on the weekend of September 9-10, 2023, where they went biking and saw some cool sights, describing the experience as refreshing.",
+        "score": 0.42398467218676034,
+        "id": "e0ca1965-4f40-4ace-9bb8-5d42f6bf6d4b",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:24.732533+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on December 10, 2026, where she connected with others who have gone through similar journeys, feeling welcomed and supported.",
+        "score": 0.4221326455200936,
+        "id": "799d47f0-2c95-44e5-b92d-98b295772c73",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:59.194574+00:00"
+      },
+      {
+        "memory": "Caroline participated in a school event around June 2, 2023, where she talked about her transgender journey and encouraged students to get involved in the LGBTQ community, reflecting on the positive reactions from the students.",
+        "score": 0.42007011218676027,
+        "id": "91adc15c-e5f1-4761-93ad-267996650038",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:36.083928+00:00"
+      },
+      {
+        "memory": "Caroline joined a mentorship program for LGBTQ youth during the weekend of July 15-16, 2023, and finds it rewarding to help the community.",
+        "score": 0.41884011218676026,
+        "id": "9d53e513-0101-44fd-8988-c9ca114aa1dd",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:47:55.629859+00:00"
+      },
+      {
+        "memory": "Caroline had a picnic with her friends and family last week, which she enjoyed.",
+        "score": 0.41443404552009366,
+        "id": "e19d2516-1593-4aa4-9ccb-0729585e3ac1",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:39.385188+00:00"
+      },
+      {
+        "memory": "Caroline acknowledged the invaluable help she received from friends, family, and role models during her transition, which helped her discover her true self.",
+        "score": 0.41045755885342694,
+        "id": "86e728d1-1e7a-4c5c-8a2b-e2e97ab61809",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:01.137652+00:00"
+      },
+      {
+        "memory": "Caroline has known her friends for 4 years since moving from her home country, and their love and support have been crucial for her, especially after a tough breakup.",
+        "score": 0.41031482552009363,
+        "id": "e08882a9-7ccc-4ded-9b32-58fa51b0c140",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:04.045952+00:00"
+      },
+      {
+        "memory": "Caroline appreciates her friends and family for their support during her transition, stating that their love, guidance, and acceptance have been instrumental in her growth.",
+        "score": 0.40997560000000005,
+        "id": "8c2fb803-53a9-4e9c-bac7-0557eebda5b2",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:39.383701+00:00"
+      },
+      {
+        "memory": "Caroline participated in a school event around November 30, 2026, where she talked about her transgender journey and encouraged students to get involved in the LGBTQ community, reflecting on her progress since starting her transition three years ago.",
+        "score": 0.40777947885342697,
+        "id": "8ae54076-3a31-41f2-837c-fb57214de879",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:32.168058+00:00"
+      },
+      {
+        "memory": "Caroline shared a photo of a family gathering where they posed for a picture in a yard around the week of June 2, 2023.",
+        "score": 0.40707024552009363,
+        "id": "de26933f-b98d-4e67-bfa2-56f3239f1f4c",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:59.142415+00:00"
+      },
+      {
+        "memory": "Caroline joined a mentorship program for LGBTQ youth around July 15, 2023, and finds it rewarding to help the community.",
+        "score": 0.40176187218676035,
+        "id": "a1526b88-aba0-4fe2-a1cc-338ba41044b0",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:15.597376+00:00"
+      },
+      {
+        "memory": "Caroline appreciates the importance of friendship and compassion during her transition, feeling lucky to have friends and family supporting her.",
+        "score": 0.3988155133333333,
+        "id": "ad16ed02-aa9e-4a4a-998b-624fe1080c2f",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:24.360053+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ pride parade around June 26, 2023, where she felt a sense of belonging and was inspired by the happiness and growth of the community.",
+        "score": 0.398610378853427,
+        "id": "9c0d881d-4fd7-4d1c-9717-a0585965025b",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:36.209280+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ pride event that was encouraging and filled with love and acceptance, where she saw her mentee's face light up with support, marking it as a special moment.",
+        "score": 0.398127618853427,
+        "id": "4531c0c8-3ac1-4466-a996-d3cff4713e69",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:40.707924+00:00"
+      },
+      {
+        "memory": "Caroline felt powerful giving her talk at the school event around June 2, 2023, where she shared her transgender journey, struggles, and personal development since coming out. She was grateful to see how the audience related to her message and felt inspired to become better allies.",
+        "score": 0.39701771218676035,
+        "id": "469665c6-8b13-4378-b6fc-540569e91873",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:39.601928+00:00"
+      },
+      {
+        "memory": "Caroline's mentoring program for LGBTQ youth is going great as of July 17, 2023. She has met some amazing young individuals and finds it inspiring to support them, noting their resilience and strength.",
+        "score": 0.396526478853427,
+        "id": "5834994b-a6b9-40a5-9ddc-bf4eae49f1e5",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:00.877391+00:00"
+      },
+      {
+        "memory": "Caroline inspired others by sharing her transgender journey at a school event around June 2, 2023, encouraging students to get involved in the LGBTQ community and reflecting on the positive reactions from the audience.",
+        "score": 0.3950993455200937,
+        "id": "a08b46ff-a5a5-4418-902f-80a2a26fa6e5",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:42.427420+00:00"
+      },
+      {
+        "memory": "Caroline is attending a transgender conference in December 2026, where she is excited to meet others in the community and learn more about advocacy.",
+        "score": 0.3950411121867603,
+        "id": "38c8d43c-1f1f-48f4-838b-84ea14bf6430",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:52.608209+00:00"
+      },
+      {
+        "memory": "Caroline expressed that family love and support is the best around December 1, 2026.",
+        "score": 0.3946175455200936,
+        "id": "52b40837-7ea9-4d09-8ba4-f0d4576316e6",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:34.266278+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ support group on November 30, 2026, and found it to be a powerful experience.",
+        "score": 0.39049579885342695,
+        "id": "d6556312-f02b-433f-b359-ea28994c688d",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:16.031065+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ pride parade around June 26, 2026, where she felt a sense of belonging and was amazed by the happiness and growth of the community.",
+        "score": 0.389582738853427,
+        "id": "7f55097d-71ab-41f8-9342-2037a7f6ba3f",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:15.217770+00:00"
+      },
+      {
+        "memory": "Caroline transitioned and found acceptance with invaluable help from friends, family, and role models who supported her through tough times and helped her discover her true self.",
+        "score": 0.38938148666666667,
+        "id": "93931848-5241-4507-94c8-a55a83ea8fa8",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:05.398006+00:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, making it a top memory.",
+        "score": 0.3884363121867603,
+        "id": "dcb82c54-cb80-4eb9-8166-0774bf55060b",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:12.950100+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ pride parade around July 8, 2023, where she felt accepted and happy being around people who celebrated her, making it a top memory.",
+        "score": 0.38842791218676026,
+        "id": "2d82906b-32f3-45c0-b3e8-258f836f6cc5",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:58.412297+00:00"
+      },
+      {
+        "memory": "Caroline expressed gratitude for her friends' support during difficult times and inquired about who supports Melanie.",
+        "score": 0.3874564933333333,
+        "id": "cbf24cfc-4f64-473c-85c7-90bb2f3ac8a2",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:04.049109+00:00"
+      },
+      {
+        "memory": "Caroline and her mentee attended an LGBT pride event last month, which was encouraging due to the love and acceptance present.",
+        "score": 0.386720998853427,
+        "id": "8c674cb8-7c21-431b-9e11-e46ff076a46f",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:15.600965+00:00"
+      },
+      {
+        "memory": "Caroline expressed gratitude for her support network, stating they have provided love, guidance, and acceptance during her transition.",
+        "score": 0.38671016666666663,
+        "id": "4ccacbc2-15f2-45be-b9ff-b293b5a951c7",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:31.969797+00:00"
+      },
+      {
+        "memory": "Caroline and her mentee attended an LGBT pride event last month, which was encouraging and filled with love and acceptance.",
+        "score": 0.386031578853427,
+        "id": "37e2d5be-ee02-4f90-b284-8754bbbfddca",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:27.390987+00:00"
+      },
+      {
+        "memory": "Caroline is mentoring a transgender teen, focusing on building confidence and positive strategies, and they attended an LGBT pride event together last month.",
+        "score": 0.38574317885342696,
+        "id": "e94c395d-6c49-4ad0-b2ca-c48b8269b77f",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:35.139941+00:00"
+      },
+      {
+        "memory": "Caroline joined a new LGBTQ activist group on July 18, 2023, where she is meeting many passionate individuals about rights and community support, finding it fulfilling and impactful.",
+        "score": 0.3828653788534269,
+        "id": "b08ccbbd-c517-4f1b-b1c8-459e82506443",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:48:45.000398+00:00"
+      },
+      {
+        "memory": "Caroline is going to a transgender conference in December 2023, expressing excitement about meeting others in the community and learning more about advocacy.",
+        "score": 0.38285177885342697,
+        "id": "a757cf06-be21-4958-baaa-ee139bd6aa88",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:57.272559+00:00"
+      },
+      {
+        "memory": "Caroline went hiking around the week of August 20, 2023, and encountered some people that upset her, prompting her to try to apologize to them.",
+        "score": 0.38218544552009365,
+        "id": "2d11032a-d7cb-4751-8746-dc95f978b2a5",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:17.193607+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 24, 2026, which she found enlightening and has influenced her career goals.",
+        "score": 0.38207757885342697,
+        "id": "f06eb063-f50b-4f9a-aca0-3d400c267aad",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:19.091307+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 24, 2023, which she found enlightening.",
+        "score": 0.3819046455200936,
+        "id": "d20af96c-f6e5-45a1-9b81-5c121c756153",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:06.044240+00:00"
+      },
+      {
+        "memory": "Caroline and Melanie reminisced about having a great time at the Pride festival last year, highlighting the importance of supportive friends.",
+        "score": 0.3813048855200936,
+        "id": "cefc76b8-e02a-4b0e-acc9-322adb4d46b5",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:26.684359+00:00"
+      },
+      {
+        "memory": "Caroline and her mentee had a great time at the LGBT pride event last month.",
+        "score": 0.38130204552009367,
+        "id": "a404e726-1c8c-4cd5-a081-4373dbf719b0",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:07.956502+00:00"
+      },
+      {
+        "memory": "Caroline contacted her mentor for adoption advice around October 13, 2023, feeling ready to be a mom and share her love and family.",
+        "score": 0.38106097885342693,
+        "id": "290e547b-80a0-43ff-9e41-0d5fdb044011",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:56:29.539482+00:00"
+      },
+      {
+        "memory": "Caroline expressed gratitude for her support network, stating that their love, guidance, and acceptance have been instrumental in her transition.",
+        "score": 0.3805756,
+        "id": "87e02572-2741-4fc3-afc9-9e20925ab92e",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:45.969708+00:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade a few weeks prior to July 15, 2023, which she described as a special memory.",
+        "score": 0.38030524552009365,
+        "id": "1935328a-6ea8-4e42-b0bb-3670c2dfd185",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:55.763715+00:00"
+      },
+      {
+        "memory": "Caroline suggested planning a family outing or a special catch-up trip just for her and Melanie during the summer of 2023, emphasizing the opportunity to explore nature together.",
+        "score": 0.3802691521867603,
+        "id": "57259101-8ad0-41da-abd9-f571c64b353c",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:12.214347+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on June 30, 2023, which she found enlightening.",
+        "score": 0.37983577885342695,
+        "id": "ff2e9835-d7be-4c68-9519-6fc148353e49",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:29.503488+00:00"
+      },
+      {
+        "memory": "Caroline asked Melanie how her family has been supportive during her move.",
+        "score": 0.379383578853427,
+        "id": "80355f15-a886-4fe1-b310-9c83d4e74333",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:30.152840+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 24, 2026, which she found enlightening.",
+        "score": 0.3777273121867603,
+        "id": "41c5baea-03bc-4b02-b67e-d4b4c46e6bd2",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:58.770168+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 25, 2026, which she found enlightening.",
+        "score": 0.37757104552009363,
+        "id": "82a77938-4d98-4284-b48f-40e444f18bac",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:12.525829+00:00"
+      },
+      {
+        "memory": "Caroline had a refreshing day out biking with friends on the weekend of September 9-10, 2023, where they saw some cool sights.",
+        "score": 0.37736457885342695,
+        "id": "ca2cf5a5-719e-47b7-bc62-53dde3899929",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:40.226342+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ pride parade around June 26, 2023, which made her feel a sense of belonging and showcased the growth of the community.",
+        "score": 0.3772640055200936,
+        "id": "11c95c91-b404-4b57-a1c4-480fb45b03dc",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:22.991861+00:00"
+      },
+      {
+        "memory": "Caroline went hiking the week of August 20, 2023, and had a negative encounter with some people, which bothered her. She attempted to apologize to them afterward.",
+        "score": 0.3772526455200936,
+        "id": "de1eedc7-f1d9-4f4f-8567-187f2c1bdeaf",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:30.176060+00:00"
+      },
+      {
+        "memory": "Caroline expressed gratitude for her support network, stating they have been amazing and have provided love, guidance, and acceptance throughout her transition.",
+        "score": 0.37711791333333333,
+        "id": "faff73e1-eccb-4c15-ae21-fdb122e8292c",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:28.736969+00:00"
+      },
+      {
+        "memory": "Caroline has been meeting many passionate individuals in her new LGBTQ activist group since joining on July 18, 2023.",
+        "score": 0.37658651218676026,
+        "id": "1bc1c8f3-cd51-4e9f-ba2f-f8fe24e51933",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:48:54.715266+00:00"
+      },
+      {
+        "memory": "Caroline went hiking the week of August 20, 2023, and encountered some people that bothered her, prompting her to apologize to them afterward.",
+        "score": 0.37601195218676026,
+        "id": "ae13b8ed-925e-48df-b540-95285c10d1ac",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:47.283855+00:00"
+      },
+      {
+        "memory": "Caroline went hiking the week of August 20, 2023, and encountered a difficult situation with some people, which bothered her. She attempted to apologize to them afterward.",
+        "score": 0.3754019788534269,
+        "id": "67925c69-02ac-4376-857f-c7d5d68f70c9",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:22.231481+00:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade on August 11, 2023, where she felt a lot of energy and love, which made her proud and reminded her of the importance of standing up for equality.",
+        "score": 0.37484051218676034,
+        "id": "f0683c1d-ee52-4de9-b0ab-3b3b0dc3b386",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:49:56.857682+00:00"
+      },
+      {
+        "memory": "Caroline participated in an LGBTQ+ pride parade around July 15, 2023, feeling accepted and happy among people who celebrated her, marking it as a top memory.",
+        "score": 0.37477853218676027,
+        "id": "a6f5e486-dae1-4e9b-830e-2e3531277867",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:27.554026+00:00"
+      },
+      {
+        "memory": "Caroline experienced a special moment when her mentee's face lit up upon seeing the support at the LGBT pride event.",
+        "score": 0.374264818853427,
+        "id": "54c75ec6-16c0-4f5a-804b-59f6dd38d7e8",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:18.109849+00:00"
+      },
+      {
+        "memory": "Caroline is attending a transgender conference in July 2023, excited to meet others in the community and learn more about advocacy.",
+        "score": 0.37399047885342696,
+        "id": "08041936-bfdb-4803-aed6-ab4af3e6cf71",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:01.413415+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 25, 2026, which she found enlightening. The workshop covered different therapeutic methods and how to best work with transgender individuals, and she was inspired by the professionals' passion for creating safe spaces.",
+        "score": 0.373722618853427,
+        "id": "c7d5dc2c-73ee-4c37-b3cc-6224a70faf92",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:56.078835+00:00"
+      },
+      {
+        "memory": "Caroline went hiking the week of August 20, 2023, and had a negative encounter with some people, which bothered her enough to try to apologize to them.",
+        "score": 0.3735069121867603,
+        "id": "10bb9d1f-c387-412f-a629-944b3b5093d4",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:36.218250+00:00"
+      },
+      {
+        "memory": "Caroline had a day out biking with friends on the weekend of September 9, 2023, which she found refreshing and enjoyable.",
+        "score": 0.37289011218676027,
+        "id": "55d521ac-8a7d-44ad-9521-6b59730691fa",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:30.256925+00:00"
+      },
+      {
+        "memory": "Caroline attended a council meeting for adoption on July 14, 2023, which she found inspiring and emotional, reinforcing her determination to adopt.",
+        "score": 0.37250037885342696,
+        "id": "8018218b-370c-48c1-a43a-0bdc1bf282cc",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:32.005878+00:00"
+      },
+      {
+        "memory": "Caroline attended a council meeting for adoption on July 14, 2023, which she found inspiring and emotional, reinforcing her determination to adopt.",
+        "score": 0.3724960721867603,
+        "id": "c5927f5b-0f43-4eba-82de-b783cc417173",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:25.259234+00:00"
+      },
+      {
+        "memory": "The best moment for Caroline at the pride event was seeing her mentee's face light up when they witnessed the support.",
+        "score": 0.3717337121867603,
+        "id": "0c79df9b-2b4c-4e94-bf5a-9bdc4b6c1b23",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:35.143707+00:00"
+      },
+      {
+        "memory": "Caroline and Melanie discussed planning a special outing for just the two of them during the summer to catch up and explore nature.",
+        "score": 0.3717292455200936,
+        "id": "bede6628-bad6-47ee-a5d6-40640c02528b",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:26.682446+00:00"
+      },
+      {
+        "memory": "Caroline attended a council meeting for adoption on July 14, 2023, which inspired her and made her more determined to adopt.",
+        "score": 0.371497338853427,
+        "id": "329a522c-6958-46f4-9a1b-7180ecfbf9de",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:55.756061+00:00"
+      },
+      {
+        "memory": "Caroline's personal journey and the support she received made a significant difference in her life, motivating her to help others going through similar experiences.",
+        "score": 0.37133531218676025,
+        "id": "b3c9e0f5-c04c-42f0-b2ab-6505e6d404a2",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:01.947370+00:00"
+      },
+      {
+        "memory": "The best moment for Caroline at the pride event was seeing her mentee's face light up when they saw the support around them.",
+        "score": 0.3712678188534269,
+        "id": "4ca7f05e-1d3b-4f25-be9a-1196581a1644",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:27.392792+00:00"
+      },
+      {
+        "memory": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 18, 2023, where she is meeting passionate people and making a difference in rights and community support.",
+        "score": 0.3708799521867603,
+        "id": "f6c1a0cf-b64c-4cee-b0a8-8f29b7b6f12c",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:02.858076+00:00"
+      },
+      {
+        "memory": "Caroline had a day out biking with friends on September 9, 2023, which she found refreshing and enjoyable.",
+        "score": 0.37048337885342697,
+        "id": "91c3c7ee-ff99-46e1-9e98-eeb22bdc358b",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:35.255339+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's mentorship program for LGBTQ youth, highlighting the resilience of young people and asking Caroline to share some stories about her experiences.",
+        "score": 0.3698775988534269,
+        "id": "34ac3258-d4b1-4615-88b2-952250d11abd",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:02.812798+00:00"
+      },
+      {
+        "memory": "Caroline expressed excitement about planning a special outing with Melanie for summer 2023, emphasizing the opportunity to create awesome memories together.",
+        "score": 0.369727378853427,
+        "id": "d6217d6e-e0f0-463f-8637-8310510d2ed2",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:16.086027+00:00"
+      },
+      {
+        "memory": "Caroline feels lucky to have a great support system that has provided love and encouragement, which has been instrumental in her acceptance and growth during her transition.",
+        "score": 0.3687453121867603,
+        "id": "555e1a81-cb6a-4646-b32e-659394b0c66b",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:35.000765+00:00"
+      },
+      {
+        "memory": "Caroline's goal is to give children a loving home through adoption, and she feels grateful for the support she has received from friends and mentors as she works to turn her dream into a reality.",
+        "score": 0.36873437885342697,
+        "id": "672610fc-617e-4eb1-a562-44b2ecebd260",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:41:12.682966+00:00"
+      },
+      {
+        "memory": "Caroline is continuing to volunteer at the youth center, which is an important part of her life where she has made strong connections with people and believes in community support.",
+        "score": 0.36870657885342695,
+        "id": "497f8a61-adeb-4881-b8e2-ee3f311dd78a",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:49.709006+00:00"
+      },
+      {
+        "memory": "Caroline found the LGBTQ+ pride event she attended around July 8, 2023 to be awesome, feeling encouraged by the love and acceptance surrounding her.",
+        "score": 0.36791757885342696,
+        "id": "ca59a600-8196-4585-a38a-2637b5cbe7ff",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:12.110849+00:00"
+      },
+      {
+        "memory": "Caroline went hiking around August 18, 2023, and encountered a difficult situation with some people, which bothered her. She attempted to apologize to them afterward.",
+        "score": 0.3670655121867603,
+        "id": "6f7b3cfd-c20c-4b63-a5f5-a2ed831c0367",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:26.298062+00:00"
+      },
+      {
+        "memory": "Caroline expressed that transitioning and finding acceptance was not easy, but the support from friends, family, and role models was invaluable in helping her discover her true self.",
+        "score": 0.3669601121867603,
+        "id": "fb8d65cb-5684-46b3-9f18-37712e7a86db",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:52.660442+00:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade a few weeks ago, where she felt accepted and happy being around people who celebrated her, making it a top memory.",
+        "score": 0.36669397885342697,
+        "id": "22588045-5a37-4e22-bf1e-5f9500e1158a",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:00.613026+00:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade a few weeks ago, where she felt accepted and happy being around people who celebrated her, making it a top memory.",
+        "score": 0.36669397885342697,
+        "id": "ba27d3f1-15f8-4742-8346-4f0e324c9789",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:07.074636+00:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade a few weeks ago, where she felt accepted and happy being around people who celebrated her, making it a top memory.",
+        "score": 0.3666864455200936,
+        "id": "8c71fc4b-6e91-4f45-9933-90d70ce12710",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:19.143909+00:00"
+      },
+      {
+        "memory": "Caroline expressed gratitude for the opportunity to share her story and give others hope, emphasizing the importance of unique paths and collaboration in building a more inclusive and understanding world. She plans to continue using her voice to make a change and uplift others.",
+        "score": 0.3666284866666667,
+        "id": "84e351da-a9af-4c06-b2a2-1a21db06bc41",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:49.515765+00:00"
+      },
+      {
+        "memory": "Melanie expressed interest in hearing more about Caroline's relationship with her mentee, asking for details about their experiences together.",
+        "score": 0.36619661885342697,
+        "id": "d76f261c-7fd0-4078-b98d-10a4b8f272fd",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:07.958685+00:00"
+      },
+      {
+        "memory": "Caroline and Melanie had a great time at the Pride festival last year, appreciating the support from friends during the event.",
+        "score": 0.36470741218676034,
+        "id": "d1a818d6-9c1c-43bf-87b9-de4af5bdf0b2",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:07.633506+00:00"
+      },
+      {
+        "memory": "Caroline expressed that spending time with loved ones brings her immense happiness and makes her feel thankful, emphasizing that family is everything.",
+        "score": 0.3640832455200936,
+        "id": "9eb4505c-0e26-48fa-a038-31739b8c6596",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:25.086470+00:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade a few weeks before December 1, 2026, and shared a photo of the event featuring a rainbow flag and people walking down the street.",
+        "score": 0.3634820255200936,
+        "id": "5a8e81b1-501e-4f4f-bac2-38e71600a334",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:51.599815+00:00"
+      },
+      {
+        "memory": "Caroline found the pride parade she attended on August 11, 2023, to be inspiring, with a diverse crowd celebrating love and acceptance, which motivated her to continue advocating for LGBTQ rights.",
+        "score": 0.363478378853427,
+        "id": "9f0bbaad-27a4-41b1-8565-6b860edbce55",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:00.321437+00:00"
+      },
+      {
+        "memory": "Caroline passed the adoption agency interviews on October 20, 2023, marking a significant step towards her goal of having a family.",
+        "score": 0.3632960455200936,
+        "id": "e0fb965d-9376-4834-90a0-eb1d46a46760",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:44.323020+00:00"
+      }
+    ],
+    "search_latency_ms": 539.8,
+    "total_results": 100
+  }
+}

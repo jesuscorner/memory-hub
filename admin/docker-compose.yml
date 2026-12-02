@@ -1,0 +1,28 @@
+services:
+  app:
+    build: .
+    container_name: memory-hub-admin
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+    ports:
+      - "127.0.0.1:3100:3000"
+    networks:
+      - memory_hub_admin
+      - memory-hub_default
+    healthcheck:
+      test: ["CMD", "node", "scripts/healthcheck.mjs"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+networks:
+  memory_hub_admin:
+    name: memory_hub_admin
+  memory-hub_default:
+    # Default network of the main stack (top-level `name: memory-hub`).
+    name: memory-hub_default
+    external: true

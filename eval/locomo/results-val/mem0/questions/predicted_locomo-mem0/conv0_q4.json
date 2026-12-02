@@ -1,0 +1,720 @@
+{
+  "question_id": "conv0_q4",
+  "conversation_idx": 0,
+  "category": 1,
+  "category_name": "multi-hop",
+  "question": "What is Caroline's identity?",
+  "ground_truth_answer": "Transgender woman",
+  "evidence": [
+    "D1:5"
+  ],
+  "user_id": "locomo_0_b58f8ec2",
+  "reference_date": "9:55 am on 22 October, 2023",
+  "retrieval": {
+    "search_query": "What is Caroline's identity?",
+    "search_results": [
+      {
+        "memory": "Caroline values having supportive people around and promoting LGBTQ rights, expressing a desire to live authentically and help others do the same.",
+        "score": 0.6340243057742782,
+        "id": "2551c8f5-9afb-4b3c-947f-9f5d9f096f14",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:30.180098+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around her and is committed to promoting LGBTQ rights and living authentically.",
+        "score": 0.6197567724409448,
+        "id": "2b85a1ce-2769-4d54-92c2-ae4228ae1b52",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:14.546603+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around and is committed to promoting LGBTQ rights and living authentically while helping others do the same.",
+        "score": 0.6170570124409448,
+        "id": "7cecd85b-7fec-4e43-96cb-e79939e9ac9c",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:26.301513+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around her and is committed to promoting LGBTQ rights and living authentically while helping others do the same.",
+        "score": 0.6138007724409449,
+        "id": "958dec02-2ac8-48e1-bdad-d834d41aff49",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:22.235531+00:00"
+      },
+      {
+        "memory": "Caroline values representing inclusivity and diversity in her art, using it to advocate for the LGBTQ+ community and promote acceptance.",
+        "score": 0.6023186124409449,
+        "id": "f2e75d17-9f33-443f-8011-4901897e0623",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:06.379833+00:00"
+      },
+      {
+        "memory": "Caroline mentors a transgender teen who is similar to her, focusing on building confidence and finding positive strategies, which has been effective. They had a great time at the LGBT pride event in June 2023.",
+        "score": 0.5907174233333333,
+        "id": "ecd9702f-3e29-4f33-8b89-f71302f58872",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:05.298872+00:00"
+      },
+      {
+        "memory": "Caroline values family time and expresses that it matters to her, indicating a strong appreciation for moments spent with loved ones.",
+        "score": 0.5196233833333334,
+        "id": "da2e90a7-fe3b-4480-964b-6e2989fed21d",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:47.772849+00:00"
+      },
+      {
+        "memory": "Caroline created a painting titled 'Embracing Identity' that represents finding comfort and love in being oneself, with the woman in the painting symbolizing the journey of acceptance. The aim was to convey warmth, love, and self-acceptance.",
+        "score": 0.4041620721867603,
+        "id": "d2930d55-dc66-47e3-a898-13e1997435c6",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:15.495394+00:00"
+      },
+      {
+        "memory": "Caroline participated in a school event around November 30, 2026, where she talked about her transgender journey and encouraged students to get involved in the LGBTQ community, reflecting on her progress since starting her transition three years ago.",
+        "score": 0.3924329521867603,
+        "id": "8ae54076-3a31-41f2-837c-fb57214de879",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:32.168058+00:00"
+      },
+      {
+        "memory": "Caroline transitioned and found acceptance with invaluable help from friends, family, and role models who supported her through tough times and helped her discover her true self.",
+        "score": 0.3921498666666667,
+        "id": "93931848-5241-4507-94c8-a55a83ea8fa8",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:05.398006+00:00"
+      },
+      {
+        "memory": "Caroline has been on a long journey of self-discovery and is proud of how far she has come in her transition.",
+        "score": 0.39120441885342694,
+        "id": "68f49ee9-1d22-48eb-b7f3-5443990f88a8",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:21.827827+00:00"
+      },
+      {
+        "memory": "Caroline expressed her hope to build her own family through adoption, emphasizing the importance of providing a loving home for children who haven't had that before. She views adoption as a way of giving back and showing love and acceptance.",
+        "score": 0.3888617121867603,
+        "id": "4c2be2a2-34e0-4088-a1f8-be99c3149ba2",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:37.040648+00:00"
+      },
+      {
+        "memory": "Caroline inspired others by sharing her transgender journey at a school event around June 2, 2023, encouraging students to get involved in the LGBTQ community and reflecting on the positive reactions from the audience.",
+        "score": 0.38728511218676026,
+        "id": "a08b46ff-a5a5-4418-902f-80a2a26fa6e5",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:42.427420+00:00"
+      },
+      {
+        "memory": "Caroline feels that being herself and living honestly is freeing, allowing her to accept who she is and be content.",
+        "score": 0.38303477885342696,
+        "id": "b3306c68-089f-4107-924d-4c5b40a4ee3c",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:10.166607+00:00"
+      },
+      {
+        "memory": "Caroline participated in a school event around June 2, 2023, where she talked about her transgender journey and encouraged students to get involved in the LGBTQ community, reflecting on the positive reactions from the students.",
+        "score": 0.3789673121867603,
+        "id": "91adc15c-e5f1-4761-93ad-267996650038",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:36.083928+00:00"
+      },
+      {
+        "memory": "Caroline expressed pride in her journey and how far she has come, indicating it has been a long road to finding her authentic self.",
+        "score": 0.378640078853427,
+        "id": "a5ddf1a7-13f8-47b2-9231-97ffff5c1f90",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:27.561279+00:00"
+      },
+      {
+        "memory": "Caroline hopes to build her own family through adoption, aiming to provide a loving home for children who haven't had that before, viewing it as a way to give back and show love and acceptance.",
+        "score": 0.3741521121867603,
+        "id": "5745a906-1cec-4866-aa6a-11c5ab0806b8",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:05.391376+00:00"
+      },
+      {
+        "memory": "Caroline's journey as a trans woman has changed her relationships; while some friends have supported her, others have struggled to accept her, leading her to feel happier around those who love and accept her.",
+        "score": 0.37398467885342696,
+        "id": "b35a433d-633f-44a3-90a0-c32afe7357f9",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:18.238112+00:00"
+      },
+      {
+        "memory": "Caroline expressed gratitude for the opportunity to share her story and give others hope, emphasizing the importance of unique paths and collaboration in building a more inclusive and understanding world. She plans to continue using her voice to make a change and uplift others.",
+        "score": 0.372979,
+        "id": "84e351da-a9af-4c06-b2a2-1a21db06bc41",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:49.515765+00:00"
+      },
+      {
+        "memory": "Caroline's favorite book is 'Becoming Nicole' by Amy Ellis Nutt, which she found inspiring as it tells the true story of a trans girl and her family, giving her hope for her own path.",
+        "score": 0.37252164552009365,
+        "id": "bcc8a1ff-8a1f-4790-9572-0e0e816d4c3a",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:19.392228+00:00"
+      },
+      {
+        "memory": "Caroline expressed that transitioning and finding acceptance was not easy, but the support from friends, family, and role models was invaluable in helping her discover her true self.",
+        "score": 0.37240213885342693,
+        "id": "fb8d65cb-5684-46b3-9f18-37712e7a86db",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:52.660442+00:00"
+      },
+      {
+        "memory": "Caroline's painting titled 'Embracing Identity' represents the journey of acceptance, showcasing warmth, love, and self-acceptance.",
+        "score": 0.3708723121867603,
+        "id": "5cef28e3-6431-4546-a5a1-2b055145e0ba",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:26.758223+00:00"
+      },
+      {
+        "memory": "Caroline feels that painting helps her explore her identity and be true to herself, describing it as therapeutic and empowering.",
+        "score": 0.36882915885342693,
+        "id": "ff834d33-07f7-4b50-8b10-d2251108e07a",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:22.233489+00:00"
+      },
+      {
+        "memory": "Caroline attended a transgender poetry reading on November 3, 2023, where transgender individuals shared their stories through poetry, creating a powerful and empowering atmosphere for self-expression.",
+        "score": 0.36845646552009365,
+        "id": "edbb0c71-aadb-4c69-bd81-b5f88a216da7",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:36.792153+00:00"
+      },
+      {
+        "memory": "Caroline feels that art gives her a sense of freedom and values having supportive people around her. She is committed to promoting LGBTQ rights and living authentically, aiming to help others do the same.",
+        "score": 0.3681562188534269,
+        "id": "5d1e67da-e3b0-46e0-877c-cef887ed343a",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:05.393085+00:00"
+      },
+      {
+        "memory": "Caroline's journey as a trans woman has changed her relationships, with some friends supporting her while others could not handle the change, leading her to feel happier around those who accept and love her.",
+        "score": 0.36789864552009366,
+        "id": "a409950e-4588-442c-b62d-fd1f9503659b",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:26.851336+00:00"
+      },
+      {
+        "memory": "Caroline's dream is to create a safe and loving home for children through adoption, emphasizing that love and acceptance should be everyone's right and that she wants the kids to experience it.",
+        "score": 0.36712517885342694,
+        "id": "048c2598-e7fb-428a-8a0a-8a2811e39c60",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:41.475238+00:00"
+      },
+      {
+        "memory": "Caroline is part of a group called 'Connected LGBTQ Activists', which consists of diverse individuals working towards positive changes in the community. They have regular meetings, plan events, and campaigns to support each other and advocate for rights.",
+        "score": 0.36624435333333333,
+        "id": "b24e3e72-2505-418d-b841-84ff21b07542",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:48:51.092483+00:00"
+      },
+      {
+        "memory": "Caroline acknowledged the invaluable help she received from friends, family, and role models during her transition, which helped her discover her true self.",
+        "score": 0.36622653885342693,
+        "id": "86e728d1-1e7a-4c5c-8a2b-e2e97ab61809",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:01.137652+00:00"
+      },
+      {
+        "memory": "Caroline's goal is to give children a loving home through adoption, and she feels grateful for the support she has received from friends and mentors as she works to turn her dream into a reality.",
+        "score": 0.36579075218676027,
+        "id": "672610fc-617e-4eb1-a562-44b2ecebd260",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:41:12.682966+00:00"
+      },
+      {
+        "memory": "Caroline created a stained glass window for a local church that symbolizes how time changes our lives, reflecting her journey as a transgender woman and the importance of accepting growth and change, shared with Melanie around August 25, 2023.",
+        "score": 0.36577224552009363,
+        "id": "3d407ca8-a4bc-4e17-8ab2-8543673cf1a4",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:21.921175+00:00"
+      },
+      {
+        "memory": "Caroline attended a transgender poetry reading on November 30, 2026, where transgender individuals shared their stories through poetry. The event was empowering and provided a safe space for self-expression, celebrating their identities.",
+        "score": 0.365439758853427,
+        "id": "56d00d59-4cfa-4f91-be0b-dd8bcbe44edd",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:17.013064+00:00"
+      },
+      {
+        "memory": "Caroline is considering working with transgender individuals to help them accept themselves and support their mental health.",
+        "score": 0.3641247121867603,
+        "id": "8765ca44-ac94-4924-a751-ef9fc66c0a9a",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:56.070445+00:00"
+      },
+      {
+        "memory": "Caroline is considering a career in counseling and mental health, specifically aiming to support trans individuals in accepting themselves and improving their mental health.",
+        "score": 0.36378767885342694,
+        "id": "fc3e12d4-948c-47b4-af95-068d71284229",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:19.088505+00:00"
+      },
+      {
+        "memory": "Caroline found self-acceptance after a long process and is now ready to offer love and support to those who need it, feeling empowered to make a positive difference in someone's life.",
+        "score": 0.3629787121867603,
+        "id": "6725d040-67f3-47da-b6fc-ad1a20fd6dba",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:05.395675+00:00"
+      },
+      {
+        "memory": "Caroline expressed that finding self-acceptance was a long process, but she is now ready to offer love and support to those who need it, feeling empowered to make a positive difference in someone's life.",
+        "score": 0.36223171218676026,
+        "id": "bd0c8c2e-b28c-454f-98df-f4f36c90bd72",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:46.636393+00:00"
+      },
+      {
+        "memory": "Caroline expressed that finding self-acceptance was a long process, but she is now ready to offer love and support to those who need it, feeling empowered to make a positive difference in someone's life.",
+        "score": 0.36222604552009363,
+        "id": "e3dc147b-33a6-4634-af40-a05c22801078",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:49.880177+00:00"
+      },
+      {
+        "memory": "Caroline found self-acceptance after a long process and is now ready to offer love and support to those in need, feeling empowered to make a positive difference.",
+        "score": 0.3620264788534269,
+        "id": "c1ad2f57-6345-4b61-bd51-90b55260ab87",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:01.133877+00:00"
+      },
+      {
+        "memory": "Caroline is exploring a career in counseling and mental health, aiming to help trans people accept themselves and support their mental health.",
+        "score": 0.36161707218676026,
+        "id": "a791c569-151d-4f30-93b0-f774e98ab026",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:12.523634+00:00"
+      },
+      {
+        "memory": "Caroline feels liberated and empowered while painting, which she finds therapeutic and a way to explore her identity and be true to herself.",
+        "score": 0.360633198853427,
+        "id": "cf83f8c9-75bf-44dc-ac89-eeb3474f08f7",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:30.178257+00:00"
+      },
+      {
+        "memory": "Caroline's necklace, featuring a cross and a heart, is a special gift from her grandma in Sweden, given to her when she was young. It symbolizes love, faith, and strength, serving as a reminder of her roots and the support she receives from her family.",
+        "score": 0.3595295121867603,
+        "id": "6059dc14-d62e-4306-81ef-262789482f2c",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:31.455099+00:00"
+      },
+      {
+        "memory": "Caroline's art focuses on expressing her trans experience, aiming to help people understand the trans community through her storytelling.",
+        "score": 0.35928895885342693,
+        "id": "f662c0da-e411-43ab-b9e2-b25ff38f5969",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:18.452525+00:00"
+      },
+      {
+        "memory": "Caroline is motivated to pursue a career in counseling to help trans individuals accept themselves and support their mental health.",
+        "score": 0.3588766121867603,
+        "id": "2ba8a9c8-e7cc-4276-9078-183213983ac5",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:58.768144+00:00"
+      },
+      {
+        "memory": "Caroline created a painting to represent her path as a transgender woman, using red and blue to symbolize the binary gender system and a mix of colors to convey the idea of breaking free from rigid thinking. The painting serves as a reminder to love her authentic self, reflecting her journey toward self-acceptance and pride.",
+        "score": 0.3588005121867603,
+        "id": "cd33bf75-68d0-4b76-bd7e-5e0bfd9f3820",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:07.861839+00:00"
+      },
+      {
+        "memory": "Caroline's dream is to create a safe and loving home for children, believing that love and acceptance should be everyone's right.",
+        "score": 0.3581522455200936,
+        "id": "bb4a0d8a-c63d-4497-a428-0b0f6ec592f9",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:01.130085+00:00"
+      },
+      {
+        "memory": "Caroline uses painting and drawing to express her feelings and explore her gender identity, finding it particularly important during her transition.",
+        "score": 0.35800602552009364,
+        "id": "0753eab8-adbf-439d-a88c-a13add32577d",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:18.234018+00:00"
+      },
+      {
+        "memory": "Caroline is mentoring a transgender teen, focusing on building confidence and positive strategies, and they attended an LGBT pride event together last month.",
+        "score": 0.3566917121867603,
+        "id": "e94c395d-6c49-4ad0-b2ca-c48b8269b77f",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:35.139941+00:00"
+      },
+      {
+        "memory": "Caroline believes that having supportive people around and promoting LGBTQ rights helps her live authentically and she wants to help others do the same.",
+        "score": 0.3565636455200936,
+        "id": "f5831518-26da-4283-bc20-b208ed0b999f",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:10.629306+00:00"
+      },
+      {
+        "memory": "Caroline's dream is to create a safe and loving home for children through adoption, believing that love and acceptance should be everyone's right.",
+        "score": 0.35635100552009363,
+        "id": "618af54f-fffc-4dec-8b62-83c6a6fc8cbd",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:44.327176+00:00"
+      },
+      {
+        "memory": "Caroline is currently mentoring a transgender teen, focusing on building confidence and finding positive strategies, which has been rewarding for both of them.",
+        "score": 0.356239818853427,
+        "id": "ee74e93f-0301-4972-ba6a-e78777986a4c",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:07.954744+00:00"
+      },
+      {
+        "memory": "Caroline is keen on pursuing a career in counseling or working in mental health to support individuals with similar issues.",
+        "score": 0.3559338455200936,
+        "id": "caaab35c-cad1-4ac8-9d44-2a2a8cc2b7a9",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:35.344138+00:00"
+      },
+      {
+        "memory": "Caroline is currently mentoring a transgender teen, focusing on building confidence and finding positive strategies, which has been rewarding.",
+        "score": 0.355636978853427,
+        "id": "3e3fe3df-fb8b-424a-8e19-35c1281ccfad",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:12.114285+00:00"
+      },
+      {
+        "memory": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 18, 2023, where she is meeting passionate people and making a difference in rights and community support.",
+        "score": 0.354609578853427,
+        "id": "f6c1a0cf-b64c-4cee-b0a8-8f29b7b6f12c",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:02.858076+00:00"
+      },
+      {
+        "memory": "Melanie praised Caroline's painting titled 'Embracing Identity', appreciating its theme of self-acceptance and love, and inquired how art aids Caroline in her journey of self-discovery and acceptance.",
+        "score": 0.35404835885342695,
+        "id": "c5e9be63-03b4-4d14-a33c-4c3f0d4d274f",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:18.450696+00:00"
+      },
+      {
+        "memory": "Caroline's dream is to create a safe and loving home for children in need, believing that love and acceptance should be everyone's right.",
+        "score": 0.353302578853427,
+        "id": "9e275d4f-32d2-4afd-b3f7-534eb6d016a7",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:05.393516+00:00"
+      },
+      {
+        "memory": "Caroline believes that conversations about gender identity and inclusion are necessary and is thankful for the opportunity to give a voice to the trans community.",
+        "score": 0.3530872455200937,
+        "id": "faf78941-9366-4b28-96cd-e762d35b7573",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:39.605090+00:00"
+      },
+      {
+        "memory": "Caroline expressed that painting helps her explore her identity and feel liberated and empowered, describing it as therapeutic.",
+        "score": 0.3524236455200936,
+        "id": "74a303d4-831b-4733-bbec-6d7ce94f37ad",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:14.542963+00:00"
+      },
+      {
+        "memory": "Caroline expressed that painting helps her explore her identity and feel liberated and empowered, describing it as therapeutic.",
+        "score": 0.3523488721867603,
+        "id": "c74ef9ef-15be-4c1c-9cec-fc6b8afc821e",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:26.299826+00:00"
+      },
+      {
+        "memory": "Caroline is looking into a career in counseling and mental health, aiming to help trans people accept themselves and support their mental health.",
+        "score": 0.3522262455200937,
+        "id": "182f0e84-a6ca-4ff5-90f3-bf80dbe0d381",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:06.041302+00:00"
+      },
+      {
+        "memory": "Caroline joined a new LGBTQ activist group on July 18, 2023, where she is meeting many passionate individuals about rights and community support, finding it fulfilling and impactful.",
+        "score": 0.35195488552009363,
+        "id": "b08ccbbd-c517-4f1b-b1c8-459e82506443",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:48:45.000398+00:00"
+      },
+      {
+        "memory": "Caroline drew a piece of art that symbolizes freedom and authenticity, serving as a reminder to stay true to herself and embrace her womanhood.",
+        "score": 0.35120317885342694,
+        "id": "f1d85bfb-ca23-4271-9cf3-83ab644c56d1",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:29.041164+00:00"
+      },
+      {
+        "memory": "Caroline believes that sharing experiences is important for promoting understanding and acceptance, and she feels blessed with love and support throughout her journey. She aims to pass this support on to others to build a strong, supportive community of hope.",
+        "score": 0.3510680855200936,
+        "id": "a1d7e0c5-b3f6-4306-b4c7-26fc06b7636a",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:44.828085+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 25, 2026, which she found enlightening. The workshop covered different therapeutic methods and how to best work with transgender individuals, and she was inspired by the professionals' passion for creating safe spaces.",
+        "score": 0.3510616455200936,
+        "id": "c7d5dc2c-73ee-4c37-b3cc-6224a70faf92",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:56.078835+00:00"
+      },
+      {
+        "memory": "Caroline drew a piece of art that represents freedom and being true to herself, serving as a reminder to embrace her womanhood.",
+        "score": 0.350567378853427,
+        "id": "77fe3c6a-ede7-4853-9430-187823d1d6fe",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:36.795877+00:00"
+      },
+      {
+        "memory": "Caroline stated that creating art was really important to her during her transition, as it helped her understand and accept herself, and expressed gratitude for the role art has played in her journey.",
+        "score": 0.34890024552009363,
+        "id": "568902b2-11c1-42b6-accf-2653a435fac3",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:57.285019+00:00"
+      },
+      {
+        "memory": "Caroline appreciates the importance of friendship and compassion during her transition, feeling lucky to have friends and family supporting her.",
+        "score": 0.3487112666666667,
+        "id": "ad16ed02-aa9e-4a4a-998b-624fe1080c2f",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:24.360053+00:00"
+      },
+      {
+        "memory": "Caroline created a painting with red and blue colors to represent her path as a trans woman, symbolizing the binary gender system and the importance of loving her authentic self.",
+        "score": 0.348693078853427,
+        "id": "3df29df4-a118-4529-8b68-6d9f446dd3ac",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:26.849209+00:00"
+      },
+      {
+        "memory": "Caroline created a stained glass window artwork for a local church that symbolizes time changing lives and her journey as a transgender woman, emphasizing the importance of accepting growth and change, shared around December 1, 2026.",
+        "score": 0.3483652921867603,
+        "id": "f6097d9b-790d-4c5d-82c3-939a70beb2ac",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:45.978240+00:00"
+      },
+      {
+        "memory": "Caroline praised Melanie's pottery bowls for their amazing designs and expressed her love for pottery as an art form. She shared that painting and drawing have helped her express her feelings and explore her gender identity.",
+        "score": 0.3482539521867603,
+        "id": "402ab0f9-d0e2-4229-a77e-1e64e500cf2c",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:57.282756+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference around December 10, 2026, where she met and connected with people who have gone through similar journeys, feeling accepted in a welcoming environment.",
+        "score": 0.34825084552009367,
+        "id": "02b53e71-ab71-4389-a040-0d5f2f6d2279",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:45.967886+00:00"
+      },
+      {
+        "memory": "Caroline believes that art can be healing and a way to connect with one's identity, appreciating the beauty found in imperfections and individuality.",
+        "score": 0.3481104255200936,
+        "id": "4aca48db-4e4a-4b65-bfbc-4a6db0c554f7",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:22.850758+00:00"
+      },
+      {
+        "memory": "Caroline created a stained glass window artwork for a local church that symbolizes her journey as a transgender woman and the importance of accepting growth and change, shared around December 1, 2026.",
+        "score": 0.348077378853427,
+        "id": "d5c14878-a1bf-4559-93b5-9e5c408a6dba",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:35.229634+00:00"
+      },
+      {
+        "memory": "Melanie expressed pride in Caroline's progress as a trans woman and inquired about the effect of her journey on her relationships.",
+        "score": 0.3474813521867603,
+        "id": "2be5a3de-60be-4fe1-a424-da77a6356732",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:10.161706+00:00"
+      },
+      {
+        "memory": "Melanie asked Caroline what made her decide to transition and join the transgender community, expressing appreciation for Caroline's help and motivation.",
+        "score": 0.3463227121867603,
+        "id": "35212f4f-424e-4b9f-8707-165d0e5fd316",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:59.717840+00:00"
+      },
+      {
+        "memory": "Caroline dreams of creating a safe and loving home for children in need through adoption, believing that love and acceptance should be everyone's right.",
+        "score": 0.34630099999999997,
+        "id": "dc56294f-030a-41c6-97bf-9e5ca2f76f35",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:49.877234+00:00"
+      },
+      {
+        "memory": "Caroline dreams of creating a safe and loving home for children in need through adoption, believing that love and acceptance should be everyone's right.",
+        "score": 0.34630099999999997,
+        "id": "cca26b32-523a-4661-be68-b8fe6d64ed08",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:55.550400+00:00"
+      },
+      {
+        "memory": "Caroline is continuing to volunteer at the youth center, which is an important part of her life where she has made strong connections with people and believes in community support.",
+        "score": 0.34603661885342696,
+        "id": "497f8a61-adeb-4881-b8e2-ee3f311dd78a",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:49.709006+00:00"
+      },
+      {
+        "memory": "Caroline participated in an LGBTQ+ pride parade around July 15, 2023, feeling accepted and happy among people who celebrated her, marking it as a top memory.",
+        "score": 0.34590177885342693,
+        "id": "a6f5e486-dae1-4e9b-830e-2e3531277867",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:27.554026+00:00"
+      },
+      {
+        "memory": "Caroline appreciates her friends and family for their support during her transition, stating that their love, guidance, and acceptance have been instrumental in her growth.",
+        "score": 0.34585476,
+        "id": "8c2fb803-53a9-4e9c-bac7-0557eebda5b2",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:39.383701+00:00"
+      },
+      {
+        "memory": "Caroline's favorite book is 'Becoming Nicole' by Amy Ellis Nutt, which she found inspiring and connected her to her own path.",
+        "score": 0.3455588455200936,
+        "id": "d95c9620-ab69-4abc-baad-070d6477fe98",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:29.341464+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ pride parade around June 26, 2023, where she felt a sense of belonging and was inspired by the happiness and growth of the community.",
+        "score": 0.34534617885342694,
+        "id": "9c0d881d-4fd7-4d1c-9717-a0585965025b",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:36.209280+00:00"
+      },
+      {
+        "memory": "Caroline has become passionate about mental health and self-understanding, aiming to create a safe and inviting space for people to grow.",
+        "score": 0.3450967121867603,
+        "id": "815922a7-c124-4011-8f3d-abf73fabafc7",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:01.950168+00:00"
+      },
+      {
+        "memory": "Caroline's art expresses her trans experience, aiming to share her story and help people understand the trans community.",
+        "score": 0.3449640455200936,
+        "id": "a5dd0f61-f49c-4648-8e8c-c9ebe753eee2",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:10.507671+00:00"
+      },
+      {
+        "memory": "Caroline attended a transgender poetry reading on November 24, 2026, where participants shared their stories through poetry in a safe and empowering environment.",
+        "score": 0.3449464455200936,
+        "id": "40418a59-00eb-4cf0-b25c-18ccd6e34646",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:21.359103+00:00"
+      },
+      {
+        "memory": "Caroline is attending a transgender conference in December 2026, where she is excited to meet others in the community and learn more about advocacy.",
+        "score": 0.3449435455200936,
+        "id": "38c8d43c-1f1f-48f4-838b-84ea14bf6430",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:52.608209+00:00"
+      },
+      {
+        "memory": "Caroline shared an image of a self-portrait she painted last week, featuring vibrant colors and a blue face, around August 23, 2023.",
+        "score": 0.34491327218676027,
+        "id": "9fc10b50-6c2c-49c2-bafd-a310704d2449",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:26.303252+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on December 12, 2026, where she met and connected with people who have gone through similar journeys, feeling accepted in a welcoming environment.",
+        "score": 0.3448475455200936,
+        "id": "3f7a458d-a77c-430a-99d0-80baf8858e75",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:42.256398+00:00"
+      },
+      {
+        "memory": "Caroline's journey as a trans woman has changed her relationships; while some close friends continued to support her, a few were unable to handle her transition. She feels much happier being around those who accept and love her, leading to more genuine relationships.",
+        "score": 0.34450931218676034,
+        "id": "441ac187-6086-47e2-ac78-4d5ec6d9813b",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:12.650843+00:00"
+      },
+      {
+        "memory": "Caroline found the process of self-acceptance challenging but is now ready to offer love and support to those who need it, feeling empowered to make a positive difference in their lives.",
+        "score": 0.3444782721867603,
+        "id": "9ef6b952-9fbb-45b1-bc5c-80d1b7260e12",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:55.552650+00:00"
+      },
+      {
+        "memory": "Caroline's favorite song is 'Brave' by Sara Bareilles, which holds significant meaning for her as it represents courage and fighting for what's right.",
+        "score": 0.344256778853427,
+        "id": "8cf44a04-44b9-4a57-a94f-3f82cde21f07",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:55:09.332276+00:00"
+      },
+      {
+        "memory": "Caroline hopes to build her own family through adoption, aiming to provide a loving home for children who haven't had that before.",
+        "score": 0.3441680121867603,
+        "id": "be1d7ee1-1bc1-4eca-ac5a-8b57b7b9bc4f",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:01.123659+00:00"
+      },
+      {
+        "memory": "Caroline's art focuses on expressing her trans experience and aims to help people understand the trans community.",
+        "score": 0.343074578853427,
+        "id": "b7f6cc2f-46c1-4d5d-a060-4e94ee2767e7",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:26.756396+00:00"
+      },
+      {
+        "memory": "Caroline created a painting to represent her path as a trans woman, using red and blue to symbolize the binary gender system and the mix of colors to signify breaking free from rigid thinking.",
+        "score": 0.342985578853427,
+        "id": "1eabca5e-95ed-4838-bcba-22c6f5edffaf",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:18.235983+00:00"
+      },
+      {
+        "memory": "Caroline expressed her desire to help make a difference in the progress of LGBTQ rights, acknowledging that while advancements have been made, there is still work to be done.",
+        "score": 0.342862978853427,
+        "id": "3ef98462-63f2-4f27-9fed-24c7e170e59e",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:51.769677+00:00"
+      },
+      {
+        "memory": "Caroline is inspired by her work making a difference for the LGBTQ+ community and feels grateful for the support from friends, family, and mentors, which motivates her to continue creating art.",
+        "score": 0.34262627885342695,
+        "id": "cc9a3d13-0be0-41cb-9e33-3c3ceb096cbc",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:47.421415+00:00"
+      },
+      {
+        "memory": "Melanie asked Caroline what motivates her, showing interest in her journey and experiences.",
+        "score": 0.3424760721867603,
+        "id": "3e93a24f-e976-430a-aaad-d467d3789365",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:56.435607+00:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade a few weeks before December 1, 2026, and shared a photo of the event featuring a rainbow flag and people walking down the street.",
+        "score": 0.3424226455200936,
+        "id": "5a8e81b1-501e-4f4f-bac2-38e71600a334",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:51.599815+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on July 10, 2023, where she connected with people who have gone through similar journeys and felt welcomed and accepted.",
+        "score": 0.3422413121867603,
+        "id": "4ca75807-a65b-46ae-a723-884b73934b69",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:51.767495+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on July 10, 2023, where she connected with people who have gone through similar journeys and felt welcomed and accepted.",
+        "score": 0.34222521885342694,
+        "id": "1d22d1ea-a7fa-4276-8efa-a472baf97157",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:11.531390+00:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, making it a top memory.",
+        "score": 0.3417245121867603,
+        "id": "dcb82c54-cb80-4eb9-8166-0774bf55060b",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:12.950100+00:00"
+      }
+    ],
+    "search_latency_ms": 695.7,
+    "total_results": 100
+  }
+}

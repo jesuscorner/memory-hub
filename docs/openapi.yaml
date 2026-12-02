@@ -1,0 +1,1025 @@
+openapi: 3.1.0
+info:
+  title: Memory Hub API
+  version: 0.6.0
+  description: |
+    Persistent memory + document + conversation hub with hybrid (FTS + vector) search,
+    reranking, conflict detection, and context packing for LLM agents.
+  contact:
+    name: Memory Hub
+servers:
+  - url: http://localhost:7780
+    description: Local development
+
+security:
+  - bearerAuth: []
+
+tags:
+  - name: memories
+  - name: documents
+  - name: conversations
+  - name: search
+  - name: context
+  - name: datasets
+  - name: episodes
+  - name: admin
+  - name: audit
+  - name: health
+
+paths:
+  /healthz:
+    get:
+      tags: [health]
+      summary: Liveness + dependency probe
+      security: []
+      responses:
+        "200": { description: ok, content: { application/json: { schema: { $ref: "#/components/schemas/Health" } } } }
+        "503": { description: degraded }
+
+  /livez:
+    get:
+      tags: [health]
+      summary: Liveness only
+      security: []
+      responses: { "200": { description: ok } }
+
+  /readyz:
+    get:
+      tags: [health]
+      summary: Readiness
+      security: []
+      responses: { "200": { description: ready }, "503": { description: not ready } }
+
+  /metrics:
+    get:
+      tags: [health]
+      summary: Prometheus metrics (text/plain; version=0.0.4)
+      description: >-
+        Requires `Authorization: Bearer <METRICS_TOKEN>` (not an API token) and
+        answers 401 without it, also when METRICS_TOKEN is not configured.
+        Exposes per-tenant, per-workspace and per-agent counts as labels.
+      security: []
+      responses:
+        "200":
+          description: metrics
+          content:
+            text/plain:
+              schema: { type: string }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
+  /memories:
+    post:
+      tags: [memories]
+      summary: Create a memory
+      parameters:
+        - $ref: "#/components/parameters/WorkspaceId"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/CreateMemoryRequest" }
+      responses:
+        "200": { description: deduped, content: { application/json: { schema: { $ref: "#/components/schemas/CreateMemoryResponse" } } } }
+        "201": { description: created, content: { application/json: { schema: { $ref: "#/components/schemas/CreateMemoryResponse" } } } }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+    get:
+      tags: [memories]
+      summary: List memories
+      parameters:
+        - $ref: "#/components/parameters/WorkspaceId"
+        - { in: query, name: limit, schema: { type: integer, default: 50, maximum: 500 } }
+        - { in: query, name: offset, schema: { type: integer, default: 0 } }
+        - { in: query, name: status, schema: { $ref: "#/components/schemas/MemoryStatus" } }
+        - { in: query, name: type, schema: { type: string } }
+      responses:
+        "200":
+          description: list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  results: { type: array, items: { $ref: "#/components/schemas/Memory" } }
+                  total: { type: integer }
+                  limit: { type: integer }
+                  offset: { type: integer }
+
+  /memories/{id}:
+    parameters:
+      - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+    get:
+      tags: [memories]
+      summary: Get a memory
+      responses:
+        "200": { description: ok, content: { application/json: { schema: { $ref: "#/components/schemas/Memory" } } } }
+        "404": { $ref: "#/components/responses/NotFound" }
+    patch:
+      tags: [memories]
+      summary: Update a memory
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/UpdateMemoryRequest" }
+      responses:
+        "200": { description: updated, content: { application/json: { schema: { $ref: "#/components/schemas/Memory" } } } }
+        "404": { $ref: "#/components/responses/NotFound" }
+    delete:
+      tags: [memories]
+      summary: Delete a memory (soft by default)
+      description: >-
+        Soft delete sets status `deleted`. With `hard=true` the row and its
+        embeddings, tags and relations are removed. Answers 204 whether or not
+        the memory existed or was visible to the caller.
+      parameters:
+        - { in: query, name: hard, schema: { type: boolean, default: false } }
+        - { in: query, name: reason, schema: { type: string } }
+      responses:
+        "204": { description: deleted }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /memories/{id}/review:
+    parameters:
+      - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+    post:
+      tags: [memories]
+      summary: Set the review verdict (admin only)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [truth_status]
+              properties:
+                truth_status: { type: string, enum: [unreviewed, verified, questionable, incorrect, outdated] }
+                review_note: { type: string }
+      responses:
+        "200": { description: reviewed }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /memories/{id}/override:
+    parameters:
+      - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+    post:
+      tags: [memories]
+      summary: Replace a memory with corrected content (admin only)
+      description: >-
+        Supersedes the memory and inserts a verified copy with the new content.
+        The content goes through the PII scanner (blocked secrets return 400,
+        other findings are redacted) and the action is audited.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [content, reason]
+              properties:
+                content: { type: string }
+                reason: { type: string }
+      responses:
+        "200": { description: overridden }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /memories/search:
+    post:
+      tags: [memories, search]
+      summary: Search memories only
+      parameters: [ { $ref: "#/components/parameters/WorkspaceId" } ]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/SearchRequest" }
+      responses:
+        "200": { description: ok, content: { application/json: { schema: { $ref: "#/components/schemas/MemorySearchResponse" } } } }
+
+  /memories/{id}/supersede:
+    post:
+      tags: [memories]
+      summary: Replace a memory with a new one (writes supersedes relation)
+      parameters:
+        - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+        - { $ref: "#/components/parameters/WorkspaceId" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [by_id]
+              properties:
+                by_id: { type: string, format: uuid }
+                reason: { type: string }
+      responses:
+        "200":
+          description: superseded
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id: { type: string, format: uuid }
+                  superseded_by: { type: string, format: uuid }
+
+  /memories/{id}/resolve:
+    post:
+      tags: [memories]
+      summary: Resolve a conflict_pending memory
+      parameters:
+        - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [decision]
+              properties:
+                decision: { type: string, enum: [keep_new, keep_old, keep_both] }
+                reason: { type: string }
+      responses:
+        "200":
+          description: resolved
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id: { type: string, format: uuid }
+                  decision: { type: string, enum: [keep_new, keep_old, keep_both] }
+                  other_id: { type: string, format: uuid }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /documents:
+    post:
+      tags: [documents]
+      summary: Upload a document (multipart) or register by reference
+      parameters: [ { $ref: "#/components/parameters/WorkspaceId" } ]
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file: { type: string, format: binary }
+                title: { type: string }
+                tags: { type: string, description: comma-separated }
+          application/json:
+            schema:
+              type: object
+              required: [filename, content_b64]
+              properties:
+                filename: { type: string }
+                content_b64: { type: string, description: base64-encoded bytes }
+                mime_type: { type: string }
+                scope: { $ref: "#/components/schemas/Scope" }
+      responses:
+        "201": { description: created, content: { application/json: { schema: { $ref: "#/components/schemas/Document" } } } }
+    get:
+      tags: [documents]
+      summary: List documents
+      parameters:
+        - $ref: "#/components/parameters/WorkspaceId"
+        - { in: query, name: limit, schema: { type: integer, default: 50, maximum: 200 } }
+        - { in: query, name: offset, schema: { type: integer, default: 0 } }
+        - { in: query, name: status, schema: { type: string } }
+      responses:
+        "200":
+          description: list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  documents: { type: array, items: { $ref: "#/components/schemas/Document" } }
+
+  /documents/{id}:
+    parameters:
+      - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+    get:
+      tags: [documents]
+      summary: Get a document
+      responses:
+        "200": { description: ok, content: { application/json: { schema: { $ref: "#/components/schemas/Document" } } } }
+        "404": { $ref: "#/components/responses/NotFound" }
+    delete:
+      tags: [documents]
+      summary: Delete a document and its chunks
+      responses: { "204": { description: deleted } }
+
+  /documents/{id}/blob:
+    get:
+      tags: [documents]
+      summary: Stream the raw document blob
+      parameters:
+        - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+      responses:
+        "200":
+          description: binary content
+          content:
+            application/octet-stream:
+              schema: { type: string, format: binary }
+
+  /documents/{id}/chunks:
+    get:
+      tags: [documents]
+      summary: List chunks for a document
+      parameters:
+        - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+      responses:
+        "200":
+          description: chunks
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  chunks: { type: array, items: { $ref: "#/components/schemas/Chunk" } }
+
+  /conversations:
+    post:
+      tags: [conversations]
+      summary: Start a conversation
+      parameters: [ { $ref: "#/components/parameters/WorkspaceId" } ]
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title: { type: string }
+                session_id: { type: string }
+                project_id: { type: string }
+      responses:
+        "201": { description: created, content: { application/json: { schema: { $ref: "#/components/schemas/Conversation" } } } }
+
+  /conversations/{id}/turns:
+    parameters:
+      - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+    post:
+      tags: [conversations]
+      summary: Append a turn
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              description: >-
+                Exactly one idempotency key is required: `event_id` (preferred;
+                the server assigns the next index and retries with the same
+                event_id are deduplicated) or a legacy `turn_index`.
+              required: [role, content]
+              properties:
+                role: { type: string, enum: [user, assistant, system, tool] }
+                content: { type: string }
+                event_id: { type: string, maxLength: 1024 }
+                turn_index: { type: integer, minimum: 0 }
+                tool_name: { type: string }
+                tool_payload: {}
+                tokens_in: { type: integer }
+                tokens_out: { type: integer }
+                model: { type: string }
+      responses:
+        "201":
+          description: appended
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id: { type: string, format: uuid }
+                  turn_index: { type: integer }
+                  duplicate: { type: boolean }
+        "200": { description: same turn already stored (duplicate true) }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "409": { description: the event_id or turn_index already holds different content }
+    get:
+      tags: [conversations]
+      summary: List turns
+      responses:
+        "200":
+          description: turns
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  turns: { type: array, items: { $ref: "#/components/schemas/Turn" } }
+
+  /conversations/{id}/close:
+    post:
+      tags: [conversations]
+      summary: Close a conversation and enqueue summarization
+      parameters:
+        - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+      responses: { "200": { description: closed } }
+
+  /search:
+    post:
+      tags: [search]
+      summary: Unified hybrid search (memories + chunks)
+      parameters: [ { $ref: "#/components/parameters/WorkspaceId" } ]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/SearchRequest" }
+      responses:
+        "200": { description: ok, content: { application/json: { schema: { $ref: "#/components/schemas/SearchResponse" } } } }
+
+  /context/pack:
+    post:
+      tags: [context]
+      summary: Build a token-budgeted context bundle for an LLM
+      parameters: [ { $ref: "#/components/parameters/WorkspaceId" } ]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              allOf:
+                - $ref: "#/components/schemas/SearchRequest"
+                - type: object
+                  properties:
+                    token_budget: { type: integer, default: 4000 }
+                    include_pinned: { type: boolean, default: true }
+      responses:
+        "200":
+          description: packed
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        kind: { type: string, enum: [memory, chunk] }
+                        id: { type: string }
+                        chunk_id: { type: string }
+                        document_id: { type: string }
+                        filename: { type: string }
+                        chunk_index: { type: integer }
+                        content: { type: string }
+                        score: { type: number }
+                        snippet: { type: string }
+                        created_at: { type: string, format: date-time }
+                        pinned: { type: boolean }
+                  tokens_used: { type: integer }
+                  tokens_budget: { type: integer }
+                  items_dropped: { type: integer }
+                  k_returned: { type: integer }
+                  generated_at: { type: string, format: date-time }
+
+  /datasets:
+    post:
+      tags: [datasets]
+      summary: Create a dataset
+      parameters: [ { $ref: "#/components/parameters/WorkspaceId" } ]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+              properties:
+                name: { type: string }
+                description: { type: string }
+                schema: { type: object, additionalProperties: true }
+      responses:
+        "201": { description: created, content: { application/json: { schema: { $ref: "#/components/schemas/Dataset" } } } }
+    get:
+      tags: [datasets]
+      summary: List datasets
+      parameters: [ { $ref: "#/components/parameters/WorkspaceId" } ]
+      responses:
+        "200":
+          description: list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties: { datasets: { type: array, items: { $ref: "#/components/schemas/Dataset" } } }
+
+  /datasets/{id}:
+    parameters: [ { in: path, name: id, required: true, schema: { type: string, format: uuid } } ]
+    get:
+      tags: [datasets]
+      summary: Get a dataset
+      responses:
+        "200": { description: ok, content: { application/json: { schema: { $ref: "#/components/schemas/Dataset" } } } }
+    delete:
+      tags: [datasets]
+      summary: Delete a dataset
+      responses: { "204": { description: deleted } }
+
+  /datasets/{id}/rows:
+    post:
+      tags: [datasets]
+      summary: Append rows to a dataset
+      parameters: [ { in: path, name: id, required: true, schema: { type: string, format: uuid } } ]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [rows]
+              properties:
+                rows: { type: array, items: { type: object, additionalProperties: true } }
+      responses: { "201": { description: appended } }
+
+  /datasets/{id}/query:
+    post:
+      tags: [datasets]
+      summary: Query rows in a dataset
+      parameters: [ { in: path, name: id, required: true, schema: { type: string, format: uuid } } ]
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                filter: { type: object, additionalProperties: true }
+                limit: { type: integer, default: 100 }
+      responses: { "200": { description: rows } }
+
+  /episodes:
+    get:
+      tags: [episodes]
+      summary: List episodes of the active workspace
+      parameters:
+        - $ref: "#/components/parameters/WorkspaceId"
+        - $ref: "#/components/parameters/AgentId"
+        - { in: query, name: limit, schema: { type: integer, default: 20, maximum: 100 } }
+        - { in: query, name: offset, schema: { type: integer, default: 0 } }
+      responses:
+        "200": { description: list, content: { application/json: { schema: { type: object, properties: { episodes: { type: array, items: { type: object } } } } } } }
+
+  /episodes/{id}:
+    get:
+      tags: [episodes]
+      summary: Get an episode of the active workspace
+      parameters:
+        - $ref: "#/components/parameters/WorkspaceId"
+        - { in: path, name: id, required: true, schema: { type: string, format: uuid } }
+      responses:
+        "200": { description: episode }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /episodes/search:
+    post:
+      tags: [episodes]
+      summary: Full-text search over episode summaries of the active workspace
+      parameters:
+        - $ref: "#/components/parameters/WorkspaceId"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [query]
+              properties:
+                query: { type: string }
+                limit: { type: integer, default: 10, maximum: 100 }
+      responses:
+        "200": { description: results }
+        "400": { $ref: "#/components/responses/BadRequest" }
+
+  /admin/users:
+    post:
+      tags: [admin]
+      summary: Create a user in the caller's tenant (admin token)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [id]
+              properties:
+                id: { type: string, pattern: "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$" }
+                email: { type: string }
+                display_name: { type: string }
+                is_admin: { type: boolean }
+      responses:
+        "201": { description: created }
+        "409": { description: user id already exists }
+
+  /admin/workspaces:
+    post:
+      tags: [admin]
+      summary: Create a workspace (with owner membership and a main agent)
+      description: X-Workspace-Id is optional on /admin endpoints, so a new tenant's admin can create its first workspace.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [id, name, owner_id]
+              properties:
+                id: { type: string }
+                name: { type: string }
+                owner_id: { type: string, description: user of the caller's tenant }
+                agent_id: { type: string, default: main, description: id of the main agent created with the workspace }
+                agent_name: { type: string, default: Main Agent }
+      responses:
+        "201": { description: created }
+        "404": { description: owner not found in tenant }
+        "409": { description: workspace or agent id already exists }
+
+  /admin/workspaces/{id}/members:
+    post:
+      tags: [admin]
+      summary: Add or update a workspace member
+      parameters: [ { in: path, name: id, required: true, schema: { type: string } } ]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [user_id]
+              properties:
+                user_id: { type: string }
+                role: { type: string, enum: [owner, member, reader], default: member }
+      responses:
+        "200": { description: added or updated }
+        "404": { description: workspace or user not found in tenant }
+
+  /admin/agents:
+    post:
+      tags: [admin]
+      summary: Register an agent in a workspace of the caller's tenant
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [id, workspace_id, name]
+              properties:
+                id: { type: string }
+                workspace_id: { type: string }
+                name: { type: string }
+                is_main: { type: boolean, default: false, description: main agents read every agent's private memories }
+      responses:
+        "201": { description: created }
+        "409": { description: agent id already exists in workspace }
+
+  /admin/tokens:
+    post:
+      tags: [admin]
+      summary: Issue an API token (shown once)
+      description: |
+        Bind the token to an agent (agent_id + workspace_id) so the agent identity
+        comes from the token: X-Agent-Id must then be omitted or equal. Unbound
+        non-admin tokens default to agent "default" and cannot act as a main agent.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name: { type: string }
+                user_id: { type: string, description: user of the caller's tenant; defaults to the caller }
+                is_admin: { type: boolean, default: false }
+                workspace_id: { type: string, description: bind the token to this workspace }
+                agent_id: { type: string, description: bind the token to this agent (requires workspace_id) }
+                expires_at: { type: string, format: date-time }
+      responses:
+        "201":
+          description: created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id: { type: string, format: uuid }
+                  token: { type: string, description: shown once }
+                  workspace_id: { type: [string, "null"] }
+                  agent_id: { type: [string, "null"] }
+                  is_admin: { type: boolean }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "404": { description: "user, workspace or agent not found in tenant" }
+
+  /admin/tokens/{id}:
+    delete:
+      tags: [admin]
+      summary: Revoke an API token of the caller's tenant
+      parameters: [ { in: path, name: id, required: true, schema: { type: string, format: uuid } } ]
+      responses:
+        "200": { description: revoked }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /admin/jobs:
+    get:
+      tags: [admin]
+      summary: List ingestion jobs of the caller's tenant
+      parameters:
+        - { in: query, name: status, schema: { type: string, enum: [pending, running, done, failed, cancelled] } }
+        - { in: query, name: workspace, schema: { type: string } }
+        - { in: query, name: limit, schema: { type: integer, default: 50 } }
+        - { in: query, name: offset, schema: { type: integer, default: 0 } }
+      responses: { "200": { description: jobs and per-status summary }, "403": { description: admin only } }
+
+  /admin/jobs/failed:
+    get:
+      tags: [admin]
+      summary: List failed jobs (with payload) of the caller's tenant
+      parameters:
+        - { in: query, name: workspace, schema: { type: string } }
+        - { in: query, name: limit, schema: { type: integer, default: 50 } }
+        - { in: query, name: offset, schema: { type: integer, default: 0 } }
+      responses: { "200": { description: failed jobs }, "403": { description: admin only } }
+
+  /admin/jobs/requeue:
+    post:
+      tags: [admin]
+      summary: Requeue failed jobs of the caller's tenant (all, or the given ids)
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, properties: { ids: { type: array, items: { type: integer } } } }
+      responses: { "200": { description: requeued }, "403": { description: admin only } }
+
+  /admin/jobs/stats:
+    get:
+      tags: [admin]
+      summary: Job counts by kind and status for the caller's tenant
+      responses: { "200": { description: stats }, "403": { description: admin only } }
+
+  /audit:
+    get:
+      tags: [audit]
+      summary: List audit entries of the caller's tenant (admin token)
+      parameters:
+        - { in: query, name: workspace, schema: { type: string } }
+        - { in: query, name: since, schema: { type: string, format: date-time } }
+        - { in: query, name: limit, schema: { type: integer, default: 100, maximum: 1000 } }
+      responses:
+        "200":
+          description: list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  entries:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id: { type: string }
+                        actor_user: { type: string }
+                        actor_agent: { type: string }
+                        tenant_id: { type: string }
+                        workspace_id: { type: string }
+                        action: { type: string }
+                        target_type: { type: string }
+                        target_id: { type: string }
+                        payload_hash: { type: [string, "null"] }
+                        metadata: { type: [object, "null"] }
+                        created_at: { type: string, format: date-time }
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+
+  parameters:
+    WorkspaceId:
+      in: header
+      name: X-Workspace-Id
+      required: true
+      schema: { type: string }
+      description: |
+        Active workspace. Required on every non-admin endpoint (optional on /admin/* and /audit).
+        Must belong to the token's tenant; non-admin users must be members; a workspace-bound
+        token must match.
+    AgentId:
+      in: header
+      name: X-Agent-Id
+      required: false
+      schema: { type: string }
+      description: |
+        Agent identity. Agent-bound tokens: omit it or send the bound agent. Unbound non-admin
+        tokens: defaults to "default" and may not name a main agent (403).
+
+  responses:
+    BadRequest:
+      description: invalid request
+      content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } }
+    Unauthorized:
+      description: missing or invalid token
+      content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } }
+    NotFound:
+      description: not found
+      content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } }
+    Forbidden:
+      description: not allowed for this token, role or agent
+      content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } }
+
+  schemas:
+    Error:
+      type: object
+      properties:
+        error: { type: string }
+        request_id: { type: string, description: present on 500 responses; details are only logged }
+
+    Health:
+      type: object
+      properties:
+        ok: { type: boolean }
+        db: { type: boolean }
+        embed_api: { type: boolean }
+        vector_backend: { type: string, enum: [postgres, qdrant] }
+        qdrant: { type: [boolean, "null"] }
+
+    MemoryStatus:
+      type: string
+      enum: [active, superseded, archived, conflict_pending, deleted]
+
+    MemoryClass:
+      type: string
+      enum: [fact, preference, episodic, procedural, semantic, instruction, note]
+
+    Scope:
+      type: string
+      enum: [private, workspace, shared, public]
+
+    Memory:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        content: { type: string }
+        type: { type: string }
+        memory_class: { $ref: "#/components/schemas/MemoryClass" }
+        category: { type: string }
+        scope: { $ref: "#/components/schemas/Scope" }
+        status: { $ref: "#/components/schemas/MemoryStatus" }
+        importance: { type: number, minimum: 0, maximum: 1 }
+        confidence: { type: number, minimum: 0, maximum: 1 }
+        pinned: { type: boolean }
+        tags: { type: array, items: { type: string } }
+        origin: { type: string }
+        project_id: { type: [string, "null"] }
+        session_id: { type: [string, "null"] }
+        conflict_with: { type: [string, "null"], format: uuid }
+        resolution_reason: { type: [string, "null"] }
+        created_at: { type: string, format: date-time }
+        updated_at: { type: string, format: date-time }
+
+    CreateMemoryRequest:
+      type: object
+      required: [content]
+      properties:
+        content: { type: string }
+        type: { type: string, default: note }
+        category: { type: string }
+        scope: { $ref: "#/components/schemas/Scope" }
+        importance: { type: number, minimum: 0, maximum: 1 }
+        confidence: { type: number, minimum: 0, maximum: 1 }
+        pinned: { type: boolean }
+        tags: { type: array, items: { type: string } }
+        origin: { type: string }
+        project_id: { type: string }
+        session_id: { type: string }
+
+    CreateMemoryResponse:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        created: { type: boolean }
+        deduped: { type: boolean }
+
+    UpdateMemoryRequest:
+      type: object
+      properties:
+        content: { type: string }
+        type: { type: string }
+        category: { type: string }
+        importance: { type: number }
+        confidence: { type: number }
+        pinned: { type: boolean }
+        tags: { type: array, items: { type: string } }
+        status: { $ref: "#/components/schemas/MemoryStatus" }
+
+    Document:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        title: { type: string }
+        mime: { type: string }
+        status: { type: string }
+        bytes: { type: integer }
+        sha256: { type: string }
+        tags: { type: array, items: { type: string } }
+        created_at: { type: string, format: date-time }
+
+    Chunk:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        document_id: { type: string, format: uuid }
+        chunk_index: { type: integer }
+        content: { type: string }
+
+    Conversation:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        title: { type: string }
+        session_id: { type: string }
+        project_id: { type: string }
+        status: { type: string }
+        created_at: { type: string, format: date-time }
+
+    Turn:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        turn_index: { type: integer }
+        event_id: { type: [string, "null"] }
+        role: { type: string }
+        content: { type: string }
+        tool_name: { type: [string, "null"] }
+        tokens_in: { type: [integer, "null"] }
+        tokens_out: { type: [integer, "null"] }
+        model: { type: [string, "null"] }
+        created_at: { type: string, format: date-time }
+        extraction_status: { type: string }
+
+    Dataset:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        name: { type: string }
+        description: { type: string }
+        schema: { type: object, additionalProperties: true }
+        row_count: { type: integer }
+        created_at: { type: string, format: date-time }
+
+    SearchRequest:
+      type: object
+      required: [query]
+      properties:
+        query: { type: string }
+        k: { type: integer, default: 10, minimum: 1, maximum: 100 }
+        include_documents: { type: boolean, default: true }
+        include_memories: { type: boolean, default: true }
+        rerank: { type: boolean, default: false }
+        project_id: { type: [string, "null"] }
+        session_id: { type: [string, "null"] }
+        min_importance: { type: number }
+        min_confidence: { type: number }
+        origins: { type: array, items: { type: string } }
+        types: { type: array, items: { type: string } }
+        memory_class: { type: array, items: { $ref: "#/components/schemas/MemoryClass" } }
+        scopes: { type: array, items: { $ref: "#/components/schemas/Scope" } }
+        tags: { type: array, items: { type: string } }
+        max_age_days: { type: integer }
+        min_score: { type: number }
+        mmr_lambda: { type: number, minimum: 0, maximum: 1 }
+        recency_half_life_days: { type: number }
+        weight_fts: { type: number }
+        weight_vec: { type: number }
+        pinned_first: { type: boolean, default: true }
+
+    RankedItem:
+      type: object
+      properties:
+        id: { type: string }
+        content: { type: string }
+        score: { type: number }
+        kind: { type: string, enum: [memory, chunk] }
+        memory: { $ref: "#/components/schemas/Memory" }
+        chunk: { $ref: "#/components/schemas/Chunk" }
+
+    SearchResponse:
+      type: object
+      properties:
+        memories: { type: array, items: { $ref: "#/components/schemas/RankedItem" } }
+        chunks: { type: array, items: { $ref: "#/components/schemas/RankedItem" } }
+
+    MemorySearchResponse:
+      type: object
+      properties:
+        results: { type: array, items: { $ref: "#/components/schemas/RankedItem" } }

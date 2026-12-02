@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Scatter plot of answer accuracy against context size for five systems." font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif'>
+<title>Accuracy against the context each question costs</title><desc>Scatter plot of answer accuracy against context size for five systems.</desc>
+<rect x="0.5" y="0.5" width="799" height="449" rx="10" fill="#191919" stroke="#303030"/>
+<text x="28.0" y="36.0" font-size="16" font-weight="600" fill="#efefef" text-anchor="start">Accuracy against the context each question costs</text>
+<text x="28.0" y="57.0" font-size="12.5" font-weight="400" fill="#9c9c9c" text-anchor="start">LoCoMo, 1,540 questions, top 20 retrieved items (full context: the whole conversation). Whiskers: 95 % bootstrap interval.</text>
+<line x1="70.0" y1="332.0" x2="772.0" y2="332.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="60.0" y="336.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="end">80</text>
+<line x1="70.0" y1="257.0" x2="772.0" y2="257.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="60.0" y="261.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="end">85</text>
+<line x1="70.0" y1="182.0" x2="772.0" y2="182.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="60.0" y="186.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="end">90</text>
+<line x1="70.0" y1="107.0" x2="772.0" y2="107.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="60.0" y="111.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="end">95</text>
+<line x1="70.0" y1="392.0" x2="772.0" y2="392.0" stroke="#474747" stroke-width="1.0" stroke-linecap="butt"/>
+<line x1="143.3" y1="392.0" x2="143.3" y2="397.0" stroke="#474747" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="143.3" y="412.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">500</text>
+<line x1="242.7" y1="392.0" x2="242.7" y2="397.0" stroke="#474747" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="242.7" y="412.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">1,000</text>
+<line x1="342.2" y1="392.0" x2="342.2" y2="397.0" stroke="#474747" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="342.2" y="412.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">2,000</text>
+<line x1="473.7" y1="392.0" x2="473.7" y2="397.0" stroke="#474747" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="473.7" y="412.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">5,000</text>
+<line x1="573.1" y1="392.0" x2="573.1" y2="397.0" stroke="#474747" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="573.1" y="412.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">10,000</text>
+<line x1="672.6" y1="392.0" x2="672.6" y2="397.0" stroke="#474747" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="672.6" y="412.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">20,000</text>
+<text x="421.0" y="434.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">Context given to the answer model (≈ tokens per question, log scale)</text>
+<text x="28.0" y="78.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="start">Correct answers (%)</text>
+<line x1="190.2" y1="258.5" x2="190.2" y2="209.3" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="190.2" cy="234.1" r="6.0" fill="#8a8a8a" stroke="#191919" stroke-width="2"/>
+<text x="204.2" y="231.1" font-size="12.5" font-weight="400" fill="#efefef" text-anchor="start">mem0 OSS 2.2.1</text>
+<text x="204.2" y="247.1" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="start">86.5 % · ≈ 690 tokens</text>
+<line x1="252.6" y1="165.4" x2="252.6" y2="128.4" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="252.6" cy="146.9" r="6.0" fill="#8a8a8a" stroke="#191919" stroke-width="2"/>
+<text x="266.6" y="143.9" font-size="12.5" font-weight="400" fill="#efefef" text-anchor="start">Naive RAG, one chunk per turn</text>
+<text x="266.6" y="159.9" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="start">92.3 % · ≈ 1,100 tokens</text>
+<line x1="694.3" y1="181.0" x2="694.3" y2="139.1" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="694.3" cy="159.6" r="6.0" fill="#8a8a8a" stroke="#191919" stroke-width="2"/>
+<text x="694.3" y="203.6" font-size="12.5" font-weight="400" fill="#efefef" text-anchor="middle">Full context</text>
+<text x="694.3" y="219.6" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">91.5 % · ≈ 23,300 tokens</text>
+<line x1="128.5" y1="354.9" x2="128.5" y2="297.9" stroke="#338ced" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="128.5" cy="326.2" r="6.0" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="142.5" y="323.2" font-size="12.5" font-weight="600" fill="#efefef" text-anchor="start">Memory Hub, memories only</text>
+<text x="142.5" y="339.2" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="start">80.4 % · ≈ 450 tokens</text>
+<line x1="572.7" y1="163.5" x2="572.7" y2="123.6" stroke="#338ced" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="572.7" cy="143.0" r="6.0" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="572.7" y="87.0" font-size="12.5" font-weight="600" fill="#efefef" text-anchor="middle">Memory Hub, memories + transcript</text>
+<text x="572.7" y="103.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">92.6 % · ≈ 10,000 tokens</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "@memory-hub/sdk",
+  "version": "0.6.0",
+  "description": "TypeScript client for Memory Hub",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}

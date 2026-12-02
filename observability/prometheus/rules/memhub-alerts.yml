@@ -1,0 +1,64 @@
+# Memory Hub — Prometheus alerts (only metrics that are actually exported)
+
+groups:
+  - name: memory_hub
+    rules:
+      - alert: MemhubJobsFailed
+        expr: memhub_jobs_failed > 0
+        for: 5m
+        labels:
+          severity: critical
+          service: memory-hub
+        annotations:
+          summary: "Memory Hub: {{ $value }} failed jobs"
+          description: "Some jobs are in state 'failed'. Check GET /admin/jobs/failed."
+
+      - alert: MemhubJobsPendingHigh
+        expr: memhub_jobs_pending > 10
+        for: 10m
+        labels:
+          severity: warning
+          service: memory-hub
+        annotations:
+          summary: "Memory Hub: {{ $value }} pending jobs"
+          description: "Queue backlog growing: the worker is down or saturated."
+
+      - alert: MemhubNoDocuments
+        expr: memhub_documents == 0
+        for: 1h
+        labels:
+          severity: warning
+          service: memory-hub
+        annotations:
+          summary: "Memory Hub: 0 indexed documents"
+          description: "The ingestion pipeline has produced no documents."
+
+      - alert: MemhubPluginDown
+        expr: up{job="memory-hub-plugin"} == 0
+        for: 2m
+        labels:
+          severity: critical
+          service: memory-hub
+        annotations:
+          summary: "Memory Hub plugin down"
+          description: "The plugin-host (API) scrape target is down."
+
+      - alert: MemhubWorkerDown
+        expr: up{job="memory-hub-worker"} == 0
+        for: 2m
+        labels:
+          severity: critical
+          service: memory-hub
+        annotations:
+          summary: "Memory Hub worker down"
+          description: "The worker scrape target is down."
+
+      - alert: MemhubEmbedLatencyHigh
+        expr: histogram_quantile(0.95, sum(rate(memhub_worker_embed_duration_seconds_bucket[5m])) by (le, backend)) > 10
+        for: 10m
+        labels:
+          severity: warning
+          service: memory-hub
+        annotations:
+          summary: "Memory Hub: high embedding latency ({{ $value }}s)"
+          description: "p95 of worker embedding requests is above 10 s for 10 minutes."

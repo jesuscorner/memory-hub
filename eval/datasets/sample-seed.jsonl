@@ -1,0 +1,14 @@
+{"content":"The user prefers TypeScript for new services and uses Bun as the runtime.","memory_class":"preference","type":"preference"}
+{"content":"The Acme Billing API migration has a hard deadline: the due date is by Friday of week 12.","memory_class":"fact","type":"fact"}
+{"content":"The user prefers asynchronous communication: email for decisions, Slack for quick questions, and writes in Spanish or English.","memory_class":"preference","type":"preference"}
+{"content":"The Acme Billing API stores its data in PostgreSQL with the pgvector extension for embeddings.","memory_class":"fact","type":"fact"}
+{"content":"Policy: service credentials must rotate every 90 days; rotation is tracked in the ops calendar.","memory_class":"instruction","type":"policy"}
+{"content":"Qdrant is used as an optional fast recall index; Postgres stays the source of truth and the fallback.","memory_class":"fact","type":"fact"}
+{"content":"To roll back a deployment, redeploy the previous image tag and run the smoke test before reopening traffic.","memory_class":"procedural","type":"procedure"}
+{"content":"Pull requests on the Acme Billing API are reviewed by the platform team before merge.","memory_class":"fact","type":"fact"}
+{"content":"The user works in the CET (Central European Time) time zone, usually 09:00-18:00.","memory_class":"fact","type":"fact"}
+{"content":"The user prefers concise, short answers with a concrete example.","memory_class":"preference","type":"preference"}
+{"content":"The office coffee machine is serviced on the first Monday of each month.","memory_class":"note","type":"note"}
+{"content":"The marketing site is built with a static site generator and deployed to a CDN.","memory_class":"fact","type":"fact"}
+{"content":"The Acme Billing API uses Redis as a cache for exchange rates.","memory_class":"fact","type":"fact"}
+{"content":"Weekly planning happens on Monday mornings.","memory_class":"episodic","type":"event"}

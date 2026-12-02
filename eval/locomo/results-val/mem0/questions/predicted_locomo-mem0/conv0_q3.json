@@ -1,0 +1,720 @@
+{
+  "question_id": "conv0_q3",
+  "conversation_idx": 0,
+  "category": 1,
+  "category_name": "multi-hop",
+  "question": "What did Caroline research?",
+  "ground_truth_answer": "Adoption agencies",
+  "evidence": [
+    "D2:8"
+  ],
+  "user_id": "locomo_0_b58f8ec2",
+  "reference_date": "9:55 am on 22 October, 2023",
+  "retrieval": {
+    "search_query": "What did Caroline research?",
+    "search_results": [
+      {
+        "memory": "Caroline values having supportive people around and is committed to promoting LGBTQ rights and living authentically while helping others do the same.",
+        "score": 0.5556426051968504,
+        "id": "7cecd85b-7fec-4e43-96cb-e79939e9ac9c",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:26.301513+00:00"
+      },
+      {
+        "memory": "Caroline values representing inclusivity and diversity in her art, using it to advocate for the LGBTQ+ community and promote acceptance.",
+        "score": 0.5549045051968503,
+        "id": "f2e75d17-9f33-443f-8011-4901897e0623",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:06.379833+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around her and is committed to promoting LGBTQ rights and living authentically while helping others do the same.",
+        "score": 0.5512356385301836,
+        "id": "958dec02-2ac8-48e1-bdad-d834d41aff49",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:22.235531+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around and promoting LGBTQ rights, expressing a desire to live authentically and help others do the same.",
+        "score": 0.5508098251968504,
+        "id": "2551c8f5-9afb-4b3c-947f-9f5d9f096f14",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:30.180098+00:00"
+      },
+      {
+        "memory": "Caroline values having supportive people around her and is committed to promoting LGBTQ rights and living authentically.",
+        "score": 0.5501615585301837,
+        "id": "2b85a1ce-2769-4d54-92c2-ae4228ae1b52",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:14.546603+00:00"
+      },
+      {
+        "memory": "Caroline mentors a transgender teen who is similar to her, focusing on building confidence and finding positive strategies, which has been effective. They had a great time at the LGBT pride event in June 2023.",
+        "score": 0.5497140533333333,
+        "id": "ecd9702f-3e29-4f33-8b89-f71302f58872",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:05.298872+00:00"
+      },
+      {
+        "memory": "Caroline values family time and expresses that it matters to her, indicating a strong appreciation for moments spent with loved ones.",
+        "score": 0.47411458666666667,
+        "id": "da2e90a7-fe3b-4480-964b-6e2989fed21d",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:47.772849+00:00"
+      },
+      {
+        "memory": "Caroline believes that relaxing and expressing oneself is key and plans to do some research.",
+        "score": 0.39355733273309873,
+        "id": "f6685cc1-1003-47b5-a25f-4352c0265a8d",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:46.970203+00:00"
+      },
+      {
+        "memory": "Caroline is researching adoption agencies as it has been her dream to have a family and provide a loving home to children in need.",
+        "score": 0.3833300127330987,
+        "id": "3df8087c-0cd5-4058-b00f-1961b8303271",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:41:06.804385+00:00"
+      },
+      {
+        "memory": "Caroline is keen on pursuing a career in counseling or working in mental health to support individuals with similar issues.",
+        "score": 0.3734093793997653,
+        "id": "caaab35c-cad1-4ac8-9d44-2a2a8cc2b7a9",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:35.344138+00:00"
+      },
+      {
+        "memory": "Caroline has been looking into counseling and mental health as a career to help people who have gone through similar experiences as her.",
+        "score": 0.36681515273309867,
+        "id": "eee5323f-a3f1-4024-9dc2-de5cbc10657b",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:50.667373+00:00"
+      },
+      {
+        "memory": "Caroline's personal journey and the support she received made a significant difference in her life, motivating her to help others going through similar experiences.",
+        "score": 0.3622591793997654,
+        "id": "b3c9e0f5-c04c-42f0-b2ab-6505e6d404a2",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:01.947370+00:00"
+      },
+      {
+        "memory": "Caroline is looking into counseling or mental health work, driven by her passion for helping people and making a positive impact, despite the challenges involved.",
+        "score": 0.3603007793997653,
+        "id": "ba0c2b9e-39e9-4507-96ef-9f1fcddeaffa",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:16.002542+00:00"
+      },
+      {
+        "memory": "Caroline has been looking into counseling or mental health work more since the last chat, driven by her passion for helping people and making a positive impact. She finds the work tough but really rewarding.",
+        "score": 0.35901393939976534,
+        "id": "43399a01-19f4-432c-94a8-f3e465a41b36",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:03.635509+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 25, 2026, which she found enlightening. The workshop covered different therapeutic methods and how to best work with transgender individuals, and she was inspired by the professionals' passion for creating safe spaces.",
+        "score": 0.355966446066432,
+        "id": "c7d5dc2c-73ee-4c37-b3cc-6224a70faf92",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:56.078835+00:00"
+      },
+      {
+        "memory": "Melanie asked Caroline what motivates her, showing interest in her journey and experiences.",
+        "score": 0.3539193793997653,
+        "id": "3e93a24f-e976-430a-aaad-d467d3789365",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:56.435607+00:00"
+      },
+      {
+        "memory": "Caroline is exploring various counseling and mental health services she wants to pursue as part of her career.",
+        "score": 0.3529077127330987,
+        "id": "35a2e47e-7505-4d06-b6b7-216e84a457a4",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:52.982528+00:00"
+      },
+      {
+        "memory": "Caroline expressed interest in what inspires Melanie with her volunteering efforts.",
+        "score": 0.352705646066432,
+        "id": "6ac8842d-55b7-46a2-8867-1ee7d18ae826",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:40.233584+00:00"
+      },
+      {
+        "memory": "Caroline struggled with mental health and found the support she received to be really helpful, which made her realize the importance of having a support system. This experience motivated her to look into counseling and mental health career options to help others on their own journeys.",
+        "score": 0.35267584606643204,
+        "id": "a3abf20e-3dcf-4ba1-9983-35839bd3779e",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:02.321882+00:00"
+      },
+      {
+        "memory": "Caroline is exploring a career in counseling and mental health, aiming to help trans people accept themselves and support their mental health.",
+        "score": 0.351648846066432,
+        "id": "a791c569-151d-4f30-93b0-f774e98ab026",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:12.523634+00:00"
+      },
+      {
+        "memory": "Caroline expressed her hope to build her own family through adoption, emphasizing the importance of providing a loving home for children who haven't had that before. She views adoption as a way of giving back and showing love and acceptance.",
+        "score": 0.3515043527330987,
+        "id": "4c2be2a2-34e0-4088-a1f8-be99c3149ba2",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:37.040648+00:00"
+      },
+      {
+        "memory": "Caroline is looking into a career in counseling and mental health, aiming to help trans people accept themselves and support their mental health.",
+        "score": 0.35109044606643197,
+        "id": "182f0e84-a6ca-4ff5-90f3-bf80dbe0d381",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:06.041302+00:00"
+      },
+      {
+        "memory": "Caroline is looking into counseling and mental health jobs to help others have someone to talk to, motivated by her own struggles with mental health and the support she received.",
+        "score": 0.3506415793997653,
+        "id": "470840ff-4aae-49c5-8b80-96268276a57b",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:05.711507+00:00"
+      },
+      {
+        "memory": "Caroline is considering a career in counseling and mental health, specifically aiming to support trans individuals in accepting themselves and improving their mental health.",
+        "score": 0.3495559527330987,
+        "id": "fc3e12d4-948c-47b4-af95-068d71284229",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:19.088505+00:00"
+      },
+      {
+        "memory": "Caroline participated in a school event around November 30, 2026, where she talked about her transgender journey and encouraged students to get involved in the LGBTQ community, reflecting on her progress since starting her transition three years ago.",
+        "score": 0.34767431273309873,
+        "id": "8ae54076-3a31-41f2-837c-fb57214de879",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:32.168058+00:00"
+      },
+      {
+        "memory": "Caroline has become passionate about mental health and self-understanding, aiming to create a safe and inviting space for people to grow.",
+        "score": 0.347223946066432,
+        "id": "815922a7-c124-4011-8f3d-abf73fabafc7",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:01.950168+00:00"
+      },
+      {
+        "memory": "Caroline struggled with mental health in the past and found the support she received to be very helpful, motivating her to pursue a career in counseling to help others.",
+        "score": 0.34663544606643204,
+        "id": "41ab0004-a522-45a3-b842-f9a111cc30ab",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:19.388378+00:00"
+      },
+      {
+        "memory": "Caroline struggled with mental health in the past and found the support she received helpful, which motivated her to pursue a career in counseling to help others.",
+        "score": 0.3447931127330987,
+        "id": "c74e1680-6455-4ea8-9cac-d74c7a8879a2",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:29.338086+00:00"
+      },
+      {
+        "memory": "Caroline's goal is to give children a loving home through adoption, and she feels grateful for the support she has received from friends and mentors as she works to turn her dream into a reality.",
+        "score": 0.3444783527330986,
+        "id": "672610fc-617e-4eb1-a562-44b2ecebd260",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:41:12.682966+00:00"
+      },
+      {
+        "memory": "Caroline expressed gratitude for the opportunity to share her story and give others hope, emphasizing the importance of unique paths and collaboration in building a more inclusive and understanding world. She plans to continue using her voice to make a change and uplift others.",
+        "score": 0.3435444,
+        "id": "84e351da-a9af-4c06-b2a2-1a21db06bc41",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:49.515765+00:00"
+      },
+      {
+        "memory": "Caroline is currently mentoring a transgender teen, focusing on building confidence and finding positive strategies, which has been rewarding.",
+        "score": 0.34344619939976534,
+        "id": "3e3fe3df-fb8b-424a-8e19-35c1281ccfad",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:12.114285+00:00"
+      },
+      {
+        "memory": "Caroline participated in a school event around June 2, 2023, where she talked about her transgender journey and encouraged students to get involved in the LGBTQ community, reflecting on the positive reactions from the students.",
+        "score": 0.342513826066432,
+        "id": "91adc15c-e5f1-4761-93ad-267996650038",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:36.083928+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 24, 2026, which she found enlightening and has influenced her career goals.",
+        "score": 0.3415561393997653,
+        "id": "f06eb063-f50b-4f9a-aca0-3d400c267aad",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:19.091307+00:00"
+      },
+      {
+        "memory": "Caroline is considering working with transgender individuals to help them accept themselves and support their mental health.",
+        "score": 0.34047831273309864,
+        "id": "8765ca44-ac94-4924-a751-ef9fc66c0a9a",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:56.070445+00:00"
+      },
+      {
+        "memory": "Caroline is looking into counseling and mental health jobs because she believes it's important for people to have someone to talk to, motivated by her own struggles with mental health and the support she received.",
+        "score": 0.339506646066432,
+        "id": "2091f0f4-0d52-408e-ac1e-58d64e179e31",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:11.533555+00:00"
+      },
+      {
+        "memory": "Caroline is still looking into counseling and mental health jobs as of December 1, 2026, motivated by the importance of providing people with someone to talk to.",
+        "score": 0.33899993273309864,
+        "id": "13f67cb8-a862-45a1-bfcf-008e20c56376",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:55.329168+00:00"
+      },
+      {
+        "memory": "Caroline volunteered at an LGBTQ+ youth center, finding it gratifying to talk to young people facing similar challenges and feeling fulfilled by guiding and supporting them.",
+        "score": 0.33848586666666663,
+        "id": "4e14daff-2656-4693-9c44-facf0ba2954c",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:16.453496+00:00"
+      },
+      {
+        "memory": "Caroline hopes to build her own family through adoption, aiming to provide a loving home for children who haven't had that before, viewing it as a way to give back and show love and acceptance.",
+        "score": 0.3380835127330987,
+        "id": "5745a906-1cec-4866-aa6a-11c5ab0806b8",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:05.391376+00:00"
+      },
+      {
+        "memory": "Melanie expressed interest in hearing more about Caroline's relationship with her mentee, asking for details about their experiences together.",
+        "score": 0.337963446066432,
+        "id": "d76f261c-7fd0-4078-b98d-10a4b8f272fd",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:07.958685+00:00"
+      },
+      {
+        "memory": "Caroline is learning to play the piano as a creative outlet.",
+        "score": 0.3359517527330987,
+        "id": "ab5fe1ee-f753-4898-aac6-be0d6b5b842d",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:31.782511+00:00"
+      },
+      {
+        "memory": "Caroline is learning to play the piano as a creative outlet.",
+        "score": 0.3359007127330987,
+        "id": "1859a7f6-0755-4d4b-accb-b2af6e847030",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:36.215252+00:00"
+      },
+      {
+        "memory": "Caroline is currently mentoring a transgender teen, focusing on building confidence and finding positive strategies, which has been rewarding for both of them.",
+        "score": 0.3355211793997654,
+        "id": "ee74e93f-0301-4972-ba6a-e78777986a4c",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:07.954744+00:00"
+      },
+      {
+        "memory": "Caroline expressed that talking to the community at the pride parade motivated her to use her story to help others and reinforced her interest in pursuing a career in counseling and mental health.",
+        "score": 0.33469476606643206,
+        "id": "e6674355-6c8e-4eb5-8386-ac3b1788c339",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:22.994507+00:00"
+      },
+      {
+        "memory": "Melanie expressed enthusiasm for Caroline's art and asked about the main idea behind it.",
+        "score": 0.33450133273309873,
+        "id": "551136ef-bf0e-4fbc-be5b-96d1621efd94",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:08.325719+00:00"
+      },
+      {
+        "memory": "Caroline plans to continue her education and explore career options, which she finds exciting.",
+        "score": 0.3335506666666667,
+        "id": "994dbdc3-435f-4309-8823-a63c2d9612b0",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:32.041303+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 25, 2026, which she found enlightening.",
+        "score": 0.33210341939976534,
+        "id": "82a77938-4d98-4284-b48f-40e444f18bac",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:12.525829+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 24, 2026, which she found enlightening.",
+        "score": 0.3311112593997653,
+        "id": "41c5baea-03bc-4b02-b67e-d4b4c46e6bd2",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:58.770168+00:00"
+      },
+      {
+        "memory": "Caroline is continuing to volunteer at the youth center, which is an important part of her life where she has made strong connections with people and believes in community support.",
+        "score": 0.330669606066432,
+        "id": "497f8a61-adeb-4881-b8e2-ee3f311dd78a",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:49.709006+00:00"
+      },
+      {
+        "memory": "Caroline's favorite book is 'Becoming Nicole' by Amy Ellis Nutt, which she found inspiring as it tells the true story of a trans girl and her family, giving her hope for her own path.",
+        "score": 0.330624526066432,
+        "id": "bcc8a1ff-8a1f-4790-9572-0e0e816d4c3a",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:19.392228+00:00"
+      },
+      {
+        "memory": "Caroline believes that sharing experiences is important for promoting understanding and acceptance, and she feels blessed with love and support throughout her journey. She aims to pass this support on to others to build a strong, supportive community of hope.",
+        "score": 0.330549426066432,
+        "id": "a1d7e0c5-b3f6-4306-b4c7-26fc06b7636a",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:44.828085+00:00"
+      },
+      {
+        "memory": "Caroline asked Melanie about her favorite childhood book, showing interest in nostalgic reading experiences.",
+        "score": 0.33047137939976534,
+        "id": "7d6dae26-6dbd-4a5a-bf96-004c78e9356a",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:18.751911+00:00"
+      },
+      {
+        "memory": "Caroline inspired others by sharing her transgender journey at a school event around June 2, 2023, encouraging students to get involved in the LGBTQ community and reflecting on the positive reactions from the audience.",
+        "score": 0.33013197939976535,
+        "id": "a08b46ff-a5a5-4418-902f-80a2a26fa6e5",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:41:42.427420+00:00"
+      },
+      {
+        "memory": "Caroline is looking into counseling and mental health jobs because she believes it's important for people to have someone to talk to.",
+        "score": 0.3286988993997653,
+        "id": "42b5461e-aa5b-4a10-bf2b-48a0073bfcc4",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:29.336079+00:00"
+      },
+      {
+        "memory": "Caroline is looking into counseling and mental health jobs because she believes it's important for people to have someone to talk to.",
+        "score": 0.3286988993997653,
+        "id": "beb35c11-e5fb-4e1a-96ec-77c4a453d503",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:19.386467+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop on November 24, 2023, which she found enlightening.",
+        "score": 0.32841717939976534,
+        "id": "d20af96c-f6e5-45a1-9b81-5c121c756153",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:43:06.044240+00:00"
+      },
+      {
+        "memory": "Caroline used to go horseback riding with her dad as a child, enjoying the experience of riding through fields and feeling the wind, which she describes as special. She has always had a love for horses.",
+        "score": 0.32810968606643204,
+        "id": "d5bb9123-b393-4b85-b09a-ca8c6bd27f33",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:42.460755+00:00"
+      },
+      {
+        "memory": "Caroline is currently checking in with Melanie about her journey in finding peace.",
+        "score": 0.328027046066432,
+        "id": "d467bc37-227e-4514-80e4-474caa821865",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:21.829636+00:00"
+      },
+      {
+        "memory": "Caroline has been volunteering at an LGBTQ+ youth center, finding it gratifying to support young people facing challenges and sharing her own story to help them feel less alone.",
+        "score": 0.3268606327330987,
+        "id": "16006ca6-0e28-4d3f-900c-ec44f567cd29",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:34.667409+00:00"
+      },
+      {
+        "memory": "Caroline's dream is to create a safe and loving home for children through adoption, emphasizing that love and acceptance should be everyone's right and that she wants the kids to experience it.",
+        "score": 0.32555427939976533,
+        "id": "048c2598-e7fb-428a-8a0a-8a2811e39c60",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:41.475238+00:00"
+      },
+      {
+        "memory": "Melanie expressed pride in Caroline's progress as a trans woman and inquired about the effect of her journey on her relationships.",
+        "score": 0.325451846066432,
+        "id": "2be5a3de-60be-4fe1-a424-da77a6356732",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:10.161706+00:00"
+      },
+      {
+        "memory": "Caroline is motivated to pursue a career in counseling to help trans individuals accept themselves and support their mental health.",
+        "score": 0.3249305927330987,
+        "id": "2ba8a9c8-e7cc-4276-9078-183213983ac5",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:58.768144+00:00"
+      },
+      {
+        "memory": "Caroline has always had a love for horses and used to go horseback riding with her dad as a child, enjoying the experience of feeling the wind while riding through the fields.",
+        "score": 0.324720406066432,
+        "id": "545f51b0-ffec-4b1e-bfd6-d6cb794e84d3",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:10.622488+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's recent artwork, noting how it reflects togetherness and power, and inquired about how long Caroline has been creating art.",
+        "score": 0.3243191327330987,
+        "id": "8dbb35cd-839f-448a-bd24-5831b561a7ee",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:47.423201+00:00"
+      },
+      {
+        "memory": "Caroline is inspired by her work making a difference for the LGBTQ+ community and feels grateful for the support from friends, family, and mentors, which motivates her to continue creating art.",
+        "score": 0.324245646066432,
+        "id": "cc9a3d13-0be0-41cb-9e33-3c3ceb096cbc",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:47.421415+00:00"
+      },
+      {
+        "memory": "Caroline volunteered at an LGBTQ+ youth center recently, finding it gratifying to talk to young people with similar experiences and realizing the importance of kindness and support.",
+        "score": 0.32419077333333335,
+        "id": "fc9fcc4d-9ac5-44e3-b3ad-60a1bd73542a",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:08.860259+00:00"
+      },
+      {
+        "memory": "Caroline uses art as a means to explore her transition and changing body, finding it therapeutic for working through her experiences.",
+        "score": 0.3239535927330987,
+        "id": "b995a1dc-3e8f-48bb-802b-2233a6739c76",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:26.760123+00:00"
+      },
+      {
+        "memory": "Caroline is excited about the prospect of giving back through her work in counseling and mental health.",
+        "score": 0.32392549939976534,
+        "id": "00158322-efc5-4d3c-b443-557df6cd5211",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:22.996312+00:00"
+      },
+      {
+        "memory": "Caroline used to go horseback riding with her dad as a child, which she describes as a special experience that fostered her love for horses.",
+        "score": 0.32389833939976537,
+        "id": "bb36985e-e4e4-411a-b863-af9244968501",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:47.206894+00:00"
+      },
+      {
+        "memory": "Caroline has been participating in a mentorship program for LGBTQ youth, which she finds rewarding and inspiring.",
+        "score": 0.323883246066432,
+        "id": "9097641f-7381-4cd6-92a0-90cbc696b3ab",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:12.115796+00:00"
+      },
+      {
+        "memory": "Caroline stated that art has allowed her to explore her transition and changing body, serving as a great way to work through her experiences. She loves that it teaches her to accept the beauty of imperfections.",
+        "score": 0.323830946066432,
+        "id": "8d8758e3-a05b-4637-841b-d31b596d357c",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:20.812412+00:00"
+      },
+      {
+        "memory": "Caroline's dream is to create a safe and loving home for children, believing that love and acceptance should be everyone's right.",
+        "score": 0.32369551273309866,
+        "id": "bb4a0d8a-c63d-4497-a428-0b0f6ec592f9",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:01.130085+00:00"
+      },
+      {
+        "memory": "Caroline is mentoring a transgender teen, focusing on building confidence and positive strategies, and they attended an LGBT pride event together last month.",
+        "score": 0.32262013939976536,
+        "id": "e94c395d-6c49-4ad0-b2ca-c48b8269b77f",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:35.139941+00:00"
+      },
+      {
+        "memory": "Caroline's favorite book is 'Becoming Nicole' by Amy Ellis Nutt, which she found inspiring and connected her to her own path.",
+        "score": 0.3225275527330987,
+        "id": "d95c9620-ab69-4abc-baad-070d6477fe98",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:45:29.341464+00:00"
+      },
+      {
+        "memory": "Caroline volunteered at an LGBTQ+ youth center recently, finding it gratifying to support young people facing challenges and sharing her own story with them, which she described as a powerful and emotional experience.",
+        "score": 0.32251282666666664,
+        "id": "c651e741-1eff-4bf0-aece-7b84b262f60c",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:22.579003+00:00"
+      },
+      {
+        "memory": "Caroline has been on a long journey of self-discovery and is proud of how far she has come in her transition.",
+        "score": 0.32203239939976536,
+        "id": "68f49ee9-1d22-48eb-b7f3-5443990f88a8",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:21.827827+00:00"
+      },
+      {
+        "memory": "Caroline expressed her desire to help make a difference in the progress of LGBTQ rights, acknowledging that while advancements have been made, there is still work to be done.",
+        "score": 0.32140251273309867,
+        "id": "3ef98462-63f2-4f27-9fed-24c7e170e59e",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:51.769677+00:00"
+      },
+      {
+        "memory": "Caroline's dream is to create a safe and loving home for children in need, believing that love and acceptance should be everyone's right.",
+        "score": 0.32128749939976536,
+        "id": "9e275d4f-32d2-4afd-b3f7-534eb6d016a7",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:05.393516+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's mentorship program for LGBTQ youth, highlighting the resilience of young people and asking Caroline to share some stories about her experiences.",
+        "score": 0.32091246606643203,
+        "id": "34ac3258-d4b1-4615-88b2-952250d11abd",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:02.812798+00:00"
+      },
+      {
+        "memory": "Caroline expressed pride in Melanie for participating in a charity race for mental health, acknowledging the importance of making a difference and raising awareness for mental health issues.",
+        "score": 0.320815666066432,
+        "id": "cad4e3ab-17f2-4e90-9259-870d3f7b0703",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:40:53.740421+00:00"
+      },
+      {
+        "memory": "Caroline transitioned and found acceptance with invaluable help from friends, family, and role models who supported her through tough times and helped her discover her true self.",
+        "score": 0.32061942666666665,
+        "id": "93931848-5241-4507-94c8-a55a83ea8fa8",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:05.398006+00:00"
+      },
+      {
+        "memory": "Caroline hopes to build her own family through adoption, aiming to provide a loving home for children who haven't had that before.",
+        "score": 0.320318886066432,
+        "id": "be1d7ee1-1bc1-4eca-ac5a-8b57b7b9bc4f",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:59:01.123659+00:00"
+      },
+      {
+        "memory": "Caroline commended Melanie for her creativity and the effort she puts into her art, finding it inspiring how art serves as a source of self-expression and growth.",
+        "score": 0.32000496606643203,
+        "id": "66e90555-9e50-4c99-bc59-8ba8bdc0f4b2",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:50:54.471736+00:00"
+      },
+      {
+        "memory": "Caroline stated that creating art was really important to her during her transition, as it helped her understand and accept herself, and expressed gratitude for the role art has played in her journey.",
+        "score": 0.31986147939976534,
+        "id": "568902b2-11c1-42b6-accf-2653a435fac3",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:57.285019+00:00"
+      },
+      {
+        "memory": "Caroline's dream is to create a safe and loving home for children through adoption, believing that love and acceptance should be everyone's right.",
+        "score": 0.319477366066432,
+        "id": "618af54f-fffc-4dec-8b62-83c6a6fc8cbd",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:44.327176+00:00"
+      },
+      {
+        "memory": "Caroline praised Melanie's pottery bowls for their amazing designs and expressed her love for pottery as an art form. She shared that painting and drawing have helped her express her feelings and explore her gender identity.",
+        "score": 0.31938515939976536,
+        "id": "402ab0f9-d0e2-4229-a77e-1e64e500cf2c",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:57.282756+00:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on December 10, 2026, where she connected with others who have gone through similar journeys, feeling welcomed and supported.",
+        "score": 0.3191005127330987,
+        "id": "799d47f0-2c95-44e5-b92d-98b295772c73",
+        "created_at": "2023-07-12T16:33:00",
+        "updated_at": "2026-12-01T09:44:59.194574+00:00"
+      },
+      {
+        "memory": "Caroline had a picnic with her friends and family last week, which she enjoyed.",
+        "score": 0.318952666066432,
+        "id": "e19d2516-1593-4aa4-9ccb-0729585e3ac1",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:39.385188+00:00"
+      },
+      {
+        "memory": "Caroline's art focuses on expressing her trans experience, aiming to help people understand the trans community through her storytelling.",
+        "score": 0.31886647939976537,
+        "id": "f662c0da-e411-43ab-b9e2-b25ff38f5969",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:18.452525+00:00"
+      },
+      {
+        "memory": "Caroline felt fulfilled guiding and supporting the young people at the LGBTQ+ youth center, reflecting on her own past struggles and the importance of making a difference in their lives.",
+        "score": 0.3185530927330987,
+        "id": "b459a302-8e97-4796-9e88-31754e1cfd73",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:22.580888+00:00"
+      },
+      {
+        "memory": "Caroline has been creating art since she was 17 years old, finding it empowering and cathartic, and appreciates how art can express things that are difficult to articulate.",
+        "score": 0.318433626066432,
+        "id": "99326584-6b85-4336-9613-ca5bcaf88a8e",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:50.885407+00:00"
+      },
+      {
+        "memory": "Caroline uses painting and drawing to express her feelings and explore her gender identity, finding it particularly important during her transition.",
+        "score": 0.31812813273309865,
+        "id": "0753eab8-adbf-439d-a88c-a13add32577d",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:18.234018+00:00"
+      },
+      {
+        "memory": "Caroline loved her time volunteering at the youth center, feeling fulfilled by guiding and supporting young people facing challenges and sharing her own story to let them know they're not alone.",
+        "score": 0.31797355939976535,
+        "id": "3c1c86bb-e62c-4042-a632-8773e7047177",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:40.603117+00:00"
+      },
+      {
+        "memory": "Caroline has been creating art since she was 17, finding it empowering and cathartic, and believes art can express things that are hard to put into words.",
+        "score": 0.317948166066432,
+        "id": "efdd7517-29a6-4892-98c0-9f08f5495033",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:18.230665+00:00"
+      },
+      {
+        "memory": "Caroline is mentoring a transgender teen and they have been working on building confidence and finding positive strategies together.",
+        "score": 0.31778707939976536,
+        "id": "57d9268e-c2d1-4a9f-8d09-7ba6ffa58a4d",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:15.599245+00:00"
+      },
+      {
+        "memory": "Caroline attended a transgender poetry reading on November 3, 2023, where transgender individuals shared their stories through poetry, creating a powerful and empowering atmosphere for self-expression.",
+        "score": 0.31776559939976534,
+        "id": "edbb0c71-aadb-4c69-bd81-b5f88a216da7",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:36.792153+00:00"
+      },
+      {
+        "memory": "Caroline's art focuses on expressing her trans experience and aims to help people understand the trans community.",
+        "score": 0.3177319993997653,
+        "id": "b7f6cc2f-46c1-4d5d-a060-4e94ee2767e7",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:26.756396+00:00"
+      },
+      {
+        "memory": "Caroline attended a transgender poetry reading on November 24, 2026, where participants shared their stories through poetry in a safe and empowering environment.",
+        "score": 0.31770691273309865,
+        "id": "40418a59-00eb-4cf0-b25c-18ccd6e34646",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:21.359103+00:00"
+      },
+      {
+        "memory": "Caroline is mentoring a transgender teen and they have been working on building confidence and finding positive strategies together.",
+        "score": 0.3176125527330987,
+        "id": "020c4ed5-50ed-40b1-acb3-4990015901a4",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:27.389153+00:00"
+      },
+      {
+        "memory": "Caroline is continuing to volunteer at the LGBTQ+ youth center, finding it an important part of her life where she has made strong connections with people and believes in community support.",
+        "score": 0.31729597939976534,
+        "id": "878d0e55-034d-4f07-8649-d1d2fd1093e9",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:27.802586+00:00"
+      },
+      {
+        "memory": "Caroline wants to pass on the support she received to others who need it, finding joy in bringing comfort and helping them grow.",
+        "score": 0.3171508993997653,
+        "id": "f8944379-454e-4943-9527-b9756f4b15ee",
+        "created_at": "2023-10-22T09:55:00",
+        "updated_at": "2026-12-01T09:58:52.662512+00:00"
+      }
+    ],
+    "search_latency_ms": 588.1,
+    "total_results": 100
+  }
+}

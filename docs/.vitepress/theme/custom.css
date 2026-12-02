@@ -1,0 +1,35 @@
+:root {
+  --vp-c-brand-1: #2563eb;
+  --vp-c-brand-2: #1d4ed8;
+  --vp-c-brand-3: #1e40af;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  --vp-home-hero-image-background-image: radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.22), rgba(124, 58, 237, 0.18));
+  --vp-home-hero-image-filter: blur(44px);
+}
+
+.VPFeature {
+  border: 1px solid var(--vp-c-divider);
+}
+
+.vp-doc h2 {
+  margin-top: 2rem;
+}
+
+.vp-doc h3 {
+  margin-top: 1.25rem;
+}
+
+/* Figures ship in a light and a dark variant; GitHub picks one by the URL
+   fragment, and these rules do the same for the site's own theme toggle. */
+html.dark .vp-doc img[src$="#gh-light-mode-only"],
+html:not(.dark) .vp-doc img[src$="#gh-dark-mode-only"] {
+  display: none;
+}
+
+.vp-doc img[src*="#gh-"] {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  margin: 1rem 0;
+}

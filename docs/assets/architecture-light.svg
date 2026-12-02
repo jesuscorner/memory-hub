@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 424" width="800" height="424" role="img" aria-label="Architecture: agents and MCP clients call the plugin-host API, which reads and writes Postgres under Row Level Security and optionally recalls from Qdrant; a worker takes jobs from Postgres, calls an OpenAI-compatible API and syncs Qdrant." font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif'>
+<title>Memory Hub architecture</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d7d7d"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="423" rx="10" fill="#ffffff" stroke="#e2e2e2"/>
+<path d="M138,76 V119" fill="none" stroke="#7d7d7d" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="148" y="102" font-size="11.5" fill="#666666" text-anchor="start">HTTP</text>
+<path d="M378,76 V119" fill="none" stroke="#7d7d7d" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M258,186 V231" fill="none" stroke="#7d7d7d" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="270" y="213" font-size="11.5" fill="#666666" text-anchor="start">API database role: Row Level Security applies</text>
+<path d="M488,140 H571" fill="none" stroke="#7d7d7d" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="530" y="132" font-size="11.5" fill="#666666" text-anchor="middle">recall</text>
+<path d="M228,284 V329" fill="none" stroke="#7d7d7d" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="216" y="311" font-size="11.5" fill="#666666" text-anchor="end">job queue</text>
+<path d="M288,330 V285" fill="none" stroke="#7d7d7d" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="300" y="311" font-size="11.5" fill="#666666" text-anchor="start">results</text>
+<path d="M488,348 H530 V168 H571" fill="none" stroke="#7d7d7d" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="540" y="262" font-size="11.5" fill="#666666" text-anchor="start">sync</text>
+<path d="M488,378 H571" fill="none" stroke="#7d7d7d" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="28" y="24" width="220" height="52" rx="8" fill="#f5f6f8" stroke="#c9ced6"/>
+<text x="138.0" y="47.5" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">Agents and apps</text>
+<text x="138.0" y="65.5" font-size="12" fill="#666666" text-anchor="middle">SDK, curl</text>
+<rect x="268" y="24" width="220" height="52" rx="8" fill="#f5f6f8" stroke="#c9ced6"/>
+<text x="378.0" y="47.5" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">MCP clients</text>
+<text x="378.0" y="65.5" font-size="12" fill="#666666" text-anchor="middle">MCP server, stdio or HTTP :7782</text>
+<rect x="28" y="120" width="460" height="66" rx="8" fill="#f5f6f8" stroke="#c9ced6"/>
+<text x="258.0" y="150.5" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">plugin-host · Bun :7780</text>
+<text x="258.0" y="168.5" font-size="12" fill="#666666" text-anchor="middle">auth · agent identity · search · context pack</text>
+<rect x="572" y="120" width="200" height="66" rx="8" fill="#f5f6f8" stroke="#c9ced6"/>
+<text x="672.0" y="142.0" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">Qdrant, optional</text>
+<text x="672.0" y="160.0" font-size="12" fill="#666666" text-anchor="middle">recall index only,</text>
+<text x="672.0" y="177.0" font-size="12" fill="#666666" text-anchor="middle">falls back to Postgres</text>
+<rect x="28" y="232" width="460" height="52" rx="8" fill="#f5f6f8" stroke="#c9ced6"/>
+<text x="258.0" y="255.5" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">Postgres 18 + pgvector</text>
+<text x="258.0" y="273.5" font-size="12" fill="#666666" text-anchor="middle">source of truth · Row Level Security</text>
+<rect x="28" y="330" width="460" height="70" rx="8" fill="#f5f6f8" stroke="#c9ced6"/>
+<text x="258.0" y="354.0" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">worker · Bun</text>
+<text x="258.0" y="372.0" font-size="12" fill="#666666" text-anchor="middle">extract text · chunk · embed · classify · facts and entities</text>
+<text x="258.0" y="389.0" font-size="12" fill="#666666" text-anchor="middle">conflicts · topic clusters · decay and TTL · re-embed</text>
+<rect x="572" y="337" width="200" height="56" rx="8" fill="#f5f6f8" stroke="#c9ced6"/>
+<text x="672.0" y="362.5" font-size="13.5" font-weight="600" fill="#191919" text-anchor="middle">OpenAI-compatible API</text>
+<text x="672.0" y="380.5" font-size="12" fill="#666666" text-anchor="middle">Ollama, OpenRouter, OpenAI</text>
+</svg>

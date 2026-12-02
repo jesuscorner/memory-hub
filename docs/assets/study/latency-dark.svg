@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 318" width="800" height="318" role="img" aria-label="Dot plot of median search latency for four systems, with Memory Hub before and after a fix." font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif'>
+<title>Search latency, before and after the fix the study led to</title><desc>Dot plot of median search latency for four systems, with Memory Hub before and after a fix.</desc>
+<rect x="0.5" y="0.5" width="799" height="317" rx="10" fill="#191919" stroke="#303030"/>
+<text x="28.0" y="36.0" font-size="16" font-weight="600" fill="#efefef" text-anchor="start">Search latency, before and after the fix the study led to</text>
+<text x="28.0" y="57.0" font-size="12.5" font-weight="400" fill="#9c9c9c" text-anchor="start">Median time of one search for 100 items, 10 conversations in parallel, query embedding included (log scale).</text>
+<line x1="309.0" y1="100.0" x2="309.0" y2="270.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="309.0" y="290.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">0.25 s</text>
+<line x1="367.8" y1="100.0" x2="367.8" y2="270.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="367.8" y="290.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">0.5 s</text>
+<line x1="426.7" y1="100.0" x2="426.7" y2="270.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="426.7" y="290.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">1 s</text>
+<line x1="504.5" y1="100.0" x2="504.5" y2="270.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="504.5" y="290.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">2.5 s</text>
+<line x1="563.4" y1="100.0" x2="563.4" y2="270.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="563.4" y="290.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">5 s</text>
+<line x1="622.3" y1="100.0" x2="622.3" y2="270.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="622.3" y="290.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">10 s</text>
+<line x1="700.1" y1="100.0" x2="700.1" y2="270.0" stroke="#303030" stroke-width="1.0" stroke-linecap="butt"/>
+<text x="700.1" y="290.0" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="middle">25 s</text>
+<circle cx="296.0" cy="84.0" r="6.0" fill="#191919"/><circle cx="296.0" cy="84.0" r="4.0" fill="#191919" stroke="#9c9c9c" stroke-width="2"/>
+<text x="308.0" y="88.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="start">as first measured</text>
+<circle cx="440.0" cy="84.0" r="5.0" fill="#9c9c9c" stroke="#191919" stroke-width="2"/>
+<text x="452.0" y="88.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="start">after the fix (other systems: single measurement)</text>
+<text x="28.0" y="126.0" font-size="12.5" font-weight="600" fill="#efefef" text-anchor="start">Memory Hub, memories only</text>
+<line x1="353.0" y1="122.0" x2="626.6" y2="122.0" stroke="#338ced" stroke-width="2" stroke-linecap="round"/>
+<circle cx="626.6" cy="122.0" r="7.0" fill="#191919"/><circle cx="626.6" cy="122.0" r="5.0" fill="#191919" stroke="#338ced" stroke-width="2"/>
+<circle cx="353.0" cy="122.0" r="6.0" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="341.0" y="126.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="end">0.42 s</text>
+<text x="638.6" y="126.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="start">10.5 s</text>
+<text x="28.0" y="168.0" font-size="12.5" font-weight="600" fill="#efefef" text-anchor="start">Memory Hub, memories + transcript</text>
+<line x1="421.2" y1="164.0" x2="704.5" y2="164.0" stroke="#338ced" stroke-width="2" stroke-linecap="round"/>
+<circle cx="704.5" cy="164.0" r="7.0" fill="#191919"/><circle cx="704.5" cy="164.0" r="5.0" fill="#191919" stroke="#338ced" stroke-width="2"/>
+<circle cx="421.2" cy="164.0" r="6.0" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="409.2" y="168.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="end">0.94 s</text>
+<text x="716.5" y="168.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="start">26.3 s</text>
+<text x="28.0" y="210.0" font-size="12.5" font-weight="400" fill="#efefef" text-anchor="start">mem0 OSS 2.2.1</text>
+<circle cx="382.1" cy="206.0" r="6.0" fill="#8a8a8a" stroke="#191919" stroke-width="2"/>
+<text x="394.1" y="210.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="start">0.59 s</text>
+<text x="28.0" y="252.0" font-size="12.5" font-weight="400" fill="#efefef" text-anchor="start">Naive RAG, one chunk per turn</text>
+<circle cx="420.6" cy="248.0" r="6.0" fill="#8a8a8a" stroke="#191919" stroke-width="2"/>
+<text x="432.6" y="252.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="start">0.93 s</text>
+</svg>

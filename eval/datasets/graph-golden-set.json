@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "description": "Synthetic Graph RAG coverage checks. Expects the entity extractor to have processed eval/datasets/sample-seed.jsonl.",
+  "cases": [
+    { "id": "billing-postgres", "entities": ["Acme Billing API", "PostgreSQL"], "relations": [{ "src": "Acme Billing API", "type": "uses", "dst": "PostgreSQL" }] },
+    { "id": "billing-redis", "entities": ["Acme Billing API", "Redis"], "relations": [{ "src": "Acme Billing API", "type": "uses", "dst": "Redis" }] },
+    { "id": "postgres-pgvector", "entities": ["PostgreSQL", "pgvector"], "relations": [{ "src": "PostgreSQL", "type": "uses", "dst": "pgvector" }] },
+    { "id": "qdrant-entity", "entities": ["Qdrant"] },
+    { "id": "platform-team", "entities": ["platform team", "Acme Billing API"] }
+  ]
+}

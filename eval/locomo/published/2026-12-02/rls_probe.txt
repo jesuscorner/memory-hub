@@ -1,0 +1,17 @@
+workspace A=locomo-7-2960e56f (member)  workspace B=locomo-5-2960e56f (not a member)  memories in database=5781
+P0   PASS API role is LOGIN, not SUPERUSER, not BYPASSRLS                                expected=tff      observed=tff
+P1   PASS no scope set (API forgot withScope): SELECT * FROM memories returns nothing    expected=0        observed=0
+P2   PASS buggy query without WHERE returns only workspaces the user belongs to          expected=locomo-7-2960e56f observed=locomo-7-2960e56f
+P3   PASS buggy query without WHERE sees exactly the readable rows of A                  expected=522      observed=522
+P4   PASS explicit filter on a foreign workspace returns nothing                         expected=0        observed=0
+P5   PASS spoofed tenant id returns nothing                                              expected=0        observed=0
+P6   PASS spoofed workspace setting (B) does not grant B                                 expected=0        observed=0
+P7   PASS mass UPDATE without WHERE cannot touch B (rolled back)                         expected=0        observed=0
+P8   PASS mass DELETE without WHERE cannot touch B (rolled back)                         expected=0        observed=0
+P9   PASS INSERT into B is rejected by the policy                                        expected=rejected observed=rejected
+P10  PASS conversation turns of B are invisible                                          expected=0        observed=0
+P11  PASS document chunks of B are invisible                                             expected=0        observed=0
+C1   PASS control: A's conversation turns are visible to its member                      expected=681      observed=681
+C2   PASS control: A's shared document chunks are visible to its member                  expected=30       observed=30
+context: B holds 675 turns and 28 chunks in the database (superuser view); A holds 30 shared chunks
+passed=14 failed=0

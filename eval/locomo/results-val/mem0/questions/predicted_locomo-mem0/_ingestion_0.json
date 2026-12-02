@@ -1,0 +1,9 @@
+{
+  "conversation_idx": 0,
+  "user_id": "locomo_0_b58f8ec2",
+  "run_id": "b58f8ec2",
+  "chunk_size": 1,
+  "total_chunks_processed": 419,
+  "total_chunks_failed": 0,
+  "completed_at": "2026-12-01T10:59:10.520356"
+}

@@ -1,0 +1,720 @@
+{
+  "question_id": "conv0_q1",
+  "conversation_idx": 0,
+  "category": 2,
+  "category_name": "temporal",
+  "question": "When did Melanie paint a sunrise?",
+  "ground_truth_answer": "2022",
+  "evidence": [
+    "D1:12"
+  ],
+  "user_id": "locomo_0_b58f8ec2",
+  "reference_date": "9:55 am on 22 October, 2023",
+  "retrieval": {
+    "search_query": "When did Melanie paint a sunrise?",
+    "search_results": [
+      {
+        "memory": "Melanie painted a lake sunrise in 2025, and it holds special significance for her.",
+        "score": 0.51730942731444,
+        "id": "3a6bf811-5601-4a22-af0d-0bbaeb360738",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:40.953747+00:00"
+      },
+      {
+        "memory": "Melanie painted a landscape painting inspired by sunsets with vibrant purple and pink colors around the week of November 26, 2026, which makes her feel calm.",
+        "score": 0.48896348064777334,
+        "id": "3acff855-e777-40ca-80cc-638d2487da41",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:03.521358+00:00"
+      },
+      {
+        "memory": "Melanie created a landscape painting inspired by sunsets with vibrant purple and pink colors around the week of November 26, 2026, which makes her feel calm.",
+        "score": 0.48150642064777327,
+        "id": "37a7c4d5-9ba2-479d-a3d3-319d32de3699",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:56:57.884071+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of their latest painting featuring vibrant flowers and a sunset sky.",
+        "score": 0.47126678731444,
+        "id": "0a5f72c4-27f1-4958-bcbd-9ccf94ce67c5",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:12.139384+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a painting they created together featuring vibrant flowers and a sunset sky.",
+        "score": 0.46845062064777326,
+        "id": "9e40fec9-8065-479d-942f-53392a4580e1",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:16.473608+00:00"
+      },
+      {
+        "memory": "Melanie painted a landscape inspired by sunsets, using colors that make her feel calm, and shared an image of it with Caroline.",
+        "score": 0.46651752064777324,
+        "id": "720d07da-bf4b-4d91-b124-b9b3156d404e",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:06.795895+00:00"
+      },
+      {
+        "memory": "Caroline has been busy painting and recently finished a vibrant sunset beach painting, which she shared with Melanie around August 25, 2023.",
+        "score": 0.4610194339811066,
+        "id": "b3fe0999-48f5-4a04-ac6d-e53bf9c97836",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:32.420929+00:00"
+      },
+      {
+        "memory": "Melanie and her kids have been painting together lately, focusing on nature-inspired themes, and they created a painting of a sunset with a palm tree over the last weekend.",
+        "score": 0.45635222731444,
+        "id": "0170d0f9-3884-4ac2-ba36-d6d8e7fe6aa8",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:12.136653+00:00"
+      },
+      {
+        "memory": "Melanie painted a landscape inspired by sunsets last week, using colors that make her feel calm.",
+        "score": 0.45184818731444,
+        "id": "da78181a-7530-4ac5-b700-a9f147dfd1e8",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:21.353472+00:00"
+      },
+      {
+        "memory": "Melanie and her kids created a painting of a sunset with a palm tree, which they worked on together as a bonding activity.",
+        "score": 0.4496045873144399,
+        "id": "88d6f95b-4f54-4762-981e-ab95b44d0fc5",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:25.257378+00:00"
+      },
+      {
+        "memory": "Melanie's favorite type of art is painting landscapes and still life, and she recently created a painting of a sunflower.",
+        "score": 0.44667088731444,
+        "id": "a527f791-6c81-46a5-88a2-ce9015c227ff",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:50.675564+00:00"
+      },
+      {
+        "memory": "Caroline's vibrant sunset beach painting, inspired by her visit to the beach around August 18-19, 2023, captures the calming experience of watching the sun dip below the horizon and was shared with Melanie on August 25, 2023.",
+        "score": 0.4427768539811066,
+        "id": "f597efa0-ccf6-4164-b73c-8c54421e1216",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:42.420189+00:00"
+      },
+      {
+        "memory": "Melanie and her kids enjoy painting together, focusing on nature-inspired themes, and they recently created a painting of a sunset with a palm tree. They bonded over the activity while chatting about nature and appreciating the small things in life.",
+        "score": 0.4405127206477733,
+        "id": "a78a52c1-c07c-4870-ab0a-4b896e5b5801",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:19.884766+00:00"
+      },
+      {
+        "memory": "Melanie and her kids enjoy painting together, especially nature-inspired works, and recently created a painting featuring vibrant flowers and a sunset sky.",
+        "score": 0.43933975398110664,
+        "id": "65315411-995f-447c-b20c-593a6e007c17",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:31.998094+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's painting and the vivid colors, noting that it captured the serenity of the sunset perfectly.",
+        "score": 0.42562212064777327,
+        "id": "bcfa60a1-6c49-4929-8b63-23f9e3ce0bc2",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:59.710606+00:00"
+      },
+      {
+        "memory": "Melanie expressed that Caroline's painting captured the serenity of the beach moment perfectly, noting the peacefulness of the sunset.",
+        "score": 0.41703985398110666,
+        "id": "56d1b73e-20b2-4550-a0e0-06eef5bb4cc6",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:42.422401+00:00"
+      },
+      {
+        "memory": "Caroline created a self-portrait painting with vibrant colors last week, which she shared with Melanie.",
+        "score": 0.40930978731443995,
+        "id": "40727f97-d485-4b56-9e49-e28719b68a05",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:10.625686+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's colorful stained glass window artwork, noting the incredible colors and the inspiring story it tells, shared around December 1, 2026.",
+        "score": 0.4060512539811066,
+        "id": "6e48aecb-6de8-4361-9eeb-1dc264363024",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:24.257284+00:00"
+      },
+      {
+        "memory": "Melanie created an abstract painting with vibrant colors, expressing her love for how art allows her to express her emotions.",
+        "score": 0.3952395873144399,
+        "id": "079bfb5d-a8fa-4f17-8fc9-a4d09fcce0a8",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:03.523329+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a horse painting she created recently.",
+        "score": 0.3951239206477733,
+        "id": "d21abffd-7edc-4fcf-8086-ce7d4c001109",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:47.208278+00:00"
+      },
+      {
+        "memory": "Caroline painted her vibrant sunset beach painting after visiting the beach around August 18-19, 2023, inspired by the calming experience of watching the sun dip below the horizon.",
+        "score": 0.3938089333333334,
+        "id": "0b8d5cfb-ecdc-484d-9e10-6b0ed8890c51",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:39.477354+00:00"
+      },
+      {
+        "memory": "Melanie complimented Caroline's painting, noting the vivid colors and unified look, and asked about the inspiration behind it.",
+        "score": 0.39269265398110664,
+        "id": "273dc5be-44bd-4237-8e88-400edd9b18f1",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:35.148515+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a sunset over a body of water, highlighting the beauty of nature during her camping trips.",
+        "score": 0.39175445398110664,
+        "id": "0bbdf2f7-8bb7-4ac6-b735-d60bacced230",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:19.832542+00:00"
+      },
+      {
+        "memory": "Melanie complimented Caroline's painting featuring red and blue colors, expressing admiration and asking about the inspiration behind it.",
+        "score": 0.38645778731443997,
+        "id": "3d727ad4-70e0-4410-97ea-38e73f90dc40",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:05.240458+00:00"
+      },
+      {
+        "memory": "Melanie is still working on her painting and is doing her best to improve.",
+        "score": 0.38621242731444,
+        "id": "5dd2fdba-cd7b-4974-9db0-23d114d556a4",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:41:04.949727+00:00"
+      },
+      {
+        "memory": "Melanie painted an abstract painting with peaceful blue streaks to convey tranquility, aiming for a serene vibe while incorporating vibrant colors.",
+        "score": 0.38594818731443997,
+        "id": "d5580656-1883-4076-b10c-ea0455ac2b7a",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:09.312614+00:00"
+      },
+      {
+        "memory": "Melanie and her kids have been painting together lately, focusing on nature-inspired themes.",
+        "score": 0.38351605398110666,
+        "id": "4cc0d4d5-6579-4743-9c1e-2507f86f91c6",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:16.472147+00:00"
+      },
+      {
+        "memory": "Melanie and her kids have been painting together lately, focusing on nature-inspired themes.",
+        "score": 0.38349745398110663,
+        "id": "14e014bf-10df-45bb-9bda-30a9b5982377",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:25.255447+00:00"
+      },
+      {
+        "memory": "Melanie has been reading a book recommended by Caroline and painting to keep busy as of December 1, 2026.",
+        "score": 0.38345738731443996,
+        "id": "cd5ae335-0601-4816-8ece-4a11ae603f21",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:21.351825+00:00"
+      },
+      {
+        "memory": "Melanie has also created an abstract painting, expressing her love for how art allows her to express emotions.",
+        "score": 0.3828432939811066,
+        "id": "df35c860-7b60-4c53-aae9-5c44fb3e6c57",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:06.797409+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a painting with a blue and yellow design, expressing excitement to see Caroline's art.",
+        "score": 0.3823894206477733,
+        "id": "b77701cc-2e95-42ea-afcd-3f71f986eecd",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:27.396023+00:00"
+      },
+      {
+        "memory": "Caroline painted a vibrant sunset beach painting after visiting the beach the week of August 20, 2023, inspired by the calming colors of the sunset.",
+        "score": 0.3814857,
+        "id": "582a7aef-2256-41c6-b71c-ec0f89594d59",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:47.285605+00:00"
+      },
+      {
+        "memory": "Melanie plans to create a few paintings inspired by autumn.",
+        "score": 0.3797841206477733,
+        "id": "8e519755-b8e3-4ae2-8310-a6a58cbc87e0",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:06.539053+00:00"
+      },
+      {
+        "memory": "Melanie complimented Caroline on the powerful blue used in her recent self-portrait painting and asked how she felt while painting it.",
+        "score": 0.37717778731443996,
+        "id": "dfdb9cbb-cf74-4f50-abbc-af472f9bb414",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:57.517250+00:00"
+      },
+      {
+        "memory": "Melanie enjoys painting and finds it peaceful and special, expressing admiration for the grace of horses.",
+        "score": 0.37586374731443994,
+        "id": "16823a74-4032-4e23-a284-1de98227bd77",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:52.936302+00:00"
+      },
+      {
+        "memory": "Caroline complimented Melanie on her landscape painting inspired by sunsets, expressing admiration for the colors and the relaxed vibe it conveys.",
+        "score": 0.3748847873144399,
+        "id": "fc0c4654-15b4-42c2-b4b6-f28d40c68ef6",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:00.667351+00:00"
+      },
+      {
+        "memory": "Melanie finished another pottery project around December 1, 2026, and shared an image of a bowl with a colorful design, expressing pride in her work.",
+        "score": 0.37339745398110663,
+        "id": "a08a9867-5149-4563-a84c-e460a1b6fecc",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:50:38.335984+00:00"
+      },
+      {
+        "memory": "Melanie has done an abstract painting and loves how art allows for emotional expression.",
+        "score": 0.37322218731443996,
+        "id": "85b0a127-f195-4ced-a574-c3a65ee7247d",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:21.355002+00:00"
+      },
+      {
+        "memory": "Melanie and her kids bonded over painting, discussing nature while appreciating the small things in life, including lovely flowers they found.",
+        "score": 0.37265612064777326,
+        "id": "ef8f3bb1-fa58-4cb9-b982-8ac49e8ac005",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:32.000242+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's stained glass window artwork and asked about the inspiration behind it.",
+        "score": 0.37250383398110665,
+        "id": "2b41276e-aa53-47eb-bc10-2dbdc8148051",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:19.339896+00:00"
+      },
+      {
+        "memory": "Melanie is feeling inspired by autumn and is planning a few art projects as of December 1, 2026.",
+        "score": 0.3717379539811066,
+        "id": "b06fc21b-18a0-43a8-8f71-59d59e177dc0",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:54.880662+00:00"
+      },
+      {
+        "memory": "Caroline shared a preview of her painting for the upcoming LGBTQ art show, featuring a tree with a bright sun in the background, expressing hope that Melanie likes it.",
+        "score": 0.3699908539811066,
+        "id": "0b651797-d8e4-4321-b288-a82117325808",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:31.166473+00:00"
+      },
+      {
+        "memory": "Melanie asked Caroline if she likes to paint as well.",
+        "score": 0.3647851539811066,
+        "id": "505de20a-2732-4b7c-9aa8-96ec90fa4737",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:52.939343+00:00"
+      },
+      {
+        "memory": "Melanie praised Caroline's painting titled 'Embracing Identity', appreciating its theme of self-acceptance and love, and inquired how art aids Caroline in her journey of self-discovery and acceptance.",
+        "score": 0.3647026206477733,
+        "id": "c5e9be63-03b4-4d14-a33c-4c3f0d4d274f",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:18.450696+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a beach with footprints in the sand and a blue sky.",
+        "score": 0.36224842064777335,
+        "id": "718a7ca3-f772-4d37-b0ea-a32f648c751e",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:26.370624+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a beach with footprints in the sand and a blue sky, symbolizing cherished moments spent with her family.",
+        "score": 0.35901752064777326,
+        "id": "76a09540-b5bb-4a0e-b888-3989b67ff3dc",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:33.944161+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a star-filled night sky, capturing the moment of the Perseid meteor shower during their camping trip.",
+        "score": 0.35874932064777326,
+        "id": "16643426-f4b1-406c-84ac-a5214667fc20",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:18.157870+00:00"
+      },
+      {
+        "memory": "Melanie is obsessed with creating colorful pottery and aims to make pieces that catch the eye and make people smile, expressing that painting helps her express her feelings and be creative.",
+        "score": 0.35866248064777334,
+        "id": "a1b33b13-6ade-4d7a-ad0b-50bd34d96221",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:50:44.424485+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's recent artwork, noting how it reflects togetherness and power, and inquired about how long Caroline has been creating art.",
+        "score": 0.35686290064777326,
+        "id": "8dbb35cd-839f-448a-bd24-5831b561a7ee",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:47.423201+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of her pottery creation featuring intricate patterns and a purple glaze.",
+        "score": 0.3568522539811066,
+        "id": "a18434df-0ae9-4810-b0d9-1bac091184b8",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:53.728719+00:00"
+      },
+      {
+        "memory": "Melanie finished another pottery project around December 1, 2026, and offered to share a picture of it with Caroline.",
+        "score": 0.3552659206477733,
+        "id": "309218d4-d1a5-42fe-ad5f-38006a92253f",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:50:32.399392+00:00"
+      },
+      {
+        "memory": "Melanie expressed that painting helps her express her feelings and be creative, with each stroke of her pottery carrying a part of her.",
+        "score": 0.3547772139811067,
+        "id": "a740ad9e-16bc-4770-94b6-be5a243d0e6a",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:50:54.467500+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her family standing on the beach at sunset, capturing a joyful moment of children playing and laughing.",
+        "score": 0.3547102539811066,
+        "id": "1213ba61-5491-424a-ba7a-9eb93af9b03a",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:42.027627+00:00"
+      },
+      {
+        "memory": "Melanie has been creating art for seven years and has found her real muses in painting and pottery, describing both as calming and satisfying.",
+        "score": 0.3536847206477733,
+        "id": "32442408-969c-4e72-83d2-efcd7853723b",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:53.727004+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a sand castle on the beach with a blue sky.",
+        "score": 0.3530249539811066,
+        "id": "36cfb0f7-48c4-49c8-8557-f932edf3fafe",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:07.099522+00:00"
+      },
+      {
+        "memory": "Caroline asked Melanie if she enjoys painting animals.",
+        "score": 0.35292405398110666,
+        "id": "0ac5652e-a023-4a8a-84b0-be9d879b7e33",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:50.293568+00:00"
+      },
+      {
+        "memory": "Caroline thanked Melanie for her compliment about her potential as a counselor and asked if the painting shared by Melanie was her own.",
+        "score": 0.35290405398110664,
+        "id": "0c55a7fd-e795-4810-b0d8-049cfdea01a5",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:39.208082+00:00"
+      },
+      {
+        "memory": "Caroline shared a photo of her vibrant sunset beach painting, which she created to capture the amazing and calming feeling she experienced while watching the sun dip below the horizon.",
+        "score": 0.35163176,
+        "id": "64b1b6b2-e681-483e-9962-67cc07200d08",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:59.707296+00:00"
+      },
+      {
+        "memory": "Caroline painted a sunset inspired by her visit to the beach the week prior, capturing the calming colors and feelings she experienced.",
+        "score": 0.35111077333333335,
+        "id": "14e455a3-a736-4075-84db-22df97e39e52",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:13.748416+00:00"
+      },
+      {
+        "memory": "Melanie inquired if Caroline has ever thought about trying painting or another art form.",
+        "score": 0.3509434806477733,
+        "id": "40ef4863-317f-4533-851d-30cdd64702ea",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:00.657231+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's artwork, emphasizing that art can be found in the most unlikely places and that love and acceptance can be discovered everywhere.",
+        "score": 0.35080952064777327,
+        "id": "7704bacf-2a41-4617-a919-7514954f1881",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:35.235876+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a plane flying in the sky with a trail of smoke coming out of it, captured during the night sky observation.",
+        "score": 0.3506040539811066,
+        "id": "03768f96-15a5-491c-a623-f87848fd0eff",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:22.307927+00:00"
+      },
+      {
+        "memory": "Melanie made a pottery bowl with floral patterns in class on August 24, 2023, and finds pottery relaxing and creative.",
+        "score": 0.34948634731444,
+        "id": "0f71910c-89a6-43bc-bea5-f9ee34cede37",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:36.220096+00:00"
+      },
+      {
+        "memory": "Melanie finds painting to be both a creative outlet and a form of therapy, expressing gratitude for how it has helped her.",
+        "score": 0.34930101398110663,
+        "id": "cdc2fd8b-a6c4-4193-8cad-c441203777c7",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:00.655417+00:00"
+      },
+      {
+        "memory": "Melanie signed up for a pottery class on July 2, 2023, describing it as therapeutic and a way to express herself creatively.",
+        "score": 0.3487700206477733,
+        "id": "e383ac5f-4b9a-4070-b911-d9b977cf5077",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:29.512015+00:00"
+      },
+      {
+        "memory": "Melanie expressed enthusiasm for Caroline's art and asked about the main idea behind it.",
+        "score": 0.34710978731444,
+        "id": "551136ef-bf0e-4fbc-be5b-96d1621efd94",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:08.325719+00:00"
+      },
+      {
+        "memory": "Melanie went camping with her kids a few weeks prior to September 13, 2023, where they explored the forest, hiked, roasted marshmallows, and shared stories around the campfire.",
+        "score": 0.34687256731443994,
+        "id": "92123409-9a80-499a-85e1-b69913243438",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:47.419486+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of the night sky during the meteor shower, capturing the beauty of the stars and the experience of watching the event with her family.",
+        "score": 0.3467883206477733,
+        "id": "73f54408-300a-4248-bc9d-64965235d237",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:33.941857+00:00"
+      },
+      {
+        "memory": "Melanie praised Caroline's drawing of a woman in a dress, expressing excitement and curiosity about its meaning to her.",
+        "score": 0.3465170806477733,
+        "id": "39848b2a-25c3-4d48-a990-72f9c03d0021",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:26.815726+00:00"
+      },
+      {
+        "memory": "Caroline is excited to see more paintings from Melanie and inquired about any upcoming projects around December 1, 2026.",
+        "score": 0.34545438731443995,
+        "id": "2a063780-80ae-4bb4-a499-a97eff7b2c2e",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:52.661955+00:00"
+      },
+      {
+        "memory": "Melanie finds painting to be a fun way to express her feelings and get creative, and she considers it a great way to relax after a long day.",
+        "score": 0.3453605206477733,
+        "id": "60f55bec-6823-4016-add3-046ccdfe2377",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:44.814481+00:00"
+      },
+      {
+        "memory": "Melanie has been into art for seven years, focusing on painting and pottery, which she finds calming and satisfying.",
+        "score": 0.3448297206477733,
+        "id": "7e046d6a-22ca-4240-a9fa-380686631114",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:18.232428+00:00"
+      },
+      {
+        "memory": "Melanie went camping with her kids a few weeks before September 13, 2023, where they explored the forest and hiked, enjoying nature together.",
+        "score": 0.34450778731444,
+        "id": "ec9c610b-51df-4b6c-8233-58b2509c43ad",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:40.228686+00:00"
+      },
+      {
+        "memory": "Melanie wanted to portray tranquility in her abstract painting with peaceful blue streaks, as blue calms her.",
+        "score": 0.34333418731444,
+        "id": "419fcee9-3b34-4d13-8748-155abd7bad31",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:21.356753+00:00"
+      },
+      {
+        "memory": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach the week prior, where she was captivated by the colors of the sunset.",
+        "score": 0.3433321333333333,
+        "id": "bd7bf8c3-4871-41f7-8407-b9c5fcb6b03b",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:59.705180+00:00"
+      },
+      {
+        "memory": "Melanie celebrated her daughter's birthday on the night of August 13, 2023, with a concert that brought joy and warmth, and she felt thankful for the special moments shared with her kids.",
+        "score": 0.3430294139811066,
+        "id": "92327d57-03f4-455a-ad95-086d0cb7bf42",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:49:47.930008+00:00"
+      },
+      {
+        "memory": "Melanie has been reading a book recommended by Caroline and painting to keep busy during her break from pottery.",
+        "score": 0.34255378731444,
+        "id": "1416ada5-712d-436c-8e59-ffa3010701bc",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:06.794146+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, finding it fun and therapeutic.",
+        "score": 0.3425480539811066,
+        "id": "aef4c9f3-a0a7-49da-a3c3-f9769964b17b",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:16.468498+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, finding it fun and therapeutic.",
+        "score": 0.34250458731443995,
+        "id": "2f67854e-f988-423b-bc3c-7c975be08e56",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:31.993176+00:00"
+      },
+      {
+        "memory": "Melanie appreciates the therapeutic nature of painting and believes it helps individuals explore their identity and express themselves.",
+        "score": 0.3419303206477733,
+        "id": "19d330d0-e843-422c-9078-ccfe92394575",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:52:03.051872+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a sand castle on the beach with a blue sky, reflecting on the happiness of her kids at the beach.",
+        "score": 0.3417839206477733,
+        "id": "1c0e9465-4253-43cf-af97-2a2bf0a23d1d",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:33.938464+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they made their own pots, finding it fun and therapeutic.",
+        "score": 0.3406187673144399,
+        "id": "ffe9c1be-1f12-47a0-a7b8-f45e39386049",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:25.251887+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, describing the experience as fun and therapeutic.",
+        "score": 0.3399860806477733,
+        "id": "0d7b95e0-aa77-4f03-ba7f-1f3dc914e6d6",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:00.229149+00:00"
+      },
+      {
+        "memory": "Melanie went on another camping trip in the forest with her family around late November 2026, where they roasted marshmallows around a campfire.",
+        "score": 0.3399724939811066,
+        "id": "2ffdb0d5-7f98-469c-86bd-0ead7fb2f7d4",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:37.290601+00:00"
+      },
+      {
+        "memory": "Melanie is a big fan of pottery, finding it calming and a way to express her emotions. She made a bowl with a black and white flower design in her pottery class and feels proud of her work.",
+        "score": 0.3394478939811066,
+        "id": "d3fd9f6b-bf75-4f3e-a365-d1e88bf9a8f8",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:57.270549+00:00"
+      },
+      {
+        "memory": "Melanie took her family camping in the mountains around June 20-26, 2023, and described it as a really nice time together.",
+        "score": 0.3390694539811066,
+        "id": "36628f86-29db-40b2-95d4-a6d01ad1c3fb",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:39.573081+00:00"
+      },
+      {
+        "memory": "Melanie expressed admiration for Caroline's courage as a trans person and inquired if she has created more art recently.",
+        "score": 0.33856452064777326,
+        "id": "2704c6e5-97cc-4b8a-b9a7-68d85e07a5a5",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:13.758681+00:00"
+      },
+      {
+        "memory": "Melanie and Caroline bonded over painting and chatting about nature, appreciating the small things in life, including lovely flowers they found.",
+        "score": 0.3338321873144399,
+        "id": "180d6b4f-f9b5-4cd7-8f82-7916d0ebe012",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:55.754180+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a field of purple flowers with green leaves, which they found during their nature walks.",
+        "score": 0.3318815406477733,
+        "id": "5fcba60a-d218-4869-bf4c-04cf59b42101",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:19.888309+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a pottery bowl with an intricate black and white flower design.",
+        "score": 0.33174707398110664,
+        "id": "93f72242-ae65-4f2e-b7ad-bc6e8b8d92f0",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:36.222189+00:00"
+      },
+      {
+        "memory": "Melanie made the pottery bowl with the intricate black and white flower design in her pottery class and expressed pride in her work.",
+        "score": 0.33152393398110663,
+        "id": "3b9181f1-0d23-4988-a948-b0e3b111baba",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:41.053579+00:00"
+      },
+      {
+        "memory": "Melanie and her kids went hiking in the mountains on October 19, 2026, and the kids loved it, describing it as a nice way to relax after a road trip.",
+        "score": 0.33087962731443993,
+        "id": "1b3d8909-1f58-479e-bf25-4d2db87f8b06",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:15.095494+00:00"
+      },
+      {
+        "memory": "Melanie shared that her family's love and support have helped her through tough times and that they recently went on a camping trip in the forest, which she considers one of her favorite memories.",
+        "score": 0.33085250731444,
+        "id": "5ad6c600-7fbf-4485-8049-275810997ea4",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:46.279739+00:00"
+      },
+      {
+        "memory": "Caroline created a stained glass window artwork to remind herself and others that everyone has the key to discovering their true potential and living their best life, shared with Melanie around August 25, 2023.",
+        "score": 0.33061885398110663,
+        "id": "25f57af1-8b30-48f5-8806-d47d07e1056f",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:19.336054+00:00"
+      },
+      {
+        "memory": "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music, joy, and warm summer breeze while feeling thankful for special moments with her kids.",
+        "score": 0.32986274731443993,
+        "id": "776696a0-3ab2-4776-af93-289d504960d0",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:49:56.855432+00:00"
+      },
+      {
+        "memory": "Melanie made a pottery plate in her class on August 24, 2023, and finds pottery relaxing and creative, encouraging Caroline to try it.",
+        "score": 0.3298473539811066,
+        "id": "9c3d6b57-f7f3-413e-adf8-aeb7cbc5a3af",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:30.181831+00:00"
+      },
+      {
+        "memory": "Melanie praised Caroline's art for its ability to tell stories and educate people about the trans community, expressing a desire to see another painting from her.",
+        "score": 0.32952773398110663,
+        "id": "17aec9b7-eca3-4317-bb1f-0e1cbad6822d",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:12.860097+00:00"
+      },
+      {
+        "memory": "Melanie is focusing on creativity and family to find peace in her life as of December 1, 2026.",
+        "score": 0.32884318731443996,
+        "id": "c1dc0521-d457-49cf-912e-23fc285b593e",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:27.562851+00:00"
+      },
+      {
+        "memory": "Melanie and her family went camping with the kids a few weeks before September 13, 2023, enjoying exploring the forest and hiking.",
+        "score": 0.3284959539811066,
+        "id": "1e7c1c5e-27b3-443c-93d9-b7be59e3e024",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:30.260115+00:00"
+      },
+      {
+        "memory": "Caroline expressed gratitude for Melanie's kind words about her painting, stating that it means a lot to her that others can feel the sense of peace and serenity she aimed to convey.",
+        "score": 0.3284847206477733,
+        "id": "e58d10be-c239-4169-92bd-15d47f668f66",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:59.712751+00:00"
+      }
+    ],
+    "search_latency_ms": 544.9,
+    "total_results": 100
+  }
+}

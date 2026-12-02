@@ -1,0 +1,22 @@
+{
+  "name": "@memory-hub/mcp",
+  "version": "0.6.0",
+  "description": "Model Context Protocol server exposing Memory Hub as tools",
+  "type": "module",
+  "main": "./src/index.ts",
+  "bin": {
+    "memory-hub-mcp": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "bun-types": "1.3.14",
+    "typescript": "^5.5.0"
+  }
+}

@@ -1,0 +1,720 @@
+{
+  "question_id": "conv0_q6",
+  "conversation_idx": 0,
+  "category": 2,
+  "category_name": "temporal",
+  "question": "When is Melanie planning on going camping?",
+  "ground_truth_answer": "June 2023",
+  "evidence": [
+    "D2:7"
+  ],
+  "user_id": "locomo_0_b58f8ec2",
+  "reference_date": "9:55 am on 22 October, 2023",
+  "retrieval": {
+    "search_query": "When is Melanie planning on going camping?",
+    "search_results": [
+      {
+        "memory": "Melanie went camping with her kids a few weeks prior to September 13, 2023, where they explored the forest, hiked, roasted marshmallows, and shared stories around the campfire.",
+        "score": 0.5088913206477733,
+        "id": "92123409-9a80-499a-85e1-b69913243438",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:47.419486+00:00"
+      },
+      {
+        "memory": "Melanie had an awesome time camping with her family around June 20-26, 2023, where they explored nature, roasted marshmallows around the campfire, and went on a hike with amazing views.",
+        "score": 0.5038829606477733,
+        "id": "83771f99-ec19-4415-8935-8504e6b6dbe7",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:44.905015+00:00"
+      },
+      {
+        "memory": "Melanie took her family camping in the mountains around June 20-26, 2023, and described it as a really nice time together.",
+        "score": 0.49668168731443996,
+        "id": "36628f86-29db-40b2-95d4-a6d01ad1c3fb",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:39.573081+00:00"
+      },
+      {
+        "memory": "Melanie went camping with her kids a few weeks before September 13, 2023, where they explored the forest and hiked, enjoying nature together.",
+        "score": 0.4916496539811066,
+        "id": "ec9c610b-51df-4b6c-8233-58b2509c43ad",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:40.228686+00:00"
+      },
+      {
+        "memory": "Melanie and her family went camping with the kids a few weeks before September 13, 2023, enjoying exploring the forest and hiking.",
+        "score": 0.48656425398110664,
+        "id": "1e7c1c5e-27b3-443c-93d9-b7be59e3e024",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:30.260115+00:00"
+      },
+      {
+        "memory": "Melanie's kids are excited about summer break and they are planning to go camping in July 2023.",
+        "score": 0.4851502539811066,
+        "id": "87371d3b-6147-452e-b007-c22bc9a0d5fa",
+        "created_at": "2023-05-25T13:14:00",
+        "updated_at": "2026-12-01T09:41:04.946971+00:00"
+      },
+      {
+        "memory": "Melanie went on another camping trip in the forest with her family around late November 2026, where they roasted marshmallows around a campfire.",
+        "score": 0.47912198731443995,
+        "id": "2ffdb0d5-7f98-469c-86bd-0ead7fb2f7d4",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:37.290601+00:00"
+      },
+      {
+        "memory": "Melanie enjoys camping trips with her family as a chance to be present and bond over stories, campfires, and nature.",
+        "score": 0.4536073539811066,
+        "id": "7f96e0bc-aaec-4c30-9b4c-37a2e7725f0c",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:24.775245+00:00"
+      },
+      {
+        "memory": "Caroline asked Melanie about her best camping memory, expressing enthusiasm about their camping experiences.",
+        "score": 0.43406374731444,
+        "id": "28c8df8e-4162-4fa8-b089-a4d629adc2ec",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:14.970313+00:00"
+      },
+      {
+        "memory": "Melanie's family always looks forward to their camping trips, where they roast marshmallows, tell stories around the campfire, and enjoy each other's company, making it the highlight of their summer.",
+        "score": 0.43323158731443995,
+        "id": "398f61d3-a2e7-4764-84af-6333062d1569",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:12.477565+00:00"
+      },
+      {
+        "memory": "Melanie loves camping trips with her family because they bring her peace and serenity, and she appreciates the time spent together in nature.",
+        "score": 0.43154658731443996,
+        "id": "8d5fbcc6-cc7a-4192-b471-d927a10a405c",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:21.855697+00:00"
+      },
+      {
+        "memory": "Melanie has a family camping trip tradition where they roast marshmallows, tell stories around the campfire, and enjoy each other's company, which she describes as the highlight of their summer.",
+        "score": 0.4314002139811066,
+        "id": "6f6421d2-c042-4a0e-9e02-dfd90a16d7a9",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:33.927987+00:00"
+      },
+      {
+        "memory": "Melanie will start thinking about plans for a special outing with Caroline during the summer of 2023.",
+        "score": 0.4300350339811066,
+        "id": "da6ed4a1-b8f9-476c-a7f0-7339dc440250",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:18.002744+00:00"
+      },
+      {
+        "memory": "Melanie had a quiet weekend after going camping with her family two weekends ago, enjoying time unplugged and with the kids.",
+        "score": 0.4245656539811066,
+        "id": "d2dcd573-584e-47d5-9c74-189181eee5de",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:47:58.121885+00:00"
+      },
+      {
+        "memory": "Melanie loves camping trips with her family because nature brings her peace and serenity.",
+        "score": 0.42252460731443997,
+        "id": "6c1f4bfd-8dd7-47cc-8861-57e3c82d45ab",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:19.829382+00:00"
+      },
+      {
+        "memory": "Melanie had a quiet weekend after going camping with her family two weekends ago, enjoying time unplugged and spending time with her kids.",
+        "score": 0.4216209873144399,
+        "id": "c1c4da14-a00d-4e72-9181-19b72c1ab423",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:47:53.501627+00:00"
+      },
+      {
+        "memory": "Melanie's best camping memory is from last year when her family saw the Perseid meteor shower, which she found amazing and awe-inspiring as they made wishes while watching the sky light up with streaks of light.",
+        "score": 0.41932820731444,
+        "id": "d8be89ac-880d-4ad2-91b9-efe4234f2c89",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:33.931359+00:00"
+      },
+      {
+        "memory": "Melanie and her kids went hiking in the mountains on October 19, 2026, and the kids loved it, describing it as a nice way to relax after a road trip.",
+        "score": 0.4189499206477733,
+        "id": "1b3d8909-1f58-479e-bf25-4d2db87f8b06",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:15.095494+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her family camping at the beach, highlighting that camping brings them closer together.",
+        "score": 0.4161755206477733,
+        "id": "4b0c4fb7-996e-43d0-a308-afa428bf4088",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:39.386871+00:00"
+      },
+      {
+        "memory": "Melanie shared that her family's love and support have helped her through tough times and that they recently went on a camping trip in the forest, which she considers one of her favorite memories.",
+        "score": 0.41506762731443997,
+        "id": "5ad6c600-7fbf-4485-8049-275810997ea4",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:46.279739+00:00"
+      },
+      {
+        "memory": "Melanie and her kids roasted marshmallows and shared stories around the campfire during their camping trip, which she describes as creating the best memories.",
+        "score": 0.4119085406477733,
+        "id": "153ef218-0c9f-4b69-9687-1ff4d2355817",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:40.232237+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo from their family camping trip showing a campfire night, highlighting the special moments spent together.",
+        "score": 0.4070244539811066,
+        "id": "44a4d56e-1f92-4307-81d2-89d6a9c3b337",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:33.940043+00:00"
+      },
+      {
+        "memory": "Melanie had a blast during a recent family outing and expressed a desire to plan another family outing this summer.",
+        "score": 0.40648134064777325,
+        "id": "f8932503-7e15-42bb-b8e6-cfc026170dcc",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:09.705233+00:00"
+      },
+      {
+        "memory": "Melanie's two younger kids love nature and enjoyed the camping trip, making it a special experience for the family.",
+        "score": 0.4043005873144399,
+        "id": "5205e83e-d505-4f7a-8f86-80cad9fd7771",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:44.907980+00:00"
+      },
+      {
+        "memory": "Caroline asked Melanie about her recent camping trip with family, expressing gladness that Melanie made new family memories and inquiring if there was anything fun during the trip.",
+        "score": 0.40304108064777333,
+        "id": "8d34fd99-10c2-4922-8ed2-f70fe35df7c0",
+        "created_at": "2023-06-27T10:37:00",
+        "updated_at": "2026-12-01T09:42:41.655147+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a sunset over a body of water, highlighting the beauty of nature during her camping trips.",
+        "score": 0.4027916139811066,
+        "id": "0bbdf2f7-8bb7-4ac6-b735-d60bacced230",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:19.832542+00:00"
+      },
+      {
+        "memory": "Melanie agreed with Caroline to plan something special for the summer of 2023.",
+        "score": 0.39568034731443996,
+        "id": "599664eb-ef31-48e5-bed2-dd3e03ebc8c6",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:14.097652+00:00"
+      },
+      {
+        "memory": "Melanie and her family enjoy hiking in the mountains and exploring forests as a way to connect with nature and each other.",
+        "score": 0.39145421398110664,
+        "id": "b4bfe071-9211-4b4d-a25f-496a27586377",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:41.889951+00:00"
+      },
+      {
+        "memory": "Caroline suggested planning a family outing or a special catch-up trip just for her and Melanie during the summer of 2023, emphasizing the opportunity to explore nature together.",
+        "score": 0.38947678731443997,
+        "id": "57259101-8ad0-41da-abd9-f571c64b353c",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:12.214347+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a park on August 27, 2023, where they had fun exploring and playing, enjoying their time outdoors.",
+        "score": 0.38728034064777334,
+        "id": "d5cc778d-326a-4139-87cf-4b7e56a23dd5",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:06.541027+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a fire pit with a lot of fire and sparks from their family camping trip.",
+        "score": 0.38669058731443995,
+        "id": "14de0e98-090d-459a-9e82-66967167ae5d",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:12.479693+00:00"
+      },
+      {
+        "memory": "Melanie finds waking up to the sound of birds and the smell of fresh air during camping trips refreshing for her soul.",
+        "score": 0.38543974731444,
+        "id": "a61b1584-79f6-484b-ad06-07e0ba337a1a",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:24.778102+00:00"
+      },
+      {
+        "memory": "Caroline expressed enthusiasm for Melanie's camping experiences and encouraged her to create more memories.",
+        "score": 0.3852787006477733,
+        "id": "b435594e-ae89-4c74-9b19-5bddb18dff22",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:33.945518+00:00"
+      },
+      {
+        "memory": "Caroline and Melanie discussed planning a special outing for just the two of them during the summer to catch up and explore nature.",
+        "score": 0.38397112064777333,
+        "id": "bede6628-bad6-47ee-a5d6-40640c02528b",
+        "created_at": "2023-08-23T15:31:00",
+        "updated_at": "2026-12-01T09:51:26.682446+00:00"
+      },
+      {
+        "memory": "Melanie enjoys hiking in the mountains and exploring forests with her family as a way to connect with nature and each other.",
+        "score": 0.38069305398110664,
+        "id": "9763e9f8-5e4a-446d-a9d4-db9ed0c9a205",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:46.281581+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a star-filled night sky, capturing the moment of the Perseid meteor shower during their camping trip.",
+        "score": 0.37747796064777334,
+        "id": "16643426-f4b1-406c-84ac-a5214667fc20",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:18.157870+00:00"
+      },
+      {
+        "memory": "Melanie remembers her camping trip last year during the Perseid meteor shower, where she and her family lay under the stars, made wishes, and felt connected to the universe.",
+        "score": 0.37717743398110665,
+        "id": "5c4941b1-6fa4-4858-a99b-d061a2df1a2d",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:18.155848+00:00"
+      },
+      {
+        "memory": "Caroline expressed excitement about planning a special outing with Melanie for summer 2023, emphasizing the opportunity to create awesome memories together.",
+        "score": 0.37461732064777326,
+        "id": "d6217d6e-e0f0-463f-8637-8310510d2ed2",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:16.086027+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her family hiking in the mountains, indicating a fun outing with her family.",
+        "score": 0.3709863006477733,
+        "id": "4596817c-3491-4fc5-85cb-5c87e9f14a9c",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:12.801658+00:00"
+      },
+      {
+        "memory": "Melanie is feeling inspired by autumn and is planning a few art projects as of December 1, 2026.",
+        "score": 0.3704611206477733,
+        "id": "b06fc21b-18a0-43a8-8f71-59d59e177dc0",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:54.880662+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to the museum on July 5, 2023, and enjoyed spending time with them while seeing their excitement, particularly at the dinosaur exhibit.",
+        "score": 0.3627033873144399,
+        "id": "895cc1c8-3084-4dd2-b513-3fe20a6aeb32",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:06.083235+00:00"
+      },
+      {
+        "memory": "Melanie expressed that spending time in nature with her family is a great experience, emphasizing the importance of quality time together.",
+        "score": 0.3626504539811066,
+        "id": "10c19ec5-e612-44cd-8acb-21b775fd673a",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:28.705054+00:00"
+      },
+      {
+        "memory": "Melanie finds nature refreshing for the soul and appreciates the opportunity to explore it with her family.",
+        "score": 0.36174425398110666,
+        "id": "861764cd-65b4-45d3-8db8-f621029d0ac1",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:55:30.262158+00:00"
+      },
+      {
+        "memory": "Melanie went on a road trip the weekend before December 1, 2026, during which her son was involved in a car accident but fortunately was okay. The experience was scary for the family.",
+        "score": 0.3598298206477733,
+        "id": "49486bd1-7552-4ead-af17-f0e7ba53f618",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:57:39.288433+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of her family hiking in the mountains, showing a woman and a child walking on a trail.",
+        "score": 0.3596946539811066,
+        "id": "94871148-f24f-4169-91c9-650c0b7c66df",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:10.487520+00:00"
+      },
+      {
+        "memory": "Melanie is going swimming with the kids on December 1, 2026, and emphasizes the importance of taking care of oneself.",
+        "score": 0.3593899206477733,
+        "id": "f83f5d44-0054-4f76-8d57-fa77605c2922",
+        "created_at": "2023-05-08T13:56:00",
+        "updated_at": "2026-12-01T09:40:49.279793+00:00"
+      },
+      {
+        "memory": "Melanie and her kids recently went to the beach, where the kids had a blast playing on the sandy shore.",
+        "score": 0.35723138731443993,
+        "id": "1afa456b-97cd-4729-a44e-46912d90e622",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:02.863392+00:00"
+      },
+      {
+        "memory": "Melanie spent a day with her family volunteering at a homeless shelter around November 30, 2026, finding it hard to see how neglected some people are but feeling great about making a difference.",
+        "score": 0.35175712064777326,
+        "id": "19344f27-b579-4ed5-9936-4a209c262fa8",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:49.876012+00:00"
+      },
+      {
+        "memory": "Melanie appreciates spending quality, tranquil time with her family in nature, describing it as peaceful and calming.",
+        "score": 0.34963162731444,
+        "id": "4f6c0f86-5a83-4cc5-bdd8-de6cb58146d0",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:26.979122+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her family having a picnic in the park, where a man and woman are sitting on a blanket eating food.",
+        "score": 0.3478650206477733,
+        "id": "deb0e466-3a8a-4b6c-bb02-7ee55d1da06c",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:15.923666+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to the museum on July 5, 2023, where they were particularly excited about the dinosaur exhibit.",
+        "score": 0.34554155398110664,
+        "id": "97b995f3-2c41-49d2-8211-b02e05aa3ba0",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:16.004294+00:00"
+      },
+      {
+        "memory": "Caroline believes that life is all about creating memories and is excited about the upcoming trip with Melanie.",
+        "score": 0.34372174731444,
+        "id": "b0f3a129-7bde-4a61-af1d-9233d00de2e3",
+        "created_at": "2023-08-17T13:50:00",
+        "updated_at": "2026-12-01T09:51:19.967464+00:00"
+      },
+      {
+        "memory": "Melanie experienced a moment of awe during the Perseid meteor shower camping trip last year, feeling tiny and reminded of the beauty of life and its little moments.",
+        "score": 0.34267672064777327,
+        "id": "077e36f6-a45e-4b05-b39b-4818d3347c1c",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:26.368449+00:00"
+      },
+      {
+        "memory": "Melanie plans to create a few paintings inspired by autumn.",
+        "score": 0.34215145398110663,
+        "id": "8e519755-b8e3-4ae2-8310-a6a58cbc87e0",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:06.539053+00:00"
+      },
+      {
+        "memory": "Melanie signed up for a pottery class on July 2, 2023, describing it as therapeutic and a way to express herself creatively.",
+        "score": 0.3393024939811066,
+        "id": "e383ac5f-4b9a-4070-b911-d9b977cf5077",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:29.512015+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, finding it fun and therapeutic.",
+        "score": 0.33865634064777334,
+        "id": "aef4c9f3-a0a7-49da-a3c3-f9769964b17b",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:16.468498+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, finding it fun and therapeutic.",
+        "score": 0.33864922731443997,
+        "id": "2f67854e-f988-423b-bc3c-7c975be08e56",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:31.993176+00:00"
+      },
+      {
+        "memory": "Caroline inquired about Melanie's family's summer traditions, expressing interest in creating special memories together.",
+        "score": 0.33820598731444,
+        "id": "983f9ab6-4302-4564-a4fe-e20c8bd13a1f",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:09.383760+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they made their own pots, finding it fun and therapeutic.",
+        "score": 0.3365875206477733,
+        "id": "ffe9c1be-1f12-47a0-a7b8-f45e39386049",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:25.251887+00:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, describing the experience as fun and therapeutic.",
+        "score": 0.33594450731444,
+        "id": "0d7b95e0-aa77-4f03-ba7f-1f3dc914e6d6",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:00.229149+00:00"
+      },
+      {
+        "memory": "Melanie celebrated her daughter's birthday on the night of August 13, 2023, with a concert that brought joy and warmth, and she felt thankful for the special moments shared with her kids.",
+        "score": 0.3315769006477733,
+        "id": "92327d57-03f4-455a-ad95-086d0cb7bf42",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:49:47.930008+00:00"
+      },
+      {
+        "memory": "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music, joy, and warm summer breeze while feeling thankful for special moments with her kids.",
+        "score": 0.3288064339811066,
+        "id": "776696a0-3ab2-4776-af93-289d504960d0",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:49:56.855432+00:00"
+      },
+      {
+        "memory": "Melanie's kids were excited about the dinosaur exhibit at the museum on July 5, 2023, as they love learning about animals and found the bones fascinating. This experience reminded Melanie of her love for being a mom.",
+        "score": 0.32455662731443996,
+        "id": "605391ea-e53c-4abd-b5c2-e49e7a2547f0",
+        "created_at": "2023-07-06T20:18:00",
+        "updated_at": "2026-12-01T09:44:10.331853+00:00"
+      },
+      {
+        "memory": "Melanie is focusing on creativity and family to find peace in her life as of December 1, 2026.",
+        "score": 0.32398247398110663,
+        "id": "c1dc0521-d457-49cf-912e-23fc285b593e",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:27.562851+00:00"
+      },
+      {
+        "memory": "Melanie and her kids have been painting together lately, focusing on nature-inspired themes.",
+        "score": 0.3222593006477733,
+        "id": "4cc0d4d5-6579-4743-9c1e-2507f86f91c6",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:16.472147+00:00"
+      },
+      {
+        "memory": "Melanie and her kids have been painting together lately, focusing on nature-inspired themes.",
+        "score": 0.32223935398110665,
+        "id": "14e014bf-10df-45bb-9bda-30a9b5982377",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:25.255447+00:00"
+      },
+      {
+        "memory": "Melanie and her kids have been painting together lately, focusing on nature-inspired themes, and they created a painting of a sunset with a palm tree over the last weekend.",
+        "score": 0.32183042731443995,
+        "id": "0170d0f9-3884-4ac2-ba36-d6d8e7fe6aa8",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:12.136653+00:00"
+      },
+      {
+        "memory": "Melanie is excited about her pottery journey and is looking forward to seeing where it takes her.",
+        "score": 0.32114467398110663,
+        "id": "90d09861-71c4-4b3b-836f-779d136ad4c8",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:48.584120+00:00"
+      },
+      {
+        "memory": "Melanie felt scared during the road trip on the weekend of October 20, 2023, when her son was involved in a car accident, but she is grateful that he is okay. This experience reminded her of the preciousness of life and the importance of cherishing family.",
+        "score": 0.3202757406477733,
+        "id": "9d3b160d-aba3-4d42-97de-9515102ca573",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:57:43.812821+00:00"
+      },
+      {
+        "memory": "Melanie has been reading a book recommended by Caroline and painting to keep busy as of December 1, 2026.",
+        "score": 0.31929125398110664,
+        "id": "cd5ae335-0601-4816-8ece-4a11ae603f21",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:21.351825+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a family frisbee game, indicating her enjoyment of family activities.",
+        "score": 0.31717745398110664,
+        "id": "39c6a6d1-51ab-4ed1-8c3b-dc6f9163e146",
+        "created_at": "2023-07-03T13:36:00",
+        "updated_at": "2026-12-01T09:43:29.514469+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a beach with footprints in the sand and a blue sky, symbolizing cherished moments spent with her family.",
+        "score": 0.3147819206477733,
+        "id": "76a09540-b5bb-4a0e-b888-3989b67ff3dc",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:33.944161+00:00"
+      },
+      {
+        "memory": "Caroline expressed that nature refreshes us and is glad Melanie got some rest and relaxation after their drive on October 20, 2023.",
+        "score": 0.31349310731443997,
+        "id": "8a4929df-99f1-495b-b375-b1bb4b32b187",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:58:16.876545+00:00"
+      },
+      {
+        "memory": "Melanie enjoyed a fun time at the park, feeling uplifted by the experience.",
+        "score": 0.3132539206477733,
+        "id": "827be8b0-bd98-4210-85a7-741ded1a0b03",
+        "created_at": "2023-09-13T00:09:00",
+        "updated_at": "2026-12-01T09:56:26.856150+00:00"
+      },
+      {
+        "memory": "Melanie saw her kids' happy faces at the beach, which was the best part of their visit. They usually go to the beach once or twice a year, making those times special for spending time together and relaxing.",
+        "score": 0.3127944806477733,
+        "id": "3ecfbaba-d7b4-4b9c-9d81-31a7c6348a27",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:07.097829+00:00"
+      },
+      {
+        "memory": "Melanie and her kids bonded over painting, discussing nature while appreciating the small things in life, including lovely flowers they found.",
+        "score": 0.31218186731444,
+        "id": "ef8f3bb1-fa58-4cb9-b982-8ac49e8ac005",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:32.000242+00:00"
+      },
+      {
+        "memory": "Melanie and her kids enjoy painting together, focusing on nature-inspired themes, and they recently created a painting of a sunset with a palm tree. They bonded over the activity while chatting about nature and appreciating the small things in life.",
+        "score": 0.3116158206477733,
+        "id": "a78a52c1-c07c-4870-ab0a-4b896e5b5801",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:19.884766+00:00"
+      },
+      {
+        "memory": "Melanie shared an image of a man holding a frisbee in front of a frisbee golf basket, indicating her enjoyment of family activities.",
+        "score": 0.31046914731444,
+        "id": "d920486b-41b2-4030-9af0-6106678bf336",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:47:27.564510+00:00"
+      },
+      {
+        "memory": "Caroline is excited to see more paintings from Melanie and inquired about any upcoming projects around December 1, 2026.",
+        "score": 0.3088205006477733,
+        "id": "2a063780-80ae-4bb4-a499-a97eff7b2c2e",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:53:52.661955+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her family standing on the beach at sunset, capturing a joyful moment of children playing and laughing.",
+        "score": 0.3081759006477733,
+        "id": "1213ba61-5491-424a-ba7a-9eb93af9b03a",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:42.027627+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo from the concert on August 13, 2023, showing a group of people enjoying the event and emphasizing the importance of cultivating a loving and accepting environment for children.",
+        "score": 0.3081185406477733,
+        "id": "c40781ff-edfa-49b2-822b-03cbe8adf3da",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:50:03.793941+00:00"
+      },
+      {
+        "memory": "Melanie expressed interest in Caroline's mentorship program for LGBTQ youth, asking how it's going and if she has any cool experiences to share.",
+        "score": 0.30565472064777327,
+        "id": "c39b6ddb-8c65-44c1-89b2-572fd7115cc1",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:47:58.124003+00:00"
+      },
+      {
+        "memory": "Melanie described marrying her partner and promising to be together forever as the best part of her wedding day, which took place on December 1, 2026.",
+        "score": 0.30538800731444,
+        "id": "01627b3e-d89a-43b7-a90a-09b3ae6a6732",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:49.027014+00:00"
+      },
+      {
+        "memory": "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert featuring Matt Patterson, whose talent and voice she found amazing.",
+        "score": 0.30470434731443996,
+        "id": "7accae76-2114-4a82-8069-71b9f8d06d94",
+        "created_at": "2023-08-14T14:24:00",
+        "updated_at": "2026-12-01T09:49:53.270367+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of a beach with footprints in the sand and a blue sky.",
+        "score": 0.30427834731444,
+        "id": "718a7ca3-f772-4d37-b0ea-a32f648c751e",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:26.370624+00:00"
+      },
+      {
+        "memory": "Melanie cherishes time spent with her family, stating that it is when she truly feels alive and happy.",
+        "score": 0.3040968939811066,
+        "id": "dc9a39c2-7fbd-460e-930a-ec2db0ead007",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:22.872873+00:00"
+      },
+      {
+        "memory": "Melanie made a pottery plate in her class on August 24, 2023, and finds pottery relaxing and creative, encouraging Caroline to try it.",
+        "score": 0.3038218406477733,
+        "id": "9c3d6b57-f7f3-413e-adf8-aeb7cbc5a3af",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:30.181831+00:00"
+      },
+      {
+        "memory": "Caroline went hiking the week of August 20, 2023, and encountered some people that bothered her, prompting her to apologize to them afterward.",
+        "score": 0.30237198,
+        "id": "ae13b8ed-925e-48df-b540-95285c10d1ac",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:47.283855+00:00"
+      },
+      {
+        "memory": "Caroline went hiking the week of August 20, 2023, and had a negative encounter with some people, which bothered her. She attempted to apologize to them afterward.",
+        "score": 0.3022321333333333,
+        "id": "de1eedc7-f1d9-4f4f-8567-187f2c1bdeaf",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:30.176060+00:00"
+      },
+      {
+        "memory": "Melanie's kids loved the pottery workshop they attended on July 14, 2023, and were excited to get their hands dirty making something with clay.",
+        "score": 0.3018677406477733,
+        "id": "d6a2374f-0646-4e59-a50f-9fee8d768229",
+        "created_at": "2023-07-15T13:51:00",
+        "updated_at": "2026-12-01T09:46:06.923646+00:00"
+      },
+      {
+        "memory": "Melanie inquired about any upcoming LGBTQ advocacy events or activities that Caroline might be involved in.",
+        "score": 0.3018235206477733,
+        "id": "621daf55-9941-455d-83eb-acede2e1d89d",
+        "created_at": "2023-07-17T14:31:00",
+        "updated_at": "2026-12-01T09:48:20.903322+00:00"
+      },
+      {
+        "memory": "Melanie appreciates special moments with her family, feeling lucky to share their love and experiences together.",
+        "score": 0.3015965606477733,
+        "id": "8f8ac4f1-ee2c-4671-bfea-eeadbf12afac",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:42.025748+00:00"
+      },
+      {
+        "memory": "Melanie's family enjoyed their visit to the Grand Canyon, as shown in a photo of her two children standing on a rocky cliff overlooking the canyon.",
+        "score": 0.30095758731443994,
+        "id": "6ff2f3ac-34bf-438a-9f24-0c2415a970c9",
+        "created_at": "2023-10-20T18:55:00",
+        "updated_at": "2026-12-01T09:57:49.384205+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her three children playing on the beach with a kite.",
+        "score": 0.30082102064777333,
+        "id": "9e262d20-664c-4279-b616-e1dc763fdce9",
+        "created_at": "2023-07-20T20:56:00",
+        "updated_at": "2026-12-01T09:49:02.864827+00:00"
+      },
+      {
+        "memory": "Melanie has been reading a book recommended by Caroline and painting to keep busy during her break from pottery.",
+        "score": 0.3005705206477733,
+        "id": "1416ada5-712d-436c-8e59-ffa3010701bc",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:06.794146+00:00"
+      },
+      {
+        "memory": "Melanie shared a photo of her husband and daughter standing in front of a waterfall.",
+        "score": 0.29953234731443995,
+        "id": "0b97696b-b52a-49ab-8aa3-36bcf31ea253",
+        "created_at": "2023-06-09T19:55:00",
+        "updated_at": "2026-12-01T09:42:06.648226+00:00"
+      },
+      {
+        "memory": "Caroline went hiking the week of August 20, 2023, and encountered a difficult situation with some people, which bothered her. She attempted to apologize to them afterward.",
+        "score": 0.29872322,
+        "id": "67925c69-02ac-4376-857f-c7d5d68f70c9",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:22.231481+00:00"
+      },
+      {
+        "memory": "Melanie has not attended a poetry reading before and inquired about Caroline's recent experience at one, asking what made it special.",
+        "score": 0.2986539206477733,
+        "id": "ed99cb4c-b431-49ff-b1c3-039d47f3d772",
+        "created_at": "2023-10-13T10:31:00",
+        "updated_at": "2026-12-01T09:57:14.568035+00:00"
+      },
+      {
+        "memory": "Caroline went hiking the week of August 20, 2023, and had a negative encounter with some people, which bothered her enough to try to apologize to them.",
+        "score": 0.29799928000000003,
+        "id": "10bb9d1f-c387-412f-a629-944b3b5093d4",
+        "created_at": "2023-08-25T13:33:00",
+        "updated_at": "2026-12-01T09:52:36.218250+00:00"
+      },
+      {
+        "memory": "Melanie attended a lively event called 'Summer Sounds' on August 28, 2023, where an awesome pop song was played that got everyone dancing and singing, creating a fun atmosphere.",
+        "score": 0.2971121606477733,
+        "id": "3b060b14-53cb-46c3-b5ef-20997f09d786",
+        "created_at": "2023-08-28T15:19:00",
+        "updated_at": "2026-12-01T09:54:43.790550+00:00"
+      }
+    ],
+    "search_latency_ms": 530.8,
+    "total_results": 100
+  }
+}

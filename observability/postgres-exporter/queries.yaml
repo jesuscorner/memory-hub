@@ -1,0 +1,53 @@
+# Additional queries for postgres_exporter.
+# Memory Hub specific metrics computed from its own tables.
+memhub_memories_total:
+  query: "SELECT count(*)::int AS count FROM memories WHERE status = 'active'"
+  master: true
+  metrics:
+    - count:
+        usage: "GAUGE"
+        description: "Active memories"
+
+memhub_documents_total:
+  query: "SELECT count(*)::int AS count FROM documents WHERE deleted_at IS NULL"
+  master: true
+  metrics:
+    - count:
+        usage: "GAUGE"
+        description: "Active documents"
+
+memhub_jobs_by_status:
+  query: "SELECT status::text AS status, count(*)::int AS count FROM ingestion_jobs GROUP BY status"
+  master: true
+  metrics:
+    - status:
+        usage: "LABEL"
+        description: "Job status"
+    - count:
+        usage: "GAUGE"
+        description: "Jobs by status"
+
+memhub_embeddings_by_model:
+  query: "SELECT model::text AS model, count(*)::int AS count FROM memory_embeddings GROUP BY model"
+  master: true
+  metrics:
+    - model:
+        usage: "LABEL"
+        description: "Embedding model"
+    - count:
+        usage: "GAUGE"
+        description: "Embeddings per model"
+
+memhub_table_bloat:
+  query: |
+    SELECT
+      relname::text AS table,
+      pg_total_relation_size(oid)::bigint AS bytes
+    FROM pg_class WHERE relkind='r' AND relnamespace = 'public'::regnamespace
+  master: true
+  metrics:
+    - table:
+        usage: "LABEL"
+    - bytes:
+        usage: "GAUGE"
+        description: "Total relation size in bytes"

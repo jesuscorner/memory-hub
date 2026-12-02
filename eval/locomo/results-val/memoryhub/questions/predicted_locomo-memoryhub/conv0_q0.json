@@ -1,0 +1,620 @@
+{
+  "question_id": "conv0_q0",
+  "conversation_idx": 0,
+  "category": 2,
+  "category_name": "temporal",
+  "question": "When did Caroline go to the LGBTQ support group?",
+  "ground_truth_answer": "7 May 2023",
+  "evidence": [
+    "D1:3"
+  ],
+  "user_id": "locomo_0_911e3894",
+  "reference_date": "9:55 am on 22 October, 2023",
+  "retrieval": {
+    "search_query": "When did Caroline go to the LGBTQ support group?",
+    "search_results": [
+      {
+        "memory": "Caroline attended an LGBTQ support group on 7 May 2023, which she found powerful and inspiring.",
+        "score": 0.031142516594847115,
+        "id": "41cf799c-40ef-4802-862a-b407bd8da042",
+        "created_at": "2023-05-08T13:56:00"
+      },
+      {
+        "memory": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on 13 July 2023.",
+        "score": 0.02755416105676555,
+        "id": "d24edde3-7b41-436d-bc06-ebe4de1ceba7",
+        "created_at": "2023-07-20T20:56:00"
+      },
+      {
+        "memory": "Caroline volunteers at an LGBTQ+ youth center and finds it gratifying to support young people.",
+        "score": 0.027256880503395243,
+        "id": "319dcd9b-75f4-42ca-af9f-b97dbc3b29e7",
+        "created_at": "2023-08-28T15:19:00"
+      },
+      {
+        "memory": "Caroline values supportive people and promoting LGBTQ rights as part of living authentically.",
+        "score": 0.026705401486930867,
+        "id": "784636c4-d5ea-4e8c-aed6-df38c5dc4ca9",
+        "created_at": "2023-08-23T15:31:00"
+      },
+      {
+        "memory": "Caroline feels accepted and has gained courage to embrace herself after attending the support group.",
+        "score": 0.026423532279773825,
+        "id": "90ff6a3f-279e-4a93-9756-961035e4ffe2",
+        "created_at": "2023-05-08T13:56:00"
+      },
+      {
+        "memory": "Caroline had a negative experience on a hike with a group of religious conservatives, prompting her to reflect on the work needed for LGBTQ rights.",
+        "score": 0.026318659125451407,
+        "id": "dcc991be-eb1b-4e6a-9e77-edf5b02a431f",
+        "created_at": "2023-08-17T13:50:00"
+      },
+      {
+        "memory": "Caroline chose an adoption agency that supports LGBTQ+ individuals, valuing their inclusivity and support.",
+        "score": 0.02538477371016434,
+        "id": "93e85b8c-9ca3-4283-9025-f3327c28ac84",
+        "created_at": "2023-05-25T13:14:00"
+      },
+      {
+        "memory": "The group 'Connected LGBTQ Activists' has regular meetings, plans events and campaigns to support each other.",
+        "score": 0.024042174490889398,
+        "id": "bd77a258-0e86-45ab-81de-56bd6ed00698",
+        "created_at": "2023-07-20T20:56:00"
+      },
+      {
+        "memory": "Caroline attended a pride parade on 11 August 2023, which inspired her to advocate for LGBTQ rights.",
+        "score": 0.02381329201709727,
+        "id": "07e8c445-6c04-4a50-8c8e-43d97ec616e3",
+        "created_at": "2023-08-14T14:24:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ conference on 10 July 2023, which was a welcoming environment that emphasized the importance of fighting for trans rights and spreading awareness.",
+        "score": 0.02347943543393908,
+        "id": "70bc2e13-acac-4a68-8c7e-e72967b37a60",
+        "created_at": "2023-07-12T16:33:00"
+      },
+      {
+        "memory": "Caroline talked about her transgender journey at a school event and encouraged students to get involved in the LGBTQ community on 9 June, 2023.",
+        "score": 0.02299165497102761,
+        "id": "fbd0bbb4-8348-4452-8cbf-96502839aa4f",
+        "created_at": "2023-06-09T19:55:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ pride parade on 3 July 2023, which made her feel a sense of belonging and showed her the growth of the community.",
+        "score": 0.02292234787198757,
+        "id": "0435c1a6-d44b-4088-ad9c-faf0bf04fc8b",
+        "created_at": "2023-07-03T13:36:00"
+      },
+      {
+        "memory": "Caroline is inspired by her work making a difference for the LGBTQ+ community.",
+        "score": 0.022602707797057774,
+        "id": "8a5d167b-74ac-41b5-a29b-f71b2692a204",
+        "created_at": "2023-09-13T00:09:00"
+      },
+      {
+        "memory": "Caroline attended an adoption advice/assistance group for help with the adoption process.",
+        "score": 0.02228565139017704,
+        "id": "f65903e1-8bd4-4b58-81b1-8d477b9d9ea4",
+        "created_at": "2023-08-23T15:31:00"
+      },
+      {
+        "memory": "Caroline attended an LGBTQ+ counseling workshop that discussed therapeutic methods for working with trans people.",
+        "score": 0.022199871909114863,
+        "id": "3e1a2f5f-6901-44fe-b057-f95f7a880758",
+        "created_at": "2023-06-27T10:37:00"
+      },
+      {
+        "memory": "Caroline's support network has been instrumental in her transition, providing love, guidance, and acceptance.",
+        "score": 0.02210748351135025,
+        "id": "524b1e8f-07a6-44de-a6f1-0551ab8a47b9",
+        "created_at": "2023-07-06T20:18:00"
+      },
+      {
+        "memory": "Caroline is putting together an LGBTQ art show next month to feature LGBTQ artists and their talents, aiming to spread understanding and acceptance.",
+        "score": 0.022044212527741126,
+        "id": "bc5bd6d9-32e9-42e7-930e-39424b41a00f",
+        "created_at": "2023-08-25T13:33:00"
+      },
+      {
+        "memory": "Caroline is having an LGBTQ art show next month featuring her paintings.",
+        "score": 0.02199973890471926,
+        "id": "bfb00264-ac57-41a6-989d-14eed156febe",
+        "created_at": "2023-07-17T14:31:00"
+      },
+      {
+        "memory": "Caroline found self-acceptance through support from friends, family, and role models, which she values and wants to pass on to others.",
+        "score": 0.02152786199241618,
+        "id": "54dbb220-6980-431b-a862-99a16f997c5f",
+        "created_at": "2023-10-22T09:55:00"
+      },
+      {
+        "memory": "Caroline's painting for the art show was inspired by her visit to an LGBTQ center, aiming to capture unity and strength.",
+        "score": 0.021516153846971746,
+        "id": "83ef2d78-6a34-4f32-a4cb-d81e803bd55b",
+        "created_at": "2023-07-17T14:31:00"
+      },
+      {
+        "memory": "Caroline learned self-acceptance and the importance of finding support from 'Becoming Nicole', and it gave her hope for her own path.",
+        "score": 0.021275983684437217,
+        "id": "f2b4d4f5-6c37-44f4-b321-b4ef145f7186",
+        "created_at": "2023-07-12T16:33:00"
+      },
+      {
+        "memory": "Caroline is considering a career in counseling and mental health to help trans people accept themselves and support their mental health.",
+        "score": 0.020520640251882882,
+        "id": "d40ceacb-31ef-48b6-824a-c7b7a2bd3c85",
+        "created_at": "2023-06-27T10:37:00"
+      },
+      {
+        "memory": "Caroline has known her friends for 4 years since moving from her home country, and they have been a crucial support system for her.",
+        "score": 0.020132050576288977,
+        "id": "3ed366f7-bcc9-4000-9e3b-e93abdc57cc8",
+        "created_at": "2023-06-09T19:55:00"
+      },
+      {
+        "memory": "Caroline is interested in pursuing a career in counseling or mental health to support others with similar issues.",
+        "score": 0.019561410454519573,
+        "id": "e5a2c506-22af-4ac3-9f84-652d468ca0e2",
+        "created_at": "2023-05-08T13:56:00"
+      },
+      {
+        "memory": "Caroline's motivation to pursue counseling stems from her own journey and the support she received, which improved her life.",
+        "score": 0.019538731019743787,
+        "id": "02c7d42c-ebfb-4564-9de9-b235fe126f5c",
+        "created_at": "2023-06-27T10:37:00"
+      },
+      {
+        "memory": "Caroline attended a transgender poetry reading that was empowering and focused on self-expression.",
+        "score": 0.018229574455968046,
+        "id": "c08adcb2-3ab9-4e44-91df-2e05b1cbd2ae",
+        "created_at": "2023-10-13T10:31:00"
+      },
+      {
+        "memory": "Caroline attended an LGBT pride event last month with her mentee, which was a positive experience for both.",
+        "score": 0.017939615714170624,
+        "id": "27188f2c-1250-4ab9-a536-13d77d8b0f3d",
+        "created_at": "2023-07-17T14:31:00"
+      },
+      {
+        "memory": "Caroline is attending a transgender conference this month to meet others in the community and learn about advocacy.",
+        "score": 0.01736848327628985,
+        "id": "b0969bb8-897c-4ea8-bef0-6c80809ec7c5",
+        "created_at": "2023-07-03T13:36:00"
+      },
+      {
+        "memory": "Caroline believes love and acceptance should be everyone's right and wants to help others experience it.",
+        "score": 0.017114839226156885,
+        "id": "b12f315b-1ca9-4fd1-9189-d2f8e7acf31f",
+        "created_at": "2023-10-22T09:55:00"
+      },
+      {
+        "memory": "Caroline passed the adoption agency interviews on 20 October 2023, moving towards her goal of having a family.",
+        "score": 0.01693988948262477,
+        "id": "c28e30fe-4911-47c8-b9b3-0f25d5b29976",
+        "created_at": "2023-10-22T09:55:00"
+      },
+      {
+        "memory": "Caroline is mentoring a transgender teen and working on building their confidence and positive strategies.",
+        "score": 0.016803492187802575,
+        "id": "65daf760-addb-4a4f-9982-ecac16302902",
+        "created_at": "2023-07-17T14:31:00"
+      },
+      {
+        "memory": "Caroline feels much happier being around those who accept and love her.",
+        "score": 0.016463002334170692,
+        "id": "2abd0084-87c5-4a5f-bade-305e8f3b1816",
+        "created_at": "2023-09-13T00:09:00"
+      },
+      {
+        "memory": "Caroline is ready to adopt and has contacted her mentor for advice on the adoption process.",
+        "score": 0.016292210223833377,
+        "id": "6f1eb932-fea8-4cf2-a083-9e3d46ed67cd",
+        "created_at": "2023-10-13T10:31:00"
+      },
+      {
+        "memory": "Caroline felt proud and grateful at the pride parade she attended a few weeks ago, feeling accepted and happy.",
+        "score": 0.016159043526598863,
+        "id": "975b4845-8fa1-431b-b12d-9253041201aa",
+        "created_at": "2023-07-15T13:51:00"
+      },
+      {
+        "memory": "Caroline attended a council meeting for adoption on 7 July 2023, which inspired her to adopt.",
+        "score": 0.016129782061750704,
+        "id": "31af1444-f31b-43bb-bc77-ccc169fa534f",
+        "created_at": "2023-07-15T13:51:00"
+      },
+      {
+        "memory": "Caroline created a stained glass window for a local church to symbolize her journey as a transgender woman and the acceptance of growth and change.",
+        "score": 0.015903697189779856,
+        "id": "8b13f7b1-4bb2-40b1-a1f6-438cd87ec10f",
+        "created_at": "2023-08-25T13:33:00"
+      },
+      {
+        "memory": "Caroline applied to adoption agencies on 23 August, 2023, taking the first step towards becoming a mom.",
+        "score": 0.015862082600460663,
+        "id": "0d7aec83-5eb9-4668-bd57-3408cfdb3da2",
+        "created_at": "2023-08-23T15:31:00"
+      },
+      {
+        "memory": "Caroline's dream is to create a safe and loving home for children who need it through adoption.",
+        "score": 0.015845939782425877,
+        "id": "5d9aeebb-5c60-4360-bb7b-72db3d8e2022",
+        "created_at": "2023-10-22T09:55:00"
+      },
+      {
+        "memory": "Caroline finds painting therapeutic and empowering, helping her explore her identity.",
+        "score": 0.0157823667401667,
+        "id": "95cc83e1-94a0-41a4-9fa7-13c5bface3d2",
+        "created_at": "2023-08-23T15:31:00"
+      },
+      {
+        "memory": "Caroline's drawing represents freedom and being true to herself, embracing her womanhood.",
+        "score": 0.01570853599894152,
+        "id": "f3566dca-56cd-4e7e-9901-41d12ed86068",
+        "created_at": "2023-10-13T10:31:00"
+      },
+      {
+        "memory": "Caroline and Melanie had a fun time at the Pride festival last year, which they both remember fondly.",
+        "score": 0.015700653578208233,
+        "id": "2748da23-9896-4d59-af67-dfaaeaf2f6f8",
+        "created_at": "2023-08-17T13:50:00"
+      },
+      {
+        "memory": "Caroline missed the pride parade held in the city last weekend, which was a powerful reminder of the fight for equality and inclusivity.",
+        "score": 0.01559864393315317,
+        "id": "31a5b31b-c0af-45c9-aadc-36f39dc64457",
+        "created_at": "2023-07-20T20:56:00"
+      },
+      {
+        "memory": "Caroline reflected on her growth since starting her transition three years ago during her talk.",
+        "score": 0.015595768797019368,
+        "id": "eb708b6c-f9b2-464a-827c-cce6735ecb9b",
+        "created_at": "2023-06-09T19:55:00"
+      },
+      {
+        "memory": "The rainbow flag mural is important to Caroline as it reflects the courage and strength of the trans community, symbolizing freedom and pride.",
+        "score": 0.015554566253358961,
+        "id": "15777279-23f1-4e9c-b672-aac1cdd3fd17",
+        "created_at": "2023-08-25T13:33:00"
+      },
+      {
+        "memory": "Caroline's painting represents her path as a trans woman, using red and blue to symbolize the binary gender system.",
+        "score": 0.015530880615249425,
+        "id": "89c03404-2507-4a2d-8e39-6f690a2843cb",
+        "created_at": "2023-09-13T00:09:00"
+      },
+      {
+        "memory": "Caroline is organizing a talent show for the kids at the youth center next month.",
+        "score": 0.015513916308458822,
+        "id": "65d8d797-a443-4f1b-84e0-38ac5be5e035",
+        "created_at": "2023-08-28T15:19:00"
+      },
+      {
+        "memory": "Caroline's art expresses her trans experience and aims to promote understanding of the trans community.",
+        "score": 0.015329777582394065,
+        "id": "20aabda6-c2e8-4dac-bb56-e94eb4c8f554",
+        "created_at": "2023-08-14T14:24:00"
+      },
+      {
+        "memory": "Caroline has been creating art since she was 17.",
+        "score": 0.015325170918119538,
+        "id": "fa030b23-9b34-4262-8921-4636ebb7b5b4",
+        "created_at": "2023-09-13T00:09:00"
+      },
+      {
+        "memory": "Caroline's favorite book is 'Becoming Nicole' by Amy Ellis Nutt, which inspired her with its true story about a trans girl and her family.",
+        "score": 0.0152862852128765,
+        "id": "9c69c186-303a-4396-8d29-369988f26f60",
+        "created_at": "2023-07-12T16:33:00"
+      },
+      {
+        "memory": "Caroline emphasized the importance of conversations about gender identity and inclusion.",
+        "score": 0.015275910410768015,
+        "id": "c554c424-0346-4318-bdad-92b501d520d9",
+        "created_at": "2023-06-09T19:55:00"
+      },
+      {
+        "memory": "Caroline and Melanie plan to have a special outing together this summer to catch up and explore nature.",
+        "score": 0.015182265757253835,
+        "id": "d5f8e017-b1a1-4269-b2d9-41d510ce0052",
+        "created_at": "2023-08-17T13:50:00"
+      },
+      {
+        "memory": "Caroline advises to do research and find an adoption agency or lawyer to help with the adoption process.",
+        "score": 0.015158355879228477,
+        "id": "5c328e2a-932a-457d-b34e-2df4b63ae1f7",
+        "created_at": "2023-10-13T10:31:00"
+      },
+      {
+        "memory": "Caroline suggests gathering documents like references, financial info, and medical checks for the adoption process.",
+        "score": 0.015063886637735838,
+        "id": "ae9a11a5-e598-41d6-b3c2-0b92f26b3afe",
+        "created_at": "2023-10-13T10:31:00"
+      },
+      {
+        "memory": "Caroline plays acoustic guitar and has been playing for about five years.",
+        "score": 0.014956049461853893,
+        "id": "d6080fab-e036-4515-9434-9543e3654ee5",
+        "created_at": "2023-08-28T15:19:00"
+      },
+      {
+        "memory": "Caroline is motivated to use her story to help others and is considering a career in counseling and mental health.",
+        "score": 0.0148588064278974,
+        "id": "228fa6d5-6a0d-48b8-9ed4-02af02b4df58",
+        "created_at": "2023-07-03T13:36:00"
+      },
+      {
+        "memory": "Caroline is looking into counseling or mental health work, passionate about helping people and making a positive impact.",
+        "score": 0.014820870507181158,
+        "id": "d9982259-086b-4312-b92c-6ef8978d05ee",
+        "created_at": "2023-07-06T20:18:00"
+      },
+      {
+        "memory": "The song 'Brave' by Sara Bareilles holds significant meaning for Caroline, representing courage and progress.",
+        "score": 0.014816903847068389,
+        "id": "43bd6bc4-5806-4762-9ca6-547498a70c54",
+        "created_at": "2023-08-28T15:19:00"
+      },
+      {
+        "memory": "Caroline is looking into counseling and mental health jobs to help others who struggle with mental health, inspired by her own experiences.",
+        "score": 0.01476655362628858,
+        "id": "1b5c872c-3802-4a8f-b058-ee162c0f2f79",
+        "created_at": "2023-07-12T16:33:00"
+      },
+      {
+        "memory": "Caroline painted a vibrant sunset after visiting the beach, capturing the calming feeling of the moment.",
+        "score": 0.014716512206042219,
+        "id": "f8febdb5-974a-40da-9861-2cc4bebd681a",
+        "created_at": "2023-08-25T13:33:00"
+      },
+      {
+        "memory": "Caroline's painting 'Embracing Identity' represents the journey of acceptance and self-love.",
+        "score": 0.014697343180159403,
+        "id": "fad13fdb-8e38-418b-9aa9-cb4b387e67ab",
+        "created_at": "2023-08-14T14:24:00"
+      },
+      {
+        "memory": "Caroline believes that art helps her explore her transition and accept the beauty of imperfections.",
+        "score": 0.014476998171547939,
+        "id": "9ca62235-e09a-44d4-9494-3aa943d2d9d5",
+        "created_at": "2023-08-14T14:24:00"
+      },
+      {
+        "memory": "Caroline has a guinea pig named Oscar, who enjoys eating parsley.",
+        "score": 0.014180045410345657,
+        "id": "26bdfcab-1244-4905-b68e-a89c8ed2e584",
+        "created_at": "2023-08-23T15:31:00"
+      },
+      {
+        "memory": "Caroline is researching adoption agencies with the goal of providing a loving home for children in need.",
+        "score": 0.01416151418041145,
+        "id": "dac2ff76-c0b0-4399-8b36-a659dab88a23",
+        "created_at": "2023-05-25T13:14:00"
+      },
+      {
+        "memory": "Melanie's family has been supportive during her move, helping her through tough times.",
+        "score": 0.013966871176804197,
+        "id": "499a9b00-775a-4a6c-81ca-98f29030db4f",
+        "created_at": "2023-07-15T13:51:00"
+      },
+      {
+        "memory": "Caroline is excited about the adoption process and is prepared for the challenges of being a single parent.",
+        "score": 0.013935341483775983,
+        "id": "e863a286-67a1-48f2-9bdc-a66584237e39",
+        "created_at": "2023-05-25T13:14:00"
+      },
+      {
+        "memory": "Caroline is learning the piano as a creative outlet.",
+        "score": 0.013889810335679617,
+        "id": "059be9e5-cef5-46b9-b888-322cd5b3dc36",
+        "created_at": "2023-07-03T13:36:00"
+      },
+      {
+        "memory": "Caroline is creating a library for when she has kids, including classics, stories from different cultures, and educational books.",
+        "score": 0.013782934400398164,
+        "id": "cee99af9-e15d-4585-8745-c66e8dcdd7f2",
+        "created_at": "2023-07-06T20:18:00"
+      },
+      {
+        "memory": "Caroline's necklace is a gift from her grandma in Sweden, symbolizing love, faith, and strength.",
+        "score": 0.013451666638512839,
+        "id": "2f03163f-864a-44ac-9856-1ad89b971000",
+        "created_at": "2023-06-27T10:37:00"
+      },
+      {
+        "memory": "Caroline treasures a hand-painted bowl made by a friend for her 18th birthday, representing art and self-expression.",
+        "score": 0.013417873041727417,
+        "id": "35b0d73c-4e38-4a0a-aa40-af5b8fed9a34",
+        "created_at": "2023-06-27T10:37:00"
+      },
+      {
+        "memory": "Melanie ran a charity race for mental health on 20 May 2023, which made her realize the importance of self-care.",
+        "score": 0.007148148796299107,
+        "id": "99bbd0e7-1fdf-4386-9728-095c3aacaee8",
+        "created_at": "2023-05-25T13:14:00"
+      },
+      {
+        "memory": "Melanie celebrated her daughter's birthday with a concert by Matt Patterson on 14 August 2023.",
+        "score": 0.006781189743920847,
+        "id": "97c657d5-f41b-4977-87a0-ceb1279f06b9",
+        "created_at": "2023-08-14T14:24:00"
+      },
+      {
+        "memory": "Melanie took her kids to a pottery workshop on 7 July 2023, where they made their own pots.",
+        "score": 0.006686843305642426,
+        "id": "59cd3ef5-8f76-422b-8c19-14f8a358c8cc",
+        "created_at": "2023-07-15T13:51:00"
+      },
+      {
+        "memory": "Melanie's son was in a car accident during a road trip but is okay.",
+        "score": 0.006546394242714146,
+        "id": "b8abcc28-ee1e-4a20-b247-84a39fd07c60",
+        "created_at": "2023-10-20T18:55:00"
+      },
+      {
+        "memory": "Melanie's youngest child took her first steps, which was a significant milestone for the family.",
+        "score": 0.006509245738563152,
+        "id": "532038ba-3113-456d-8e40-0372229b53c2",
+        "created_at": "2023-07-20T20:56:00"
+      },
+      {
+        "memory": "Melanie signed up for a pottery class, which she finds therapeutic and a way to express herself creatively.",
+        "score": 0.006462711004262026,
+        "id": "56b7dfc6-2161-42a5-aa6f-a2ba2a9a2633",
+        "created_at": "2023-07-03T13:36:00"
+      },
+      {
+        "memory": "Melanie values her family greatly, especially after the accident.",
+        "score": 0.0064535959986386495,
+        "id": "aa47f518-706e-47e4-ba0c-5248eb787225",
+        "created_at": "2023-10-20T18:55:00"
+      },
+      {
+        "memory": "Melanie's family camping trip is the highlight of their summer, where they roast marshmallows and tell stories around the campfire.",
+        "score": 0.0062959515386483275,
+        "id": "50c4bb86-4cd8-44aa-ac00-511839041d71",
+        "created_at": "2023-07-20T20:56:00"
+      },
+      {
+        "memory": "Melanie is carving out me-time each day for activities like running, reading, or playing the violin to refresh herself.",
+        "score": 0.006198092160755105,
+        "id": "5bfdeddb-ea5e-425b-9af2-00c965b411df",
+        "created_at": "2023-05-25T13:14:00"
+      },
+      {
+        "memory": "Melanie has been running longer distances to de-stress, which has positively impacted her mental health.",
+        "score": 0.006171276389540744,
+        "id": "b7fc1131-7a37-4c1f-bce6-cd7b6a343584",
+        "created_at": "2023-07-12T16:33:00"
+      },
+      {
+        "memory": "Melanie's children are resilient and handled the car accident well.",
+        "score": 0.006148085799439168,
+        "id": "7aa73574-9078-4758-90c2-b593b7de0a89",
+        "created_at": "2023-10-20T18:55:00"
+      },
+      {
+        "memory": "Melanie's favorite childhood book is 'Charlotte's Web', which emphasizes friendship and compassion.",
+        "score": 0.006126310476545714,
+        "id": "5478c3b1-c98a-4182-8c57-a9f7455e4908",
+        "created_at": "2023-07-06T20:18:00"
+      },
+      {
+        "memory": "Melanie finds peace through creativity and family activities.",
+        "score": 0.006121971635712602,
+        "id": "3630fb31-1eb7-4ef2-856b-26ef6c7ac73f",
+        "created_at": "2023-07-15T13:51:00"
+      },
+      {
+        "memory": "Melanie had a setback last month due to an injury that forced her to take a break from pottery.",
+        "score": 0.006099535939950975,
+        "id": "38c7e095-cb8b-405c-a361-c872d32e6a16",
+        "created_at": "2023-10-13T10:31:00"
+      },
+      {
+        "memory": "Melanie made a pottery plate in class that she finds relaxing and creative.",
+        "score": 0.006083216895170123,
+        "id": "daf7d215-dbcd-4a33-a512-4982fb959b78",
+        "created_at": "2023-08-25T13:33:00"
+      },
+      {
+        "memory": "Melanie has been married for 5 years as of 9 June, 2023.",
+        "score": 0.006045955119001711,
+        "id": "92bf7b96-ce84-4648-8837-689836ea8ee0",
+        "created_at": "2023-06-09T19:55:00"
+      },
+      {
+        "memory": "Melanie enjoys camping trips with her family for bonding and relaxation.",
+        "score": 0.00602455698948012,
+        "id": "038a83ce-a764-406c-82ac-b1cbd4c9d736",
+        "created_at": "2023-10-20T18:55:00"
+      },
+      {
+        "memory": "Melanie is using reading and painting as creative outlets while recovering from her injury.",
+        "score": 0.005997124789506901,
+        "id": "63036898-ae2c-493b-a31d-ae71228ce043",
+        "created_at": "2023-10-13T10:31:00"
+      },
+      {
+        "memory": "Melanie has been into art for seven years, focusing on painting and pottery.",
+        "score": 0.005964366613947342,
+        "id": "180868d8-4d27-4129-b9be-2b863b0b84f8",
+        "created_at": "2023-09-13T00:09:00"
+      },
+      {
+        "memory": "Melanie's best camping memory is from last year when they saw the Perseid meteor shower, which felt awe-inspiring.",
+        "score": 0.00586783615100365,
+        "id": "34c5e524-8f29-402a-bb72-2df8ee24155a",
+        "created_at": "2023-07-20T20:56:00"
+      },
+      {
+        "memory": "Melanie made a black and white flower designed bowl in her pottery class, which she is proud of.",
+        "score": 0.005836106762303544,
+        "id": "5c9b6d41-c377-49d7-95f3-be75355e01ed",
+        "created_at": "2023-07-03T13:36:00"
+      },
+      {
+        "memory": "Melanie plays the clarinet, which she started when she was young.",
+        "score": 0.005805599740390956,
+        "id": "8d307c6a-9507-468d-a583-276ec91a5335",
+        "created_at": "2023-08-28T15:19:00"
+      },
+      {
+        "memory": "Melanie has a dog named Luna and a cat named Oliver, which bring joy and comfort to her life.",
+        "score": 0.005696612769932759,
+        "id": "a188b62f-c187-4ea9-893e-ccad21f31c64",
+        "created_at": "2023-07-12T16:33:00"
+      },
+      {
+        "memory": "Melanie's husband and kids are her main source of motivation.",
+        "score": 0.005689395443009781,
+        "id": "c93fba12-0bd5-4281-b3c3-6fe46b7302b3",
+        "created_at": "2023-06-09T19:55:00"
+      },
+      {
+        "memory": "Melanie has a cat named Bailey and a dog named Oliver.",
+        "score": 0.005675689370304705,
+        "id": "49f6192e-7131-4c72-9f21-11bd71be6da0",
+        "created_at": "2023-08-23T15:31:00"
+      },
+      {
+        "memory": "Melanie finds peace and serenity in nature, which helps her reset and recharge.",
+        "score": 0.005655033827391142,
+        "id": "995cb5c6-402c-4c08-8f12-18b0d15d0e5e",
+        "created_at": "2023-10-20T18:55:00"
+      },
+      {
+        "memory": "Melanie and her kids enjoy painting together, especially nature-inspired works.",
+        "score": 0.005634574704565059,
+        "id": "14aca7ae-059e-4bfc-ba79-8db48220493b",
+        "created_at": "2023-07-15T13:51:00"
+      },
+      {
+        "memory": "Flowers represent growth, beauty, and appreciation of small moments for Melanie.",
+        "score": 0.005630451492356116,
+        "id": "1a5d2473-4dcd-446a-b0f0-e3f059692524",
+        "created_at": "2023-07-15T13:51:00"
+      },
+      {
+        "memory": "Melanie painted a lake sunrise last year, which is special to her.",
+        "score": 0.005594487734992344,
+        "id": "f9c38c21-5a32-46c1-8e2c-ba5787999f46",
+        "created_at": "2023-05-08T13:56:00"
+      },
+      {
+        "memory": "Melanie finds painting to be a fun way to express her feelings and relax after a long day.",
+        "score": 0.005574834231342352,
+        "id": "e2677c34-360e-4aa5-8dd1-d14b93e5a518",
+        "created_at": "2023-05-08T13:56:00"
+      },
+      {
+        "memory": "Melanie's wedding decor included flowers, which remind her of that special day.",
+        "score": 0.005536283500877664,
+        "id": "35cda465-8e74-43bf-b8ef-c57243eecac7",
+        "created_at": "2023-07-15T13:51:00"
+      }
+    ],
+    "search_latency_ms": 694.6,
+    "total_results": 100
+  }
+}

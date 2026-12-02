@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "lib": ["ES2022"],
+    "types": ["node", "bun-types"],
+    "paths": {
+      "@memory-hub/sdk": ["../sdk/typescript/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}
